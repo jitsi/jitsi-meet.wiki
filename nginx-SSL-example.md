@@ -28,26 +28,26 @@ server {
       ssl_session_cache shared:SSL:12m;
       resolver 8.8.8.8;
       ssl_stapling on; 
-
       root /srv/chat.example.net;
       index index.html;
+    
       location ~ ^/([a-zA-Z0-9]+)$ {
-      rewrite ^/(.*)$ / break;
-    }
-    # BOSH
-    location /http-bind {
-        proxy_pass      http://localhost:5280/http-bind;
-        proxy_set_header X-Forwarded-For $remote_addr;
-        proxy_set_header Host $http_host;
-    }
-    # xmpp websockets
-    location /xmpp-websocket {
-        proxy_pass http://localhost:5280;
-        proxy_http_version 1.1;
-        proxy_set_header Upgrade $http_upgrade;
-        proxy_set_header Connection "upgrade";
-        proxy_set_header Host $host;
-        tcp_nodelay on;
-    }
+          rewrite ^/(.*)$ / break;
+      }
+      # BOSH
+      location /http-bind {
+          proxy_pass      http://localhost:5280/http-bind;
+          proxy_set_header X-Forwarded-For $remote_addr;
+          proxy_set_header Host $http_host;
+      }
+      # xmpp websockets
+      location /xmpp-websocket {
+          proxy_pass http://localhost:5280;
+          proxy_http_version 1.1;
+          proxy_set_header Upgrade $http_upgrade;
+          proxy_set_header Connection "upgrade";
+          proxy_set_header Host $host;
+          tcp_nodelay on;
+      }
  }
 ```
