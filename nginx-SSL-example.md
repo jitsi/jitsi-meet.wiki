@@ -18,25 +18,23 @@ server {
       ssl_certificate_key /etc/nginx/ssl/chat.example.net/chat.example.net.key;	# path to your privkey.pem
       server_name chat.example.net;    
       # global SSL options with Perfect Forward Secrecy (PFS) high strength ciphers
- # first. PFS ciphers are those which start with ECDHE which means (EC)DHE
- # which stands for (Elliptic Curve) Diffie-Hellman Ephemeral.
-  ssl_ciphers ECDHE-RSA-AES256-GCM-SHA384:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-SHA384:ECDHE-RSA-AES128-SHA256:ECDHE-RSA-AES128-SHA:ECDHE-RSA-AES256-SHA;
-  ssl_ecdh_curve secp521r1;
-  ssl_prefer_server_ciphers on;
-  ssl_protocols TLSv1.2 TLSv1.1 TLSv1;
- ssl_session_timeout 5m;  #SPDY timeout=180sec, keepalive=20sec; connection close=session expires
- ssl_session_cache shared:SSL:12m;
- resolver 8.8.8.8;
- ssl_stapling on; 
-   
-          
+      # first. PFS ciphers are those which start with ECDHE which means (EC)DHE
+      # which stands for (Elliptic Curve) Diffie-Hellman Ephemeral.
+      ssl_ciphers ECDHE-RSA-AES256-GCM-SHA384:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-SHA384:ECDHE-RSA-AES128-SHA256:ECDHE-RSA-AES128-SHA:ECDHE-RSA-AES256-SHA;
+      ssl_ecdh_curve secp521r1;
+      ssl_prefer_server_ciphers on;
+      ssl_protocols TLSv1.2 TLSv1.1 TLSv1;
+      ssl_session_timeout 5m;  #SPDY timeout=180sec, keepalive=20sec; connection close=session expires
+      ssl_session_cache shared:SSL:12m;
+      resolver 8.8.8.8;
+      ssl_stapling on; 
 
-          root /srv/chat.example.net;
-          index index.html;
-          location ~ ^/([a-zA-Z0-9]+)$ {
-          rewrite ^/(.*)$ / break;
-}
-# BOSH
+      root /srv/chat.example.net;
+      index index.html;
+      location ~ ^/([a-zA-Z0-9]+)$ {
+      rewrite ^/(.*)$ / break;
+    }
+    # BOSH
     location /http-bind {
         proxy_pass      http://localhost:5280/http-bind;
         proxy_set_header X-Forwarded-For $remote_addr;
