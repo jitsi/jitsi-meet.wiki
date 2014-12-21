@@ -5,11 +5,13 @@ Please note that the cipher strength may prevent elder browsers from loading the
 ```
 server {
       listen       80;
+      listen   [::]:80;
       server_name  chat.example.net;
       rewrite ^ https://$http_host$request_uri? permanent;	# force redirect http to https
   }
   server {
       listen 443;
+      listen   [::]:443;
       add_header Strict-Transport-Security "max-age=31536000; includeSubdomains";
       ssl on;
       ssl_certificate /etc/nginx/ssl/chat.example.net/chat-ssl-bundle.crt;            # path to your cacert.pem
