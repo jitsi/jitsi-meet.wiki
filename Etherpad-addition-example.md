@@ -17,5 +17,5 @@ Additional to the working nginix configuration, the following allows Etherpad to
 3) Add the following to /usr/share/jitsi-meet/config.js
 
 ```
-      etherpad_base: 'https://meet.cyhoedd.com/etherpad/p/',
+      etherpad_base: 'https://chat.exemple.net/etherpad/p/',
 ```
