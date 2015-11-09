@@ -14,7 +14,7 @@ Additional to the working nginix configuration, the following allows Etherpad to
         proxy_set_header       Host $host;
     }
 ```
-3) Add the following to /usr/share/jitsi-meet/config.js
+3) Add the following to /etc/jitsi/meet/chat.exemple.net-config.js
 
 ```
       etherpad_base: 'https://chat.exemple.net/etherpad/p/',
