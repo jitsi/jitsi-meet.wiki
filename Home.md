@@ -1,1 +1,1 @@
-Welcome to the jitsi-meet wiki!
+Welcome to the jitsi-meet wiki.
