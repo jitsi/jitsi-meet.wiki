@@ -2,9 +2,9 @@ we must install java8 packages before try to use the 'quick install'. therefore 
 
 
 $ sudo apt-add-repository ppa:webupd8team/java <br/>
-$ sudo apt-get update -y
-$ sudo apt-get install -y oracle-java8-installer
-$ java -version
-$ sudo apt-get install -y nginx
-$ sudo apt-get install -y jitsi-meet
-$ /usr/share/jitsi-meet/scripts/install-letsencrypt-cert.sh
+$ sudo apt-get update -y <br/>
+$ sudo apt-get install -y oracle-java8-installer <br/>
+$ java -version <br/>
+$ sudo apt-get install -y nginx <br/>
+$ sudo apt-get install -y jitsi-meet <br/>
+$ /usr/share/jitsi-meet/scripts/install-letsencrypt-cert.sh <br/>
