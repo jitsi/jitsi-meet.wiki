@@ -5,7 +5,11 @@ $ sudo apt-add-repository ppa:webupd8team/java <br/>
 $ sudo apt-get update -y <br/>
 $ sudo apt-get install -y oracle-java8-installer <br/>
 $ java -version <br/>
-$ sudo apt-get install -y nginx <br/>
+\# if you want to serve jitsi-meet using nginx <br/>
+\# $ sudo apt-get install -y nginx <br/>
+\# if you want to serve jitsi-meet using apache2 <br/>
+\# $ sudo apt-get install -y apache2 <br/>
+\# by default jitsi-meet will be served using jetty embedded in jvb <br/>
 $ sudo echo 'deb https://download.jitsi.org stable/' >> /etc/apt/sources.list.d/jitsi-stable.list <br/>
 $ sudo wget -qO -  https://download.jitsi.org/jitsi-key.gpg.key | apt-key add - <br/>
 $ sudo apt-get update <br/>
