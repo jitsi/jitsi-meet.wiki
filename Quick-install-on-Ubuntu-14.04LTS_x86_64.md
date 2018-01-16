@@ -1,9 +1,8 @@
-we must install java8 packages before try to use the 'quick install'. therefore the following commands should be executed first,
+We must install openjdk-8 packages before try to use the 'quick install'. Therefore the following commands should be executed:
 
-
-$ sudo apt-add-repository ppa:webupd8team/java <br/>
-$ sudo apt-get update -y <br/>
-$ sudo apt-get install -y oracle-java8-installer <br/>
+$ sudo add-apt-repository ppa:openjdk-r/ppa
+$ sudo apt-get update
+$ sudo apt-get install openjdk-8-jre-headless
 $ java -version <br/>
 \# if you want to serve jitsi-meet using nginx <br/>
 \# $ sudo apt-get install -y nginx <br/>
