@@ -23,47 +23,55 @@ restart, lets wait a bit to do the restart.
 
 - Now we need to install the modules that would be needed later. Might as well do them all now.
     
-    a2enmod ssl
-    a2enmod headers
-    a2enmod proxy
-    a2enmod rewrite
+        a2enmod ssl
+        a2enmod headers
+        a2enmod proxy
+        a2enmod rewrite
 
 - Now we can do our server restart
 
-    sudo service apache2 restart
+        sudo service apache2 restart
 
 - We have some content to grab later and for that we'll need Curl so lets install it
-sudo apt-get install php-curl
+
+        sudo apt-get install php-curl
 
 Both Nodejs and NPM are needed to install Jitsi-Meet so lets get that done too. 
 - Each line below is a command to enter.
-sudo apt-get install build-essential libssl-dev
-curl -sL https://raw.githubusercontent.com/creationix/nvm/v0.33.7/install.sh -o install_nvm.sh
-bash install_nvm.sh
-rm install_nvm.sh
+
+        sudo apt-get install build-essential libssl-dev
+        curl -sL https://raw.githubusercontent.com/creationix/nvm/v0.33.7/install.sh -o install_nvm.sh
+        bash install_nvm.sh
+        rm install_nvm.sh
 
 Now CLOSE PUTTY and RE-OPEN it again. Login again then continue
 - To see all the versions of nodejs enter
-nvm ls-remote
+
+        nvm ls-remote
 
 - We want to install the latest version (9.2.1) so lets do that. Its will also install NPM
-nvm install 9.2.1
+
+        nvm install 9.2.1
 
 - Lets check our version of Nodejs to confirm we are using what we wanted.
-node -v
+
+        node -v
 
 - And the same check for NPM
-npm -v
+
+        npm -v
 
 Your read outs should have 9.2.1 and 5.5.1
 
 # DOING GREAT!!
 
 - Python 2.7 is needed for Jitsi-Meet so now we install that as well
- sudo apt install python2.7 python-pip
+
+        sudo apt install python2.7 python-pip
 
 - Lets check that we have Python 2.7 installed
-python --version
+
+        python --version
 
 You should have a read out as Python 2.7.12
 
@@ -71,33 +79,42 @@ You should have a read out as Python 2.7.12
 That was cool and we're ready to go again with the Jitsi-Meet install
 
 - Now we need to get the Jitsi-Meet Repository
-echo 'deb https://download.jitsi.org stable/' >> /etc/apt/sources.list.d/jitsi-stable.list
+
+        echo 'deb https://download.jitsi.org stable/' >> /etc/apt/sources.list.d/jitsi-stable.list
 
 - Then
-wget -qO -  https://download.jitsi.org/jitsi-key.gpg.key | apt-key add -
+
+        wget -qO -  https://download.jitsi.org/jitsi-key.gpg.key | apt-key add -
 
 - Now let's install Jitsi-Meet
-apt-get -y install jitsi-meet
+
+        apt-get -y install jitsi-meet
 
 - Now we get the directory set
-cd /opt
+
+        cd /opt
 
 - And we Git Clone Jitsi-Meet in
-git clone https://github.com/jitsi/jitsi-meet.git
+
+        git clone https://github.com/jitsi/jitsi-meet.git
 
 - Lets change directory again so this time we are in the Jitsi-Meet directory
-cd jitsi-meet
+
+        cd jitsi-meet
 
 - Now we do the install using NPM (this is going to take about 320 seconds)
-npm install
+
+        npm install
 
 - We're now ready to Build Out our Jitsi-Meet (this will take a while but its doing its thing)
-make
+
+        make
 
 The 'make' process takes some time (about 5 mins)
 
 - Now we have to do a chown (change the owner and group assigned to files, directories and links)
-chown -R www-data:www-data jitsi-meet
+
+        chown -R www-data:www-data jitsi-meet
 
 Awesome job so far! If you've done all of the above you'll have zero issues to this point.
 Lets configure our conf files so that apache will be able to show Jitsi-Meet
