@@ -147,7 +147,7 @@ Hopefully you have saved these 2 conf files and re-uploaded them back to the ser
 As always, every time you edit an apache configuration, you MUST restart the server for changes to
 take pace.
 
-sudo service apache2 restart
+        sudo service apache2 restart
 
 # THAT'S IT!!
 If you've done all of the above you will 100% have a working "Built Out" Jitsi-Meet
@@ -157,8 +157,9 @@ If you edit the contents of the static folder no 'make' is needed.
 If you edit the index.html page (for example the text) you must do the 'make' command
 
 - Example, if you do special edits to the files, you need to run commands to have them show:
-cd /opt/jitsi-meet
-make
+
+        cd /opt/jitsi-meet
+        make
 
 Thanks for reading through and hopefully all went well.
 Regards,
