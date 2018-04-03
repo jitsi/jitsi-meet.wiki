@@ -15,7 +15,7 @@ Our tools: Putty / Filezilla / Notepad++
 apt-get update
 
 - Now we need to install Apache2
-apt-get install apache2
+    apt-get install apache2
 
 You would need to restart Apache2 after the install but since the following modules also need a
 restart, lets wait a bit to do the restart.
