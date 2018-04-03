@@ -15,19 +15,22 @@ Our tools: Putty / Filezilla / Notepad++
 apt-get update
 
 - Now we need to install Apache2
+
     apt-get install apache2
 
 You would need to restart Apache2 after the install but since the following modules also need a
 restart, lets wait a bit to do the restart.
 
 - Now we need to install the modules that would be needed later. Might as well do them all now.
-a2enmod ssl
-a2enmod headers
-a2enmod proxy
-a2enmod rewrite
+    
+    a2enmod ssl
+    a2enmod headers
+    a2enmod proxy
+    a2enmod rewrite
 
 - Now we can do our server restart
-sudo service apache2 restart
+
+    sudo service apache2 restart
 
 - We have some content to grab later and for that we'll need Curl so lets install it
 sudo apt-get install php-curl
