@@ -1,27 +1,25 @@
-## Unstable
+## Add stable package repository
 
 To use our Debian / Ubuntu repository add this line to the list of repositories 
 
-`"deb http://download.jitsi.org/deb unstable/"`
+`"deb https://download.jitsi.org stable/"`
 
  in /etc/apt/sources.list
 
-You can also download the .deb package and install it with dpkg -i package.deb. It will automatically add our repository to your system so that it will keep Jitsi up to date. Next time you upgrade your system, Jitsi will be automatically updated to its latest version. If you manually add Jitsi to your sources list you will cause GPG Error Warnings! 
+Then add the gpg key to your keyring: 
+`wget -qO - https://download.jitsi.org/jitsi-key.gpg.key | sudo apt-key add -`
 
-You can resolve the warnings with: 
+## Add nightly package repository
 
-`wget -qO - https://download.jitsi.org/nightly/deb/unstable/archive.key | apt-key add -`
-
-
-## Nightly
-
-To use our debian/ubuntu nightly repository add this line to the list of repositories "deb http://download.jitsi.org/nightly/deb unstable/" to /etc/apt/sources.list
+To use our debian/ubuntu nightly repository add this line to the list of repositories "deb https://download.jitsi.org unstable/" to /etc/apt/sources.list
 
 Then add the gpg key to your keyring: 
-`wget -qO - https://download.jitsi.org/nightly/deb/unstable/archive.key | apt-key add -`
+`wget -qO - https://download.jitsi.org/jitsi-key.gpg.key | sudo apt-key add -`
+
+## Install
 
 And update your package lists:
-`apt-get update`
+`apt update`
 
 Install with:
-`apt-get install jitsi-meet`
+`apt install jitsi-meet`
