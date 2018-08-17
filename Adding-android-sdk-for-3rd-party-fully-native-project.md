@@ -5,8 +5,8 @@ I am writing this from my experience and not guarantee it will work for your use
 3. then go to `cd android`
 4. here I have to executed the following commands,
 ```
-$ ./gradlew :react-native-bacakground-timer:assembleRelease
-$ ./gradlew :react-native-bacakground-timer:publish
+$ ./gradlew :react-native-background-timer:assembleRelease
+$ ./gradlew :react-native-background-timer:publish
 $ ./gradlew :react-native-fetch-blob:assembleRelease
 $ ./gradlew :react-native-fetch-blob:publish
 $ ./gradlew :react-native-immersive:assembleRelease
