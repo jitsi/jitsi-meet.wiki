@@ -1,0 +1,15 @@
+# Public Jitsi Meet instances
+
+## Offical instances
+* [meet.jit.si](https://meet.jit.si/)
+
+## List of public Jitsi Meet instances
+
+### SSL Enabled (Secure Data Transfer):
+
+* [framatalk.org](https://framatalk.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=framatalk.org)
+* [talk.snopyta.org](https://talk.snopyta.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=talk.snopyta.org)
+
+### Running with an incorrect/self signed SSL certificate:
+
+### Offline:
