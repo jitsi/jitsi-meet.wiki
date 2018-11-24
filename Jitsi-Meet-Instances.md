@@ -9,6 +9,7 @@
 
 * [framatalk.org](https://framatalk.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=framatalk.org)
 * [talk.snopyta.org](https://talk.snopyta.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=talk.snopyta.org)
+* [calls.disroot.org](https://calls.disroot.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=calls.disroot.org)
 
 ### Running with an incorrect/self signed SSL certificate:
 
