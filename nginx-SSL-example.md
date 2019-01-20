@@ -1,6 +1,6 @@
 The original nginx example does not include a SSL example so this can be used to show nginx with a SSL configuration. 
 
-Please note that the cipher strength may prevent elder browsers from loading the page correctly. You may add ECHDE-RSA-RC4-SHA to allow more elder bowers to load the page.
+Please note that the cipher strength may prevent elder browsers from loading the page correctly. You may add ECHDE-RSA-RC4-SHA to allow more elder browsers to load the page.
 
 ```
 server {
