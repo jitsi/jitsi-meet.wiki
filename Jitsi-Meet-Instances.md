@@ -11,6 +11,7 @@
 * [talk.snopyta.org](https://talk.snopyta.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=talk.snopyta.org)
 * [calls.disroot.org](https://calls.disroot.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=calls.disroot.org)
 * [meet.nixnet.xyz](https://meet.nixnet.xyz) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.nixnet.xyz)
+* [jitsi.riot.im](https://jitsi.riot.im/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.riot.im)
 
 ### Running with an incorrect/self signed SSL certificate:
 
