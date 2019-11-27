@@ -12,6 +12,7 @@
 * [calls.disroot.org](https://calls.disroot.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=calls.disroot.org)
 * [meet.nixnet.xyz](https://meet.nixnet.xyz) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.nixnet.xyz)
 * [jitsi.riot.im](https://jitsi.riot.im/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.riot.im)
+* [fairmeeting.net](https://fairmeeting.net/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=fairmeeting.net)
 
 ### Running with an incorrect/self signed SSL certificate:
 
