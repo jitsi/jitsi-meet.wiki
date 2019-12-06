@@ -23,6 +23,7 @@
 * A - Ajustar la calidad de la llamada
 * C - Abrir o cerrar el chat
 * D - Cambiar entre el uso de compartido de pantalla y de cámara
+* R - Levantar o bajar la mano
 * S - Ver pantalla completa o salir de ella
 * W - Alternar vista de mosaico
 * ? - Mostrar u ocultar accesos directos del teclado
