@@ -1,4 +1,4 @@
-# English
+# English - Keyboard shortcuts
 
 * F - Show or hide video thumbnails
 * M - Mute or unmute your microphone
@@ -11,6 +11,22 @@
 * W - Toggle tile view
 * ? - Show or hide keyboard shortcuts
 * SPACE - Push to talk
-* T- Show speaker stats
+* T - Show speaker stats
 * 0 - Focus on your video
 * 1-9 - Focus on another person's video
+
+# Español - Accesos directos del teclado
+
+* F - Mostrar u ocultar miniaturas del video
+* M - Silenciar o anular silencio del micrófono
+* V - Iniciar o detener la cámara
+* A - Ajustar la calidad de la llamada
+* C - Abrir o cerrar el chat
+* D - Cambiar entre el uso de compartido de pantalla y de cámara
+* S - Ver pantalla completa o salir de ella
+* W - Alternar vista de mosaico
+* ? - Mostrar u ocultar accesos directos del teclado
+* ESPACIO - Presionar para hablar
+* T - Mostrar estadísticas del locutor
+* 0 - Concentrar en tu video
+* 1-9 - Concentrar en el video de otra persona
