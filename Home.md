@@ -2,7 +2,7 @@ Welcome to the jitsi-meet wiki.
 
 ### For users
 * [Public Jitsi Meet Instances](https://github.com/jitsi/jitsi-meet/wiki/Jitsi-Meet-Instances)
-* [Keyboard shortcuts]
+* [Keyboard shortcuts](Keyboard-Shortcuts)
 
 ### For admins
 * [Adding android sdk](https://github.com/jitsi/jitsi-meet/wiki/Adding-android-sdk-for-3rd-party-fully-native-project)  
