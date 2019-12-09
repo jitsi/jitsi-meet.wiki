@@ -9,3 +9,7 @@ Now, with all of the above, in P2P calls end-to-end encryption is achieved. **Ji
 So what happens when there are more than 2 participants? Then the media gets routed through a server, our very own Jitsi Videobridge. Then encryption is done hop-by-hop. That is, media is decrypted by the bridge and encrypted again when sending it out. This is necessary to do advanced video routing because some of the video frame information (such as if a frame is a keyframe, temporal layer index, etc) is only available inside the payload.
 
 There are ongoing efforts to provide a per-frame encryption hook so applications can encrypt media end-to-end, but those are not available yet as of December 2019.
+
+## References
+
+* https://community.jitsi.org/t/specifications-of-jitsi-encryption/20989/3
