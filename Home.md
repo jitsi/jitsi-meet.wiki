@@ -5,6 +5,7 @@ Welcome to the jitsi-meet wiki.
 * [Keyboard shortcuts](Keyboard-Shortcuts)
 
 ### For admins
+* [How is Jitsi Meet encryption implemented ?](Jitsi-Meet-Encryption)
 * [Adding android sdk](https://github.com/jitsi/jitsi-meet/wiki/Adding-android-sdk-for-3rd-party-fully-native-project)  
 * [Etherpad addition](https://github.com/jitsi/jitsi-meet/wiki/Etherpad-addition-example)  
 * [nginx SSL example](https://github.com/jitsi/jitsi-meet/wiki/nginx-SSL-example)  
