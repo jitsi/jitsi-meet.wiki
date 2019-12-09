@@ -1,0 +1,1 @@
+For updated installation instructions, see the [Jitsi Downloads](https://jitsi.org/downloads/) page.
