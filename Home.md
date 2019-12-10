@@ -1,4 +1,8 @@
-Welcome to the jitsi-meet wiki.
+Welcome to the Jitsi Meet wiki.
+
+### For contributors
+
+See [How to contribute](https://github.com/jitsi/jitsi-meet/blob/master/CONTRIBUTING.md)
 
 ### For users
 * [Public Jitsi Meet Instances](https://github.com/jitsi/jitsi-meet/wiki/Jitsi-Meet-Instances)
@@ -6,9 +10,12 @@ Welcome to the jitsi-meet wiki.
 
 ### For admins
 * [How is Jitsi Meet encryption implemented ?](Jitsi-Meet-Encryption)
-* [Adding android sdk](https://github.com/jitsi/jitsi-meet/wiki/Adding-android-sdk-for-3rd-party-fully-native-project)  
+* [Adding android SDK](https://github.com/jitsi/jitsi-meet/wiki/Adding-android-sdk-for-3rd-party-fully-native-project)  
 * [Etherpad addition](https://github.com/jitsi/jitsi-meet/wiki/Etherpad-addition-example)  
 * [nginx SSL example](https://github.com/jitsi/jitsi-meet/wiki/nginx-SSL-example)  
 
 #### Installation tutorials
-[Ubuntu 14.04](https://github.com/jitsi/jitsi-meet/wiki/Quick-install-on-Ubuntu-14.04LTS_x86_64)
+
+* [Quick install instructions](https://github.com/jitsi/jitsi-meet/blob/master/doc/quick-install.md)
+* [Ubuntu, Debian GNU/Linux instructions](https://jitsi.org/downloads/ubuntu-debian-installations-instructions/)
+* [Video turorial(https://jitsi.org/news/new-tutorial-installing-jitsi-meet-on-your-own-linux-server/) (2018)
