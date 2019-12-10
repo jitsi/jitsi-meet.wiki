@@ -18,4 +18,4 @@ See [How to contribute](https://github.com/jitsi/jitsi-meet/blob/master/CONTRIBU
 
 * [Quick install instructions](https://github.com/jitsi/jitsi-meet/blob/master/doc/quick-install.md)
 * [Ubuntu, Debian GNU/Linux instructions](https://jitsi.org/downloads/ubuntu-debian-installations-instructions/)
-* [Video turorial(https://jitsi.org/news/new-tutorial-installing-jitsi-meet-on-your-own-linux-server/) (2018)
+* [Video turorial](https://jitsi.org/news/new-tutorial-installing-jitsi-meet-on-your-own-linux-server/) (2018)
