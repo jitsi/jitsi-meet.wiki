@@ -31,7 +31,7 @@ server {
       root /srv/chat.example.net;
       index index.html;
     
-      location ~ ^/([a-zA-Z0-9]+)$ {
+      location ~ ^/(?!(http-bind|external_api\.|xmpp-websocket))([a-zA-Z0-9=_äÄöÖüÜß\?\-]+)$ {
           rewrite ^/(.*)$ / break;
       }
       # BOSH
