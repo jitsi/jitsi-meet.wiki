@@ -1,6 +1,6 @@
 # Public Jitsi Meet instances
 
-## Offical instances
+## Official instances
 * [meet.jit.si](https://meet.jit.si/)
 
 ## List of public Jitsi Meet instances
@@ -13,6 +13,7 @@
 * [meet.nixnet.xyz](https://meet.nixnet.xyz) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.nixnet.xyz)
 * [jitsi.riot.im](https://jitsi.riot.im/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.riot.im)
 * [fairmeeting.net](https://fairmeeting.net/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=fairmeeting.net)
+* [video.beic.it](https://video.beic.it/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=video.beic.it)
 
 ### Running with an incorrect/self signed SSL certificate:
 
