@@ -17,7 +17,7 @@
 * [jitsi.linux.it](https://jitsi.linux.it/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.linux.it)
 * [jitsi2.linux.it](https://jitsi2.linux.it/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi2.linux.it)
 * [meet.equalit.ie](https://meet.equalit.ie) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.equalit.ie)
-* [jitsi.fem.tu-ilmenau.de](https://jitsi.fem.tu-ilmenau.de/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.fem.tu-ilmenau.de)
+* [jitsi.fem.tu-ilmenau.de](https://jitsi.fem.tu-ilmenau.de/) - Issuer:  TU Ilmenau [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.fem.tu-ilmenau.de)
 * [meet.spielmannsolutions.com](https://meet.spielmannsolutions.com/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.spielmannsolutions.com)
 * [meet.golem.de](https://meet.golem.de/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.golem.de)
 
