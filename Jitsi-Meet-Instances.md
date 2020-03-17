@@ -21,7 +21,13 @@
 * [meet.spielmannsolutions.com](https://meet.spielmannsolutions.com/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.spielmannsolutions.com)
 * [meet.golem.de](https://meet.golem.de/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.golem.de)
 * [jitsi.hamburg.freifunk.net/](https://jitsi.hamburg.freifunk.net/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hamburg.freifunk.net)
-
+* [befair2.iorestoacasa.work](https://befair2.iorestoacasa.work) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=befair2.iorestoacasa.work)
+* [befair1.iorestoacasa.work](https://befair1.iorestoacasa.work) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=befair1.iorestoacasa.work)
+* [seeweb1.iorestoacasa.work](https://seeweb1.iorestoacasa.work) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=seeweb1.iorestoacasa.work)
+* [jitsi.unicorni.team](https://jitsi.unicorni.team/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.unicorni.team)
+* [webmeeting.opensolution.it](https://webmeeting.opensolution.it/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=webmeeting.opensolution.it)
+* [jitsi.linux.it](https://jitsi.linux.it/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.linux.it)
+* [jitsi2.linux.it](https://jitsi2.linux.it/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi2.linux.it)
 
 ### Running with an incorrect/self signed SSL certificate:
 
