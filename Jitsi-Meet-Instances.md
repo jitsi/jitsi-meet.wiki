@@ -20,6 +20,7 @@
 * [jitsi.fem.tu-ilmenau.de](https://jitsi.fem.tu-ilmenau.de/) - Issuer:  TU Ilmenau [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.fem.tu-ilmenau.de)
 * [meet.spielmannsolutions.com](https://meet.spielmannsolutions.com/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.spielmannsolutions.com)
 * [meet.golem.de](https://meet.golem.de/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.golem.de)
+* [jitsi.hamburg.freifunk.net/](https://jitsi.hamburg.freifunk.net/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hamburg.freifunk.net)
 
 
 ### Running with an incorrect/self signed SSL certificate:
