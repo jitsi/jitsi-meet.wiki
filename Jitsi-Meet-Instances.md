@@ -33,6 +33,7 @@
 * [meet.ffmuc.net](https://meet.ffmuc.net/) - Issuer:  Cloudflare [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.ffmuc.net)
 * [meet.linus-neumann.de](https://meet.linus-neumann.de/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.linus%2dneumann.de)
 * [jitsi.forensictaco.net](https://jitsi.forensictaco.net/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.forensictaco.ne)
+* [jitsi.q2r.net](https://jitsi.q2r.net/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.q2r.net)
 
 ### Running with an incorrect/self signed SSL certificate:
 
