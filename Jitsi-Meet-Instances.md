@@ -34,6 +34,12 @@
 * [meet.linus-neumann.de](https://meet.linus-neumann.de/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.linus%2dneumann.de)
 * [jitsi.forensictaco.net](https://jitsi.forensictaco.net/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.forensictaco.ne)
 * [jitsi.q2r.net](https://jitsi.q2r.net/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.q2r.net)
+* [de-nue-1.jitsi.rocks](https://de-nue-1.jitsi.rocks/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=de-nue-1.jitsi.rocks)
+* [de-nue-2.jitsi.rocks](https://de-nue-2.jitsi.rocks/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=de-nue-2.jitsi.rocks)
+* [de-fsn-1.jitsi.rocks](https://de-fsn-1.jitsi.rocks/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=de-fsn-1.jitsi.rocks)
+* [de-fsn-2.jitsi.rocks](https://de-fsn-2.jitsi.rocks/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=de-fsn-2.jitsi.rocks)
+* [fi-hel-1.jitsi.rocks](https://fi-hel-1.jitsi.rocks/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=fi-hel-1.jitsi.rocks)
+* [fi-hel-2.jitsi.rocks](https://fi-hel-2.jitsi.rocks/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=fi-hel-2.jitsi.rocks)
 
 ### Running with an incorrect/self signed SSL certificate:
 
