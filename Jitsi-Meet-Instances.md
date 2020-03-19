@@ -29,6 +29,10 @@
 * [webmeeting.opensolution.it](https://webmeeting.opensolution.it/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=webmeeting.opensolution.it)
 * [jitsi.linux.it](https://jitsi.linux.it/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.linux.it)
 * [jitsi2.linux.it](https://jitsi2.linux.it/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi2.linux.it)
+* [jitsi-wue.ddns.net](https://jitsi-wue.ddns.net/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi%2dwue.ddns.net)
+* [meet.ffmuc.net](https://meet.ffmuc.net/) - Issuer:  Cloudflare [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.ffmuc.net)
+* [meet.linus-neumann.de](https://meet.linus-neumann.de/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.linus%2dneumann.de)
+* [jitsi.forensictaco.net](https://jitsi.forensictaco.net/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.forensictaco.ne)
 
 ### Running with an incorrect/self signed SSL certificate:
 
