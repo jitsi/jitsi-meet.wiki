@@ -117,6 +117,8 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 
 ### Netherlands
 
+* https://jitsi.tuxis.net
+* https://meetme.bit.nl
 * https://videobelpilot.surf.nl
 
 ### unsorted & other countries (?)
