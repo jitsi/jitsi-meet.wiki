@@ -44,3 +44,123 @@
 ### Running with an incorrect/self signed SSL certificate:
 
 ### Offline:
+
+---
+
+### User- and/or community-run jit.si instances by country
+
+as decentralized additive approach to lessen the load on https://meet.jit.si/
+
+*(feel free to add other servers you know of here, sorting agains earlier-mentioned instances needed)*
+
+### Germany
+* https://jitsi.rocks
+* https://meet.chaosdata.de
+* https://meet.linus-neumann.de
+* https://meet.ffmuc.net
+* https://jitsi.is
+* https://jitsi.forensictaco.net
+* https://jitsi.fem.tu-ilmenau.de
+* https://meet.moeritz.cc
+* https://meet.domov.de 
+* https://meet.bitblaze.io
+* https://jitsi-wue.ddns.net
+* https://jitsi.arl.wtf
+* https://meet.golem.de
+* https://jitsi.hamburg.freifunk.net
+* https://meet.f3n-ac.de
+* https://jitsi.freifunk-duesseldorf.de
+* https://chat01.kuketz-meet.de
+* https://freejitsi01.netcup.net
+* https://meet.cybercyber.digital
+* https://jitsi.php-friends.de
+* https://jitsi.flyingcircus.io
+* https://jitsi.v3g.de
+* https://xeon.omata.de
+* https://meet.ffrn.de
+* https://meet.leinelab.org
+* https://jitsi.timlukas.de
+* https://jitsi.osna.social
+* ...
+
+### France (partly sourced via [Framasoft/Framatalk](https://framatalk.org/accueil/fr/info/))
+
+* https://ensemble.scaleway.com
+* https://talk.fdn.fr
+* https://callme.tadaa.cloud
+* https://meet.koutakou.pm
+* https://jitsi.cheezecake.ovh
+* https://visio.colibris-outilslibres.org 
+* https://suricate.tv 
+* https://jitsi.riot.im
+* https://meet.roflcopter.fr 
+* https://meet.devloprog.org 
+* https://framatalk.grifon.fr
+* https://meet.tedomum.net 
+* https://allo.bim.land 
+* https://jitsi.hivane.net
+* https://visio.opportunis.me
+* https://conf.underworld.fr 
+* https://meet.fab-l3.org
+* https://framatalk.org 
+* https://meeting.rezopole.net
+* https://framatalk.jesuisfrancobelge.eu
+* https://talk.fdn.fr
+* https://meet.drycat.fr 
+* https://meet.nevers-libre.org
+* https://meet.artifaille.fr 
+* https://callme.tadaa.cloud
+* https://jitsi.hadoly.fr 
+* https://jitsi.milkywan.fr
+* https://jitsi.videodulib.re
+* https://visio.paquerette.eu 
+
+### Belgium
+
+* https://jitsi-1.belnet.be
+
+### Switzerland
+
+* https://open.meet.switch.ch
+
+### Italy
+
+* https://jitsi.linux.it 
+* https://jitsi2.linux.it
+
+### Netherlands
+
+* https://videobelpilot.surf.nl
+
+### unsorted & other countries (?)
+
+* https://meet.collective.tools
+* https://talk.youthforclimate.fr
+* https://jitsi.zwindler.fr
+* https://jitsi.silentt.fr
+* https://jitsi.thedark.xyz
+* https://visio.myceliandre.fr
+* https://jitsi.nextmap.io
+* https://meet.librement-votre.fr
+* https://visio.yujo.fr
+* https://calls.disroot.org
+* https://talk.pizzas.ze.cx
+* https://meet.raksha.ch
+* https://blabla.aquilenet.fr
+* https://webcall.paulla.asso.fr
+* https://video.beic.it
+* https://meet.evolix.org
+* https://jitsi.debamax.com
+* https://webconf.viviers-fibre.net
+* https://jitsi.brainmill.com
+* https://visio-conference.supras.io
+* https://videoconf.wevox.eu
+* https://visio.ironie.fr
+* https://jitsi.parinux.org
+* https://jitsi.angristan.xyz
+* https://jitsi.minzord.eu.org
+* https://valde.live
+* https://videoconf.faimaison.net
+* https://meet.lacaveatonton.ovh
+* https://meet.koutakou.pm
+* https://visio.lafranceinsoumise.fr
