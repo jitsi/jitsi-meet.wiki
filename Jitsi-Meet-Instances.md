@@ -15,20 +15,16 @@
 * [jitsi.riot.im](https://jitsi.riot.im/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.riot.im)
 * [fairmeeting.net](https://fairmeeting.net/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=fairmeeting.net)
 * [video.beic.it](https://video.beic.it/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=video.beic.it)
-* [jitsi.linux.it](https://jitsi.linux.it/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.linux.it)
-* [jitsi2.linux.it](https://jitsi2.linux.it/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi2.linux.it)
 * [meet.equalit.ie](https://meet.equalit.ie) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.equalit.ie)
 * [jitsi.fem.tu-ilmenau.de](https://jitsi.fem.tu-ilmenau.de/) - Issuer:  TU Ilmenau [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.fem.tu-ilmenau.de)
 * [meet.spielmannsolutions.com](https://meet.spielmannsolutions.com/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.spielmannsolutions.com)
 * [meet.golem.de](https://meet.golem.de/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.golem.de)
-* [jitsi.hamburg.freifunk.net/](https://jitsi.hamburg.freifunk.net/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hamburg.freifunk.net)
+* [jitsi.hamburg.freifunk.net](https://jitsi.hamburg.freifunk.net/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hamburg.freifunk.net)
 * [befair2.iorestoacasa.work](https://befair2.iorestoacasa.work) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=befair2.iorestoacasa.work)
 * [befair1.iorestoacasa.work](https://befair1.iorestoacasa.work) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=befair1.iorestoacasa.work)
 * [seeweb1.iorestoacasa.work](https://seeweb1.iorestoacasa.work) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=seeweb1.iorestoacasa.work)
 * [jitsi.unicorni.team](https://jitsi.unicorni.team/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.unicorni.team)
 * [webmeeting.opensolution.it](https://webmeeting.opensolution.it/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=webmeeting.opensolution.it)
-* [jitsi.linux.it](https://jitsi.linux.it/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.linux.it)
-* [jitsi2.linux.it](https://jitsi2.linux.it/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi2.linux.it)
 * [jitsi-wue.ddns.net](https://jitsi-wue.ddns.net/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi%2dwue.ddns.net)
 * [meet.ffmuc.net](https://meet.ffmuc.net/) - Issuer:  Cloudflare [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.ffmuc.net)
 * [meet.linus-neumann.de](https://meet.linus-neumann.de/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.linus%2dneumann.de)
@@ -51,23 +47,15 @@
 
 as decentralized additive approach to lessen the load on https://meet.jit.si/
 
-*(feel free to add other servers you know of here, sorting agains earlier-mentioned instances needed)*
+*(feel free to add other servers you know of here, sorting against earlier-mentioned instances needed)*
 
 ### Germany
-* https://jitsi.rocks
 * https://meet.chaosdata.de
-* https://meet.linus-neumann.de
-* https://meet.ffmuc.net
 * https://jitsi.is
-* https://jitsi.forensictaco.net
-* https://jitsi.fem.tu-ilmenau.de
 * https://meet.moeritz.cc
-* https://meet.domov.de 
+* https://meet.domov.de
 * https://meet.bitblaze.io
-* https://jitsi-wue.ddns.net
 * https://jitsi.arl.wtf
-* https://meet.golem.de
-* https://jitsi.hamburg.freifunk.net
 * https://meet.f3n-ac.de
 * https://jitsi.freifunk-duesseldorf.de
 * https://chat01.kuketz-meet.de
@@ -90,30 +78,29 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://callme.tadaa.cloud
 * https://meet.koutakou.pm
 * https://jitsi.cheezecake.ovh
-* https://visio.colibris-outilslibres.org 
-* https://suricate.tv 
-* https://jitsi.riot.im
-* https://meet.roflcopter.fr 
-* https://meet.devloprog.org 
+* https://visio.colibris-outilslibres.org
+* https://suricate.tv
+* https://meet.roflcopter.fr
+* https://meet.devloprog.org
 * https://framatalk.grifon.fr
-* https://meet.tedomum.net 
-* https://allo.bim.land 
+* https://meet.tedomum.net
+* https://allo.bim.land
 * https://jitsi.hivane.net
 * https://visio.opportunis.me
-* https://conf.underworld.fr 
+* https://conf.underworld.fr
 * https://meet.fab-l3.org
-* https://framatalk.org 
+* https://framatalk.org
 * https://meeting.rezopole.net
 * https://framatalk.jesuisfrancobelge.eu
 * https://talk.fdn.fr
-* https://meet.drycat.fr 
+* https://meet.drycat.fr
 * https://meet.nevers-libre.org
-* https://meet.artifaille.fr 
+* https://meet.artifaille.fr
 * https://callme.tadaa.cloud
-* https://jitsi.hadoly.fr 
+* https://jitsi.hadoly.fr
 * https://jitsi.milkywan.fr
 * https://jitsi.videodulib.re
-* https://visio.paquerette.eu 
+* https://visio.paquerette.eu
 
 ### Belgium
 
@@ -125,8 +112,8 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 
 ### Italy
 
-* https://jitsi.linux.it 
-* https://jitsi2.linux.it
+* [jitsi.linux.it](https://jitsi.linux.it/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.linux.it)
+* [jitsi2.linux.it](https://jitsi2.linux.it/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi2.linux.it)
 
 ### Netherlands
 
@@ -148,7 +135,6 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://meet.raksha.ch
 * https://blabla.aquilenet.fr
 * https://webcall.paulla.asso.fr
-* https://video.beic.it
 * https://meet.evolix.org
 * https://jitsi.debamax.com
 * https://webconf.viviers-fibre.net
