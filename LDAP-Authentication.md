@@ -1,0 +1,71 @@
+# LDAP authentication for jitsi-meet
+
+I have managed to enable LDAP authentication for my basic installation on a debian machine. The following is what was necessary to doso:
+
+Install the required prosody modules packages:
+
+```
+sudo apt-get install prosody-modules
+```
+
+Configure the LDAP module in `/etc/prosody/conf.avail/ldap.cfg.lua`
+
+```
+-- https://modules.prosody.im/mod_lib_ldap.html
+-- https://modules.prosody.im/mod_auth_ldap2.html
+authentication = 'ldap2'
+
+ldap = {
+    hostname = 'ldap.example.com',
+    bind_dn = 'cn=admin,dc=example,dc=com',
+    bind_password = 's3cr37',
+    use_tls = true,
+    user = {
+        usernamefield = 'uid',
+        basedn = 'ou=people,dc=example,dc=com',
+        filter = '(objectClass=*)',
+	-- admin?
+        --namefield = 'cn',
+    },
+}
+```
+
+Link the configuration into the config directory:
+
+```
+ln -sf /etc/prosody/conf.avail/ldap.cfg.lua /etc/prosody/conf.d/
+```
+
+Add the following line to `/etc/prosody/prosody.cfg.lua`. I have added this in front of the final include. It might be possible to just include it into the `ldap.cfg.lua` from above.
+
+[TODO] perhaps someone can explain what this is for?
+
+```
+consider_bosh_secure = true
+```
+
+To finally enable LDAP authentication, edit  `/etc/prosody/conf.avail/jitsi.example.com.cfg.lua` and change the authentication to ldap2:
+
+```
+authentication = "ldap2"
+```
+
+Finally restart the modified service:
+
+```
+sudo service prosody restart
+```
+
+## Remarks
+
+It'd be nice to have a way so only newly created rooms require authentication, but allow guests to join without. I have tried to enable `anonymousdomain` in `/etc/jitsi/meet/jitsi.example.com-config.js` and adding a virtual host to `/etc/prosody/conf.avail/jitsi.example.com.cfg.lua`, but this just undid the authentication completely?
+
+```
+// anonymousdomain: 'guest.jitsi.example.com',
+```
+
+```
+VirtualHost "guest.jitsi.example.com"
+    authentication = "anonymous"
+    c2s_require_encryption = false
+```
