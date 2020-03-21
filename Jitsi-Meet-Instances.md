@@ -114,6 +114,7 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 
 ### Italy
 
+* https://meet.alps.one
 * [jitsi.linux.it](https://jitsi.linux.it/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.linux.it)
 * [jitsi2.linux.it](https://jitsi2.linux.it/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi2.linux.it)
 
