@@ -79,7 +79,7 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://talk.fdn.fr
 * https://callme.tadaa.cloud
 * https://meet.koutakou.pm
-* https://jitsi.cheezecake.ovh
+* https://jitsi.q2r.net/
 * https://visio.colibris-outilslibres.org
 * https://suricate.tv
 * https://meet.roflcopter.fr
@@ -103,7 +103,6 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://jitsi.milkywan.fr
 * https://jitsi.videodulib.re
 * https://visio.paquerette.eu
-* https://jitsi.q2r.net/
 
 ### Belgium
 
