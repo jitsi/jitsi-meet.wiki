@@ -14,6 +14,7 @@ See [How to contribute](https://github.com/jitsi/jitsi-meet/blob/master/CONTRIBU
 * [Etherpad addition](https://github.com/jitsi/jitsi-meet/wiki/Etherpad-addition-example)  
 * [nginx SSL example](https://github.com/jitsi/jitsi-meet/wiki/nginx-SSL-example)  
 * [Jitsi Meet with Cordova](https://github.com/jitsi/jitsi-meet/wiki/Using-Jitsi-Meet-React-Native-SDK-with-Cordova)  
+* [LDAP Authentication](LDAP-Authentication)
 
 #### Installation tutorials
 
