@@ -7,8 +7,8 @@
 
 ### SSL Enabled (Secure Data Transfer):
 
-* [meet.adminforge.de](https://meet.adminforge.de/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.adminforge.de)
 * [meet.alps.one](https://meet.alps.one/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.alps.one)
+* [meet.adminforge.de](https://meet.adminforge.de/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.adminforge.de)
 * [framatalk.org](https://framatalk.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=framatalk.org)
 * [talk.snopyta.org](https://talk.snopyta.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=talk.snopyta.org)
 * [calls.disroot.org](https://calls.disroot.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=calls.disroot.org)
@@ -51,8 +51,8 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 *(feel free to add other servers you know of here, sorting against earlier-mentioned instances needed)*
 
 ### Germany
-* https://meet.chaosdata.de
 * https://meet.alps.one
+* https://meet.chaosdata.de
 * https://jitsi.is
 * https://meet.moeritz.cc
 * https://meet.domov.de
