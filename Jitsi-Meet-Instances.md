@@ -103,6 +103,7 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://jitsi.milkywan.fr
 * https://jitsi.videodulib.re
 * https://visio.paquerette.eu
+* https://jitsi.q2r.net/
 
 ### Belgium
 
