@@ -37,7 +37,7 @@
 * [de-fsn-2.jitsi.rocks](https://de-fsn-2.jitsi.rocks/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=de-fsn-2.jitsi.rocks)
 * [fi-hel-1.jitsi.rocks](https://fi-hel-1.jitsi.rocks/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=fi-hel-1.jitsi.rocks)
 * [fi-hel-2.jitsi.rocks](https://fi-hel-2.jitsi.rocks/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=fi-hel-2.jitsi.rocks)
-* [meet.freifunk-rhein-sieg.net](https://meet.freifunk-rhein-sieg.net/) - Issuer: Let's Encrypt [Verification] https://www.ssllabs.com/ssltest/analyze.html?d=meet.freifunk-rhein-sieg.net
+* [meet.freifunk-rhein-sieg.net](https://meet.freifunk-rhein-sieg.net/) - Issuer: Let's Encrypt [Verification] (https://www.ssllabs.com/ssltest/analyze.html?d=meet.freifunk-rhein-sieg.net)
 
 ### Running with an incorrect/self signed SSL certificate:
 
