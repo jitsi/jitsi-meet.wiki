@@ -52,31 +52,49 @@
 as decentralized additive approach to lessen the load on https://meet.jit.si/
 
 *(feel free to add other servers you know of here, sorting against earlier-mentioned instances needed)*
-
 ### Germany
-* https://meet.alps.one
+
+*for a subset collected by the folks at Chaos Computer Club, see [pads.ccc.de/jitsiliste](https://pads.ccc.de/jitsiliste)*
+
+
+* https://jitsi.rocks
+* https://meet.jitsi.world
 * https://meet.chaosdata.de
+* https://meet.linus-neumann.de
+* https://meet.ffmuc.net
 * https://jitsi.is
+* https://jitsi.forensictaco.net
+* https://jitsi.fem.tu-ilmenau.de
 * https://meet.moeritz.cc
-* https://meet.domov.de
+* https://meet.domov.de 
 * https://meet.bitblaze.io
+* https://jitsi-wue.ddns.net
 * https://jitsi.arl.wtf
-* https://meet.f3n-ac.de
+* https://meet.golem.de
+* https://konf.ddns.net
+* https://jitsi.hamburg.freifunk.net
+* https://meet.freifunk-rhein-sieg.net/
 * https://jitsi.freifunk-duesseldorf.de
-* https://chat01.kuketz-meet.de
+* https://meet.ffrn.de
+* https://meet.f3n-ac.de
+* https://www.kuketz-meet.de
 * https://freejitsi01.netcup.net
 * https://meet.cybercyber.digital
 * https://jitsi.php-friends.de
 * https://jitsi.flyingcircus.io
 * https://jitsi.v3g.de
 * https://xeon.omata.de
-* https://meet.ffrn.de
 * https://meet.leinelab.org
 * https://jitsi.timlukas.de
 * https://jitsi.osna.social
-* https://meet.freifunk-rhein-sieg.net
+* https://meet.alps.one
+* https://jitsi.q2r.net
 * https://meet.schnuud.de
+* https://meet.corrently.cloud
 * ...
+
+
+*(feel free to add other servers you know of here)*
 
 ### France (partly sourced via [Framasoft/Framatalk](https://framatalk.org/accueil/fr/info/))
 
@@ -85,53 +103,27 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://callme.tadaa.cloud
 * https://meet.koutakou.pm
 * https://jitsi.q2r.net/
-* https://visio.colibris-outilslibres.org
-* https://suricate.tv
-* https://meet.roflcopter.fr
-* https://meet.devloprog.org
+* https://visio.colibris-outilslibres.org 
+* https://suricate.tv 
+* https://jitsi.riot.im
+* https://meet.roflcopter.fr 
 * https://framatalk.grifon.fr
-* https://meet.tedomum.net
-* https://allo.bim.land
+* https://meet.tedomum.net 
+* https://allo.bim.land 
 * https://jitsi.hivane.net
 * https://visio.opportunis.me
-* https://conf.underworld.fr
 * https://meet.fab-l3.org
-* https://framatalk.org
+* https://framatalk.org 
 * https://meeting.rezopole.net
 * https://framatalk.jesuisfrancobelge.eu
 * https://talk.fdn.fr
-* https://meet.drycat.fr
+* https://meet.drycat.fr 
 * https://meet.nevers-libre.org
-* https://meet.artifaille.fr
+* https://meet.artifaille.fr 
 * https://callme.tadaa.cloud
-* https://jitsi.hadoly.fr
+* https://jitsi.hadoly.fr 
 * https://jitsi.milkywan.fr
 * https://jitsi.videodulib.re
-* https://visio.paquerette.eu
-
-### Belgium
-
-* https://jitsi-1.belnet.be
-
-### Switzerland
-
-* https://open.meet.switch.ch
-
-### Italy
-
-* https://meet.alps.one
-* [jitsi.linux.it](https://jitsi.linux.it/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.linux.it)
-* [jitsi2.linux.it](https://jitsi2.linux.it/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi2.linux.it)
-
-### Netherlands
-
-* https://jitsi.tuxis.net
-* https://meetme.bit.nl
-* https://videobelpilot.surf.nl
-
-### unsorted & other countries (?)
-
-* https://meet.collective.tools
 * https://talk.youthforclimate.fr
 * https://jitsi.zwindler.fr
 * https://jitsi.silentt.fr
@@ -140,23 +132,48 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://jitsi.nextmap.io
 * https://meet.librement-votre.fr
 * https://visio.yujo.fr
-* https://calls.disroot.org
-* https://talk.pizzas.ze.cx
-* https://meet.raksha.ch
 * https://blabla.aquilenet.fr
 * https://webcall.paulla.asso.fr
 * https://meet.evolix.org
 * https://jitsi.debamax.com
 * https://webconf.viviers-fibre.net
-* https://jitsi.brainmill.com
 * https://visio-conference.supras.io
 * https://videoconf.wevox.eu
 * https://visio.ironie.fr
-* https://jitsi.parinux.org
-* https://jitsi.angristan.xyz
-* https://jitsi.minzord.eu.org
-* https://valde.live
 * https://videoconf.faimaison.net
 * https://meet.lacaveatonton.ovh
+
+### Belgium
+
+* https://jitsi-1.belnet.be
+
+### Switzerland
+
+* https://open.meet.switch.ch
+* https://meet.raksha.ch
+
+### Italy
+
+* https://jitsi.linux.it 
+* https://jitsi2.linux.it
+* https://meet.alps.one
+* https://video.beic.it
+
+
+### Netherlands
+  
+* https://jitsi.tuxis.net
+* https://meetme.bit.nl
+* https://videobelpilot.surf.nl
+* https://calls.disroot.org
+
+### Sweden
+
+* https://meet.collective.tools
+* https://jitsi.brainmill.com
+
+### unsorted & other countries (?)
+
+* https://talk.pizzas.ze.cx
+* https://valde.live
 * https://meet.koutakou.pm
-* https://visio.lafranceinsoumise.fr
