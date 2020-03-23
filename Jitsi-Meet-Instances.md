@@ -74,6 +74,7 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://jitsi.timlukas.de
 * https://jitsi.osna.social
 * https://meet.freifunk-rhein-sieg.net
+* https://meet.schnuud.de
 * ...
 
 ### France (partly sourced via [Framasoft/Framatalk](https://framatalk.org/accueil/fr/info/))
