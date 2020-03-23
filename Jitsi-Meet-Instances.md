@@ -4,9 +4,7 @@
 * [meet.jit.si](https://meet.jit.si/)
 * [8x8.vc](https://8x8.vc/)
 
-## List of public Jitsi Meet instances
-
-### User- and/or community-run jit.si instances by country
+## User- and/or community-run jit.si instances by country
 
 as decentralized additive approach to lessen the load on https://meet.jit.si/
 
