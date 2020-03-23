@@ -2,6 +2,7 @@
 
 ## Official instances
 * [meet.jit.si](https://meet.jit.si/)
+* [8x8.vc](https://8x8.vc/)
 
 ## List of public Jitsi Meet instances
 
