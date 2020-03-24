@@ -56,16 +56,25 @@ Finally restart the modified service:
 sudo service prosody restart
 ```
 
-## Remarks
+## Hosts + Guests
 
-It'd be nice to have a way so only newly created rooms require authentication, but allow guests to join without. I have tried to enable `anonymousdomain` in `/etc/jitsi/meet/jitsi.example.com-config.js` and adding a virtual host to `/etc/prosody/conf.avail/jitsi.example.com.cfg.lua`, but this just undid the authentication completely?
+To configure jitsi so that authenticated hosts can create rooms and guests can join, I followed the example for [Jicofo - Secure domains](https://github.com/jitsi/jicofo#secure-domain)
 
-```
-// anonymousdomain: 'guest.jitsi.example.com',
-```
-
+In `/etc/prosody/conf.avail/jitsi.example.com.cfg.lua` add a VirtualHost:
 ```
 VirtualHost "guest.jitsi.example.com"
     authentication = "anonymous"
     c2s_require_encryption = false
 ```
+
+In `/etc/jitsi/meet/jitsi.example.com-config.js` enable and modify the line:
+```
+anonymousdomain: 'guest.jitsi.example.com',
+```
+
+In `/etc/jitsi/jicofo/sip-communicator.properties` add:
+```
+org.jitsi.jicofo.auth.URL=XMPP:jitsi.example.com
+```
+
+I am not using jigasi, so you have to follow the above link and check that configuration.
