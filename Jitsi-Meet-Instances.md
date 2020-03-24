@@ -110,10 +110,10 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://open.meet.switch.ch
 * https://meet.raksha.ch
 * https://vidconf.tech4good.ch (free for associations, nonprofits usage)
-* https://www.free-solutions.org (last updated, with audio record)
-* https://swisschat.free-solutions.org
-* https://tel.free-solutions.org 
-* https://eelo.free-solutions.org
+* https://www.free-solutions.org (last updated, with audio record) unstuned Google
+* https://swisschat.free-solutions.org (unstuned Google)
+* https://tel.free-solutions.org (unstuned Google)
+* https://eelo.free-solutions.org (unstuned Google)
 * https://noalyss.free-solutions.org (https://www.noalyss.eu/)
 
 ### Italy
@@ -134,6 +134,10 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 
 * https://meet.collective.tools
 * https://jitsi.brainmill.com
+
+### UK
+
+* https://visio.ecloud.global/ (Google unstuned)
 
 ### unsorted & other countries (?)
 
