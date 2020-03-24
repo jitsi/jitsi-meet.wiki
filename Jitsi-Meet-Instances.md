@@ -49,6 +49,7 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://meet.corrently.cloud
 * https://meet.darmstadt.social
 * https://meet.ubergeek.cx/
+* https://meet.no42.org/
 * ...
 
 *(feel free to add other servers you know of here)*
