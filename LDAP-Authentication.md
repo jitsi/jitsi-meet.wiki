@@ -8,7 +8,9 @@ Install the necessary `prosody-modules` and its recommended `lua-ldap` package:
 sudo apt-get install prosody-modules lua-ldap
 ```
 
-Note: If you want to install with luarocks, at least on current versions of Ubuntu the distribution version of luarocks is 5.1 but 5.2 is required. In this case you need to manually install luarocks 5.2 as described here: https://stackoverflow.com/a/39761123
+TODO: Difference to lualdap? Do both work (I have lualdap working).
+
+Note: If you want to install lualdap with luarocks, at least on current versions of Ubuntu the distribution version of luarocks is 5.1 but 5.2 is required. In this case you need to manually install luarocks 5.2 as described here: https://stackoverflow.com/a/39761123
 
 Configure the LDAP module in `/etc/prosody/conf.avail/ldap.cfg.lua`
 
