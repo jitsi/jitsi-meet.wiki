@@ -78,3 +78,9 @@ org.jitsi.jicofo.auth.URL=XMPP:jitsi.example.com
 ```
 
 I am not using jigasi, so you have to follow the above link and check that configuration.
+
+Finally restart the modified services and refresh your browser:
+
+```
+sudo service prosody restart; sudo service jicofo restart
+```
