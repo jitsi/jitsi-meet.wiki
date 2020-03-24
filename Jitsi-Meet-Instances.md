@@ -110,6 +110,7 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://open.meet.switch.ch
 * https://meet.raksha.ch
 * https://vidconf.tech4good.ch Pour les associations
+* https://www.free-solutions.org
 
 ### Italy
 
