@@ -36,10 +36,7 @@ Link the configuration into the config directory:
 ln -sf /etc/prosody/conf.avail/ldap.cfg.lua /etc/prosody/conf.d/
 ```
 
-Add the following line to `/etc/prosody/prosody.cfg.lua`. I have added this in front of the final include. It might be possible to just include it into the `ldap.cfg.lua` from above.
-
-[TODO] perhaps someone can explain what this is for?
-
+Add the following line to `/etc/prosody/prosody.cfg.lua`. I have added this in front of the final include. It might be possible to just include it into the `ldap.cfg.lua` from above. It is to allow BOSH connections when requiring encryption, even if unencrypted (see https://prosody.im/doc/modules/mod_bosh).
 ```
 consider_bosh_secure = true
 ```
