@@ -2,10 +2,10 @@
 
 I have managed to enable LDAP authentication for my basic installation on a debian machine. The following is what was necessary to doso:
 
-Install the required prosody modules packages:
+Install the necessary `prosody-modules` and its recommended `lua-ldap` package:
 
 ```
-sudo apt-get install prosody-modules
+sudo apt-get install prosody-modules lua-ldap
 ```
 
 Configure the LDAP module in `/etc/prosody/conf.avail/ldap.cfg.lua`
