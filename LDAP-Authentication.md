@@ -8,10 +8,11 @@ Install the necessary `prosody-modules` and its recommended `lua-ldap` package:
 sudo apt-get install prosody-modules lua-ldap
 ```
 
-TODO: Difference to lualdap? Do both work (I have lualdap working).
+> TODO: Difference to lualdap? Do both work (I have lualdap working).
+> [Balu]: Probably just a different package name on Ubuntu?
 
-Note: If you want to install lualdap with luarocks, at least on current versions of Ubuntu the distribution version of luarocks is 5.1 but 5.2 is required. In this case you need to manually install luarocks 5.2 as described here: https://stackoverflow.com/a/39761123
-Then install the SSL 1.0 headers `apt-get install libssl1.0-dev`, followed by `luarocks-5.2 install lualdap && luarocks-5.2 install luacrypto && luarocks-5.2 install jwt-jitsi`
+> **Note:** If you want to install lualdap with luarocks, at least on current versions of Ubuntu the distribution version of luarocks is 5.1 but 5.2 is required. In this case you need to manually install luarocks 5.2 as described here: https://stackoverflow.com/a/39761123
+> Then install the SSL 1.0 headers `apt-get install libssl1.0-dev`, followed by `luarocks-5.2 install lualdap && luarocks-5.2 install luacrypto && luarocks-5.2 install jwt-jitsi`
 
 Configure the LDAP module in `/etc/prosody/conf.avail/ldap.cfg.lua`
 
@@ -42,6 +43,7 @@ ln -sf /etc/prosody/conf.avail/ldap.cfg.lua /etc/prosody/conf.d/
 ```
 
 Add the following line to `/etc/prosody/prosody.cfg.lua`. I have added this in front of the final include. It might be possible to just include it into the `ldap.cfg.lua` from above. It is to allow BOSH connections when requiring encryption, even if unencrypted (see https://prosody.im/doc/modules/mod_bosh).
+
 ```
 consider_bosh_secure = true
 ```
