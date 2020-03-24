@@ -109,8 +109,12 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 
 * https://open.meet.switch.ch
 * https://meet.raksha.ch
-* https://vidconf.tech4good.ch Pour les associations
-* https://www.free-solutions.org
+* https://vidconf.tech4good.ch (free for associations, nonprofits usage)
+* https://www.free-solutions.org (last updated, with audio record)
+* https://swisschat.free-solutions.org
+* https://tel.free-solutions.org 
+* https://eelo.free-solutions.org
+* https://noalyss.free-solutions.org (https://www.noalyss.eu/)
 
 ### Italy
 
