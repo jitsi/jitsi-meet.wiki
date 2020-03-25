@@ -10,6 +10,7 @@ sudo apt-get install prosody-modules lua-ldap
 
 > TODO: Difference to lualdap? Do both work (I have lualdap working).
 > [Balu]: Probably just a different package name on Ubuntu?
+> [andreas]: They both exist on my machine - not sure if they are any different though
 
 > **Note:** If you want to install lualdap with luarocks, at least on current versions of Ubuntu the distribution version of luarocks is 5.1 but 5.2 is required. In this case you need to manually install luarocks 5.2 as described here: https://stackoverflow.com/a/39761123
 > Then install the SSL 1.0 headers `apt-get install libssl1.0-dev`, followed by `luarocks-5.2 install lualdap && luarocks-5.2 install luacrypto && luarocks-5.2 install jwt-jitsi`
