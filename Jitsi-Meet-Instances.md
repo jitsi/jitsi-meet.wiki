@@ -48,10 +48,11 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://meet.schnuud.de
 * https://meet.corrently.cloud
 * https://meet.darmstadt.social
-* https://meet.ubergeek.cx/
-* https://meet.no42.org/
+* https://meet.ubergeek.cx
+* https://meet.no42.org
 * https://meet.adminforge.de
 * https://meet2.adminforge.de
+* https://jitsi.hbs.ac
 * ...
 
 *(feel free to add other servers you know of here)*
