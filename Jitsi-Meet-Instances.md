@@ -60,6 +60,7 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://meet.neanderfunk.de/
 * https://jitsi.piratenpartei-duesseldorf.de/
 * https://meet.piratenpartei-sh.de/
+* https://meet.weimarnetz.de/
 * ...
 
 *(feel free to add other servers you know of here)*
