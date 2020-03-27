@@ -13,6 +13,8 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 
 *for a subset collected by the folks at Chaos Computer Club, see [pads.ccc.de/jitsiliste](https://pads.ccc.de/jitsiliste)*
 
+* https://jitsi.sixtopia.net
+* https://meet.cyber4edu.org
 * https://jitsi.rocks
 * https://meet.jitsi.world
 * https://meet.chaosdata.de
