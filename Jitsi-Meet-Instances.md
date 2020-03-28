@@ -119,6 +119,10 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 
 * https://jitsi-1.belnet.be
 
+### Austria
+
+* https://fairmeeting.net
+
 ### Switzerland
 
 * https://open.meet.switch.ch
