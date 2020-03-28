@@ -176,6 +176,10 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://valde.live
 * https://meet.koutakou.pm
 
+### Spain
+
+* https://meet.guifi.net/
+
 ---
 ## Latin America
 
