@@ -64,6 +64,7 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://meet.weimarnetz.de/
 * https://meet.fyber.space/
 * https://meet.alpha.berlin
+* * [talk.snopyta.org](https://talk.snopyta.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=talk.snopyta.org)
 * ...
 
 *(feel free to add other servers you know of here)*
@@ -176,8 +177,6 @@ older list, may include duplicates with above, SSL status tracked
 
 ### SSL Enabled (Secure Data Transfer):
 
-
-* [talk.snopyta.org](https://talk.snopyta.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=talk.snopyta.org)
 * [calls.disroot.org](https://calls.disroot.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=calls.disroot.org)
 * [meet.nixnet.xyz](https://meet.nixnet.xyz) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.nixnet.xyz)
 * [jitsi.riot.im](https://jitsi.riot.im/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.riot.im)
