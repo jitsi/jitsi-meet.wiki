@@ -164,6 +164,13 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://meet.koutakou.pm
 
 ---
+## Latin America
+
+### Argentina
+* https://jitsi.amikoop.coop/
+
+
+---
 
 older list, may include duplicates with above, SSL status tracked
 
