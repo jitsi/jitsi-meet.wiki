@@ -181,6 +181,7 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 ### Spain
 
 * https://meet.guifi.net/
+* http://Jitsi.komun.org
 
 ---
 ## Latin America
