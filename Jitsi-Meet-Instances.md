@@ -52,7 +52,7 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://meet.darmstadt.social
 * https://meet.ubergeek.cx
 * https://meet.no42.org
-* https://meet.adminforge.de
+* https://meet.adminforge.de  - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.adminforge.de)
 * https://meet2.adminforge.de
 * https://jitsi.hbs.ac
 * https://meet.cybernauts.science
@@ -68,7 +68,7 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 
 *(feel free to add other servers you know of here)*
 
-### France (partly sourced via [Framasoft/Framatalk](https://framatalk.org/accueil/fr/info/))
+### France (partly sourced via [Framasoft/Framatalk](https://framatalk.org/accueil/fr/info/)) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=framatalk.org)
 
 * https://ensemble.scaleway.com
 * https://talk.fdn.fr
@@ -137,8 +137,8 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 ### Italy
 
 * https://jitsi.linux.it 
-* https://jitsi2.linux.it
-* https://meet.alps.one
+* https://jitsi2.linux.it 
+* https://meet.alps.one  - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.alps.one)
 * https://video.beic.it
 
 
@@ -176,9 +176,7 @@ older list, may include duplicates with above, SSL status tracked
 
 ### SSL Enabled (Secure Data Transfer):
 
-* [meet.alps.one](https://meet.alps.one/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.alps.one)
-* [meet.adminforge.de](https://meet.adminforge.de/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.adminforge.de)
-* [framatalk.org](https://framatalk.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=framatalk.org)
+
 * [talk.snopyta.org](https://talk.snopyta.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=talk.snopyta.org)
 * [calls.disroot.org](https://calls.disroot.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=calls.disroot.org)
 * [meet.nixnet.xyz](https://meet.nixnet.xyz) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.nixnet.xyz)
