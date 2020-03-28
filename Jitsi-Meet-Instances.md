@@ -123,6 +123,8 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://visio.ironie.fr
 * https://videoconf.faimaison.net
 * https://meet.lacaveatonton.ovh
+* https://meet.alolise.org
+* https://rendez-vous.renater.fr/
 
 ### Belgium
 
