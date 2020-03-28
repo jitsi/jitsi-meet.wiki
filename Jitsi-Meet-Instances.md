@@ -15,13 +15,18 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 
 * https://jitsi.sixtopia.net
 * https://meet.cyber4edu.org
-* https://jitsi.rocks
+* [de-nue-1.jitsi.rocks](https://de-nue-1.jitsi.rocks/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=de-nue-1.jitsi.rocks)
+* [de-nue-2.jitsi.rocks](https://de-nue-2.jitsi.rocks/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=de-nue-2.jitsi.rocks)
+* [de-fsn-1.jitsi.rocks](https://de-fsn-1.jitsi.rocks/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=de-fsn-1.jitsi.rocks)
+* [de-fsn-2.jitsi.rocks](https://de-fsn-2.jitsi.rocks/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=de-fsn-2.jitsi.rocks)
+* [fi-hel-1.jitsi.rocks](https://fi-hel-1.jitsi.rocks/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=fi-hel-1.jitsi.rocks)
+* [fi-hel-2.jitsi.rocks](https://fi-hel-2.jitsi.rocks/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=fi-hel-2.jitsi.rocks)
 * https://meet.jitsi.world
 * https://meet.chaosdata.de
 * https://meet.linus-neumann.de
-* https://meet.ffmuc.net
+* [meet.ffmuc.net](https://meet.ffmuc.net/) - Issuer:  Cloudflare [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.ffmuc.net)
 * https://jitsi.is
-* https://jitsi.forensictaco.net
+* [jitsi.forensictaco.net](https://jitsi.forensictaco.net/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.forensictaco.ne)
 * https://jitsi.fem.tu-ilmenau.de
 * https://meet.moeritz.cc
 * https://meet.domov.de 
@@ -30,8 +35,8 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://jitsi.arl.wtf
 * https://meet.golem.de
 * https://konf.ddns.net
-* https://jitsi.hamburg.freifunk.net
-* https://meet.freifunk-rhein-sieg.net/
+* [jitsi.hamburg.freifunk.net](https://jitsi.hamburg.freifunk.net/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hamburg.freifunk.net)
+* [meet.freifunk-rhein-sieg.net](https://meet.freifunk-rhein-sieg.net/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.freifunk-rhein-sieg.net)
 * https://jitsi.freifunk-duesseldorf.de
 * https://meet.ffrn.de
 * https://meet.f3n-ac.de
@@ -48,7 +53,7 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://meet.alps.one
 * https://jitsi.q2r.net
 * https://meet.schnuud.de
-* https://meet.corrently.cloud
+* [meet.corrently.cloud](https://meet.corrently.cloud/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.corrently.cloud)
 * https://meet.darmstadt.social
 * https://meet.ubergeek.cx
 * https://meet.no42.org
@@ -64,7 +69,10 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://meet.weimarnetz.de/
 * https://meet.fyber.space/
 * https://meet.alpha.berlin
-* * [talk.snopyta.org](https://talk.snopyta.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=talk.snopyta.org)
+* [talk.snopyta.org](https://talk.snopyta.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=talk.snopyta.org)
+* [jitsi.fem.tu-ilmenau.de](https://jitsi.fem.tu-ilmenau.de/) - Issuer:  TU Ilmenau [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.fem.tu-ilmenau.de)
+* [meet.spielmannsolutions.com](https://meet.spielmannsolutions.com/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.spielmannsolutions.com)
+* [meet.linus-neumann.de](https://meet.linus-neumann.de/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.linus%2dneumann.de)
 * ...
 
 *(feel free to add other servers you know of here)*
@@ -75,7 +83,7 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://talk.fdn.fr
 * https://callme.tadaa.cloud
 * https://meet.koutakou.pm
-* https://jitsi.q2r.net/
+* [jitsi.q2r.net](https://jitsi.q2r.net/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.q2r.net)
 * https://visio.colibris-outilslibres.org 
 * https://suricate.tv 
 * https://jitsi.riot.im
@@ -122,7 +130,7 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 
 ### Austria
 
-* https://fairmeeting.net
+* [fairmeeting.net](https://fairmeeting.net/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=fairmeeting.net)
 
 ### Switzerland
 
@@ -140,14 +148,18 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://jitsi.linux.it 
 * https://jitsi2.linux.it 
 * https://meet.alps.one  - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.alps.one)
-* https://video.beic.it
-
+* [video.beic.it](https://video.beic.it/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=video.beic.it)
+* [befair2.iorestoacasa.work](https://befair2.iorestoacasa.work) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=befair2.iorestoacasa.work)
+* [befair1.iorestoacasa.work](https://befair1.iorestoacasa.work) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=befair1.iorestoacasa.work)
+* [seeweb1.iorestoacasa.work](https://seeweb1.iorestoacasa.work) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=seeweb1.iorestoacasa.work)
+* [jitsi.unicorni.team](https://jitsi.unicorni.team/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.unicorni.team)
+* [webmeeting.opensolution.it](https://webmeeting.opensolution.it/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=webmeeting.opensolution.it)
 
 ### Netherlands
   
 * https://meetme.bit.nl
 * https://videobelpilot.surf.nl
-* https://calls.disroot.org
+* [calls.disroot.org](https://calls.disroot.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=calls.disroot.org)
 
 ### Sweden
 
@@ -173,38 +185,20 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 
 ---
 
-older list, may include duplicates with above, SSL status tracked
+## International
 
 ### SSL Enabled (Secure Data Transfer):
 
-* [calls.disroot.org](https://calls.disroot.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=calls.disroot.org)
+
 * [meet.nixnet.xyz](https://meet.nixnet.xyz) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.nixnet.xyz)
-* [jitsi.riot.im](https://jitsi.riot.im/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.riot.im)
-* [fairmeeting.net](https://fairmeeting.net/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=fairmeeting.net)
-* [video.beic.it](https://video.beic.it/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=video.beic.it)
 * [meet.equalit.ie](https://meet.equalit.ie) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.equalit.ie)
-* [jitsi.fem.tu-ilmenau.de](https://jitsi.fem.tu-ilmenau.de/) - Issuer:  TU Ilmenau [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.fem.tu-ilmenau.de)
-* [meet.spielmannsolutions.com](https://meet.spielmannsolutions.com/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.spielmannsolutions.com)
-* [meet.golem.de](https://meet.golem.de/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.golem.de)
-* [jitsi.hamburg.freifunk.net](https://jitsi.hamburg.freifunk.net/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hamburg.freifunk.net)
-* [befair2.iorestoacasa.work](https://befair2.iorestoacasa.work) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=befair2.iorestoacasa.work)
-* [befair1.iorestoacasa.work](https://befair1.iorestoacasa.work) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=befair1.iorestoacasa.work)
-* [seeweb1.iorestoacasa.work](https://seeweb1.iorestoacasa.work) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=seeweb1.iorestoacasa.work)
-* [jitsi.unicorni.team](https://jitsi.unicorni.team/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.unicorni.team)
-* [webmeeting.opensolution.it](https://webmeeting.opensolution.it/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=webmeeting.opensolution.it)
 * [jitsi-wue.ddns.net](https://jitsi-wue.ddns.net/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi%2dwue.ddns.net)
-* [meet.ffmuc.net](https://meet.ffmuc.net/) - Issuer:  Cloudflare [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.ffmuc.net)
-* [meet.linus-neumann.de](https://meet.linus-neumann.de/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.linus%2dneumann.de)
-* [jitsi.forensictaco.net](https://jitsi.forensictaco.net/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.forensictaco.ne)
-* [jitsi.q2r.net](https://jitsi.q2r.net/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.q2r.net)
-* [de-nue-1.jitsi.rocks](https://de-nue-1.jitsi.rocks/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=de-nue-1.jitsi.rocks)
-* [de-nue-2.jitsi.rocks](https://de-nue-2.jitsi.rocks/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=de-nue-2.jitsi.rocks)
-* [de-fsn-1.jitsi.rocks](https://de-fsn-1.jitsi.rocks/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=de-fsn-1.jitsi.rocks)
-* [de-fsn-2.jitsi.rocks](https://de-fsn-2.jitsi.rocks/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=de-fsn-2.jitsi.rocks)
-* [fi-hel-1.jitsi.rocks](https://fi-hel-1.jitsi.rocks/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=fi-hel-1.jitsi.rocks)
-* [fi-hel-2.jitsi.rocks](https://fi-hel-2.jitsi.rocks/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=fi-hel-2.jitsi.rocks)
-* [meet.freifunk-rhein-sieg.net](https://meet.freifunk-rhein-sieg.net/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.freifunk-rhein-sieg.net)
-* [meet.corrently.cloud](https://meet.corrently.cloud/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.corrently.cloud)
+
+
+
+
+
+
 
 ### Running with an incorrect/self signed SSL certificate:
 
