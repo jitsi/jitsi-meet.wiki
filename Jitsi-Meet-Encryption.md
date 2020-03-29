@@ -1,4 +1,4 @@
-Being WebRTC compatible, and running in a browser-like environment, the encryption is provided by such environment.
+Being WebRTC compatible, and running in a browser-like environment, the encryption is provided by this environment.
 
 WebRTC mandates SRTP-DTLS to be used, so that's what's used in Jitsi Meet. You can find some [more detail about the ciphers and hashes here](https://www.callstats.io/blog/2018/05/16/a-explaining-the-secure-real-time-transport-protocol-srtp).  
 
