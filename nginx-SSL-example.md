@@ -27,13 +27,13 @@ server {
       # global SSL options with Perfect Forward Secrecy (PFS) high strength ciphers
       # first. PFS ciphers are those which start with ECDHE which means (EC)DHE
       # which stands for (Elliptic Curve) Diffie-Hellman Ephemeral.
-      ssl_ciphers ECDHE-RSA-AES256-GCM-SHA384:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-SHA384:ECDHE-RSA-AES128-SHA256:ECDHE-RSA-AES128-SHA:ECDHE-RSA-AES256-SHA;
-      ssl_ecdh_curve secp521r1;
+      ssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-CHACHA20-POLY1305:DHE-RSA-AES128-GCM-SHA256:DHE-RSA-AES256-GCM-SHA384;
       ssl_protocols TLSv1.2 TLSv1.3;
-      ssl_session_timeout 5m;  #SPDY timeout=180sec, keepalive=20sec; connection close=session expires
-      ssl_session_cache shared:SSL:12m;
+      ssl_session_timeout 1d;
+      ssl_session_cache shared:MozSSL:10m;  # about 40000 sessions
       resolver 8.8.8.8;
       ssl_stapling on;
+      ssl_stapling_verify on;
 
       # this are optional but recommended Security Headers
       # thats the HSTS Header - it will enforce that all connections regarding this host and the subdomains will only used with encryption
