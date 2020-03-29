@@ -168,10 +168,11 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * [webmeeting.opensolution.it](https://webmeeting.opensolution.it/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=webmeeting.opensolution.it)
 
 ### Netherlands
-  
-* https://meetme.bit.nl
-* https://videobelpilot.surf.nl
+
+* [beeldbellen.vc4all.nl](https://beeldbellen.vc4all.nl) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=beeldbellen.vc4all.nl)
 * [calls.disroot.org](https://calls.disroot.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=calls.disroot.org)
+* [meetme.bit.nl](https://meetme.bit.nl)
+* [videobelpilot.surf.nl](https://videobelpilot.surf.nl)
 
 ### Sweden
 
