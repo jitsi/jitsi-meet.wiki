@@ -1,6 +1,12 @@
 The original nginx example does not include a SSL example so this can be used to show nginx with a SSL configuration. 
 
-Please note that the cipher strength may prevent elder browsers from loading the page correctly. You may add ECHDE-RSA-RC4-SHA to allow more elder browsers to load the page.
+Please note that the cipher strength may prevent elder browsers from loading the page correctly. 
+Actual recommended Settings can be found under:
+https://ssl-config.mozilla.org/
+To test your configuration and to see, which Clients can connect, see:
+https://www.ssllabs.com/ssltest/
+For a test which Security Headers your Webserver deliver, see:
+https://securityheaders.com/
 
 ```
 server {
@@ -23,8 +29,7 @@ server {
       # which stands for (Elliptic Curve) Diffie-Hellman Ephemeral.
       ssl_ciphers ECDHE-RSA-AES256-GCM-SHA384:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-SHA384:ECDHE-RSA-AES128-SHA256:ECDHE-RSA-AES128-SHA:ECDHE-RSA-AES256-SHA;
       ssl_ecdh_curve secp521r1;
-      ssl_prefer_server_ciphers on;
-      ssl_protocols TLSv1.2 TLSv1.1 TLSv1;
+      ssl_protocols TLSv1.2 TLSv1.3;
       ssl_session_timeout 5m;  #SPDY timeout=180sec, keepalive=20sec; connection close=session expires
       ssl_session_cache shared:SSL:12m;
       resolver 8.8.8.8;
