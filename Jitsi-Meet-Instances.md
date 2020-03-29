@@ -73,6 +73,11 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * [jitsi.fem.tu-ilmenau.de](https://jitsi.fem.tu-ilmenau.de/) - Issuer:  TU Ilmenau [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.fem.tu-ilmenau.de)
 * [meet.spielmannsolutions.com](https://meet.spielmannsolutions.com/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.spielmannsolutions.com)
 * [meet.linus-neumann.de](https://meet.linus-neumann.de/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.linus%2dneumann.de)
+* https://jitsi.random-redirect.de/
+* https://meeting.vm.uni-freiburg.de
+* https://jitsi.zfn.uni-bremen.de
+* https://meet.lrz.de
+* https://vct.testsrv.gwdg.de
 * ...
 
 *(feel free to add other servers you know of here)*
@@ -125,6 +130,7 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://meet.lacaveatonton.ovh
 * https://meet.alolise.org
 * https://rendez-vous.renater.fr/
+* https://ensemble.scaleway.com/
 
 ### Belgium
 
@@ -137,6 +143,9 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 ### Switzerland
 
 * https://open.meet.switch.ch
+* https://unifr.meet.switch.ch
+* https://uzh.meet.switch.ch
+* https://unibe.meet.switch.ch
 * https://meet.raksha.ch
 * https://vidconf.tech4good.ch (free for associations, nonprofits usage)
 * https://www.free-solutions.org (last updated, with audio record) unstuned Google
@@ -144,6 +153,7 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://tel.free-solutions.org (unstuned Google)
 * https://eelo.free-solutions.org (unstuned Google)
 * https://noalyss.free-solutions.org (https://www.noalyss.eu/)
+* https://jitsi.math.uzh.ch
 
 ### Italy
 
@@ -172,16 +182,11 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 
 * https://visio.ecloud.global/ (Google unstuned)
 
-### unsorted & other countries (?)
-
-* https://talk.pizzas.ze.cx
-* https://valde.live
-* https://meet.koutakou.pm
-
 ### Spain
 
 * https://meet.guifi.net/
 * http://Jitsi.komun.org
+
 
 ---
 ## Latin America
@@ -191,6 +196,13 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 
 
 ---
+
+### unsorted & other countries (?)
+
+* https://talk.pizzas.ze.cx
+* https://valde.live
+* https://meet.koutakou.pm
+
 
 ## International
 
