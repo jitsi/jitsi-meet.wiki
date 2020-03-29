@@ -1,11 +1,11 @@
 The original nginx example does not include a SSL example so this can be used to show nginx with a SSL configuration. 
 
 Please note that the cipher strength may prevent elder browsers from loading the page correctly. 
-Actual recommended Settings can be found under:
+* Actual recommended Settings can be found under:
 https://ssl-config.mozilla.org/
-To test your configuration and to see, which Clients can connect, see:
+* To test your configuration and to see, which Clients can connect, see:
 https://www.ssllabs.com/ssltest/
-For a test which Security Headers your Webserver deliver, see:
+* For a test which Security Headers your Webserver deliver, see:
 https://securityheaders.com/
 
 ```
