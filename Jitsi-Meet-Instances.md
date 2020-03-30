@@ -161,6 +161,7 @@ https://fediverse.blog/~/DonsBlog/videochat-server?responding_to=745
 * https://eelo.free-solutions.org (unstuned Google)
 * https://noalyss.free-solutions.org (https://www.noalyss.eu/)
 * https://jitsi.math.uzh.ch
+* https://meet.dssr.ch
 
 ### Italy
 
