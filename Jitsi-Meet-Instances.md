@@ -8,6 +8,14 @@
 
 as decentralized additive approach to lessen the load on https://meet.jit.si/
 
+**List of servers marked as:**
+
+✅: This authority does not use Google as a server STUN
+
+❌: Provider Amazon, Google, Cloudflare or Microsoft
+
+https://fediverse.blog/~/DonsBlog/videochat-server?responding_to=745
+
 *(feel free to add other servers you know of here, sorting against earlier-mentioned instances needed)*
 ### Germany
 
