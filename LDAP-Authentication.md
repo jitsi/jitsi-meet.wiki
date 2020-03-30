@@ -1,3 +1,8 @@
+There are two options of enablind ldap:
+
+* Using [ldap2](#ldap-authentication-for-jitsi-meet-via-ldap2)
+* Using [saslauthd](#ldap-authentication-for-jitsi-meet-via-cyrussaslauthd-in-progress)
+
 # LDAP authentication for jitsi-meet via ldap2
 
 I have managed to enable LDAP authentication for my basic installation on a debian machine. The following is what was necessary to doso:
