@@ -191,7 +191,7 @@ Adapt to your needs. Maybe you have to add `ldap_tls_ciphers: ` as well.
 A few filter examples:
 
 * `ldap_filter: (samaccountname=%u)` searches inside the username field
-* `ldap_filter: (mail=%u)` would allow you to eneter a email. WARNING: This didnt worked on my machine. As soon as the `@`-sign was enetered, Jitsi displayed an endless "Connecting...".
+* `ldap_filter: (mail=%u)` would allow you to eneter a email. **WARNING: This didnt worked on my machine.** As soon as the `@`-sign was enetered, Jitsi displayed an endless "Connecting...".
   * Use `ldap_filter: (mail=%u*)` instead (note the * direct after the `%u`!), and tell your users to enter the portion before the `@` sign of their mail address.
 
 The next step is to edit the `/etc/default/saslauthd` file:
