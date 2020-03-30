@@ -207,6 +207,7 @@ https://fediverse.blog/~/DonsBlog/videochat-server?responding_to=745
 
 ### Argentina
 * https://jitsi.amikoop.coop/
+* https://jitsi.dcarsat.com.ar/
 
 
 ---
@@ -226,6 +227,8 @@ https://fediverse.blog/~/DonsBlog/videochat-server?responding_to=745
 * [meet.nixnet.xyz](https://meet.nixnet.xyz) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.nixnet.xyz)
 * [meet.equalit.ie](https://meet.equalit.ie) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.equalit.ie)
 * [jitsi-wue.ddns.net](https://jitsi-wue.ddns.net/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi%2dwue.ddns.net)
+* https://cyber.librebits.space/
+* https://jitsi.debian.social/
 
 
 
