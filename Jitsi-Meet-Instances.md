@@ -201,6 +201,9 @@ https://fediverse.blog/~/DonsBlog/videochat-server?responding_to=745
 * https://meet.guifi.net/
 * https://jitsi.komun.org
 
+### Czech Republic
+
+* https://jitsi.ssps.cz
 
 ---
 ## Latin America
