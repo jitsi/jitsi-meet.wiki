@@ -195,7 +195,7 @@ https://fediverse.blog/~/DonsBlog/videochat-server?responding_to=745
 ### Spain
 
 * https://meet.guifi.net/
-* http://Jitsi.komun.org
+* https://jitsi.komun.org
 
 
 ---
