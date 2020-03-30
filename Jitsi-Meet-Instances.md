@@ -181,6 +181,10 @@ https://fediverse.blog/~/DonsBlog/videochat-server?responding_to=745
 * [calls.disroot.org](https://calls.disroot.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=calls.disroot.org)
 * [meetme.bit.nl](https://meetme.bit.nl)
 * [videobelpilot.surf.nl](https://videobelpilot.surf.nl)
+* https://jitsi.0x5e.eu
+* https://jitsi.hivos.org
+* https://meet.waag.org
+* https://jitsi.nluug.nl
 
 ### Sweden
 
