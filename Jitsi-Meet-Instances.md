@@ -59,7 +59,7 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://meet.adminforge.de  - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.adminforge.de)
 * https://meet2.adminforge.de
 * https://jitsi.hbs.ac
-* https://meet.cybernauts.science
+* https://meet.cybernauts.science - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.cybernauts.science)
 * https://jitsi.cc
 * https://meet.neanderfunk.de/
 * https://jitsi.piratenpartei-duesseldorf.de/
