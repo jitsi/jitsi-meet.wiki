@@ -26,7 +26,6 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://meet.linus-neumann.de
 * [meet.ffmuc.net](https://meet.ffmuc.net/) - Issuer:  Cloudflare [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.ffmuc.net)
 * https://jitsi.is
-* [jitsi.forensictaco.net](https://jitsi.forensictaco.net/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.forensictaco.ne)
 * https://jitsi.fem.tu-ilmenau.de
 * https://meet.moeritz.cc
 * https://meet.domov.de 
