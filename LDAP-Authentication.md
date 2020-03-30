@@ -1,4 +1,4 @@
-There are two options of enablind ldap:
+There are two options of enabling ldap:
 
 * Using [ldap2](#ldap-authentication-for-jitsi-meet-via-ldap2)
 * Using [saslauthd](#ldap-authentication-for-jitsi-meet-via-cyrussaslauthd-in-progress)
