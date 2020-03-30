@@ -115,7 +115,7 @@ You also have to add the config options
     allow_unencrypted_plain_auth = true`
 ```
 
-as well, like this:
+as well. The file should now be looking like this:
 
 ```lua
 VirtualHost "meet.jit.si"
