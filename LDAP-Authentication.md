@@ -207,4 +207,7 @@ One could say, thats it. But there is another issue: **Prosody cant talk to sasl
 
 The bad thing: This gets reset everytime saslauthd restarts (server reboot as example), so you need to ensure that this folder gets chmod'ed every time saslauthd restarts.
 
+A possible solution is adding prosody to the sasl group in `/etc/group`, change the according line to:
+```sasl:x:45:prosody```
+
 I dont have a solution to this but I'll keep you updated since I setup a new machine with this config soon.
