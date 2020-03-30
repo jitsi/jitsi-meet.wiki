@@ -203,6 +203,8 @@ The next step is to edit the `/etc/default/saslauthd` file:
 and restart the service with `service saslauthd restart`.
 You also have to restart prosody now with `service prosody restart`.
 
-One could say, thats it. But there is another issue: Prosody cant talk to saslauthd yet. You have to execute `chmod 777 /var/run/saslauthd/` to make the folder saslauthd writebale for everyone.
+One could say, thats it. But there is another issue: **Prosody cant talk to saslauthd yet.** You have to execute `chmod 777 /var/run/saslauthd/` to make the folder saslauthd writebale for everyone.
+
 The bad thing: This gets reset everytime saslauthd restarts (server reboot as example), so you need to ensure that this folder gets chmod'ed every time saslauthd restarts.
+
 I dont have a solution to this but I'll keep you updated since I setup a new machine with this config soon.
