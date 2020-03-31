@@ -208,7 +208,11 @@ https://fediverse.blog/~/DonsBlog/videochat-server?responding_to=745
 * https://jitsi.ssps.cz
 
 ---
-## Latin America
+## America
+
+### Canada
+
+* https://appels.dev.facil.services/
 
 ### Uruguay
 
