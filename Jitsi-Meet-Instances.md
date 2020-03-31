@@ -208,8 +208,13 @@ https://fediverse.blog/~/DonsBlog/videochat-server?responding_to=745
 ---
 ## Latin America
 
-### Argentina
+### Uruguay
+
 * https://jitsi.amikoop.coop/
+
+
+### Argentina
+
 * https://jitsi.dcarsat.com.ar/
 
 
