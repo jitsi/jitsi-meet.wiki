@@ -37,7 +37,6 @@ https://fediverse.blog/~/DonsBlog/videochat-server?responding_to=745
 * https://jitsi.fem.tu-ilmenau.de
 * https://meet.moeritz.cc
 * https://meet.domov.de 
-* https://meet.bitblaze.io
 * https://jitsi-wue.ddns.net
 * https://jitsi.arl.wtf
 * https://meet.golem.de
@@ -148,6 +147,7 @@ https://fediverse.blog/~/DonsBlog/videochat-server?responding_to=745
 ### Austria
 
 * [fairmeeting.net](https://fairmeeting.net/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=fairmeeting.net)
+* https://meet.bitblaze.io 
 
 ### Switzerland
 
