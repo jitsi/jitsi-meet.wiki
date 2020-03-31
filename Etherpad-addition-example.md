@@ -7,7 +7,7 @@ Additional to the working nginix configuration, the following allows Etherpad to
 
 ```
    # Etherpad-lite
-        location /etherpad/ {
+    location ^~ /etherpad/ {
         proxy_pass http://localhost:9001/;
         proxy_set_header X-Forwarded-For $remote_addr;
         proxy_buffering off;
