@@ -98,7 +98,7 @@ https://fediverse.blog/~/DonsBlog/videochat-server?responding_to=745
 * https://talk.fdn.fr
 * https://callme.tadaa.cloud
 * https://meet.koutakou.pm
-* [jitsi.q2r.net](https://jitsi.q2r.net/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.q2r.net)
+* [https://jitsi.q2r.net](https://jitsi.q2r.net/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.q2r.net)
 * https://visio.colibris-outilslibres.org 
 * https://suricate.tv 
 * https://jitsi.riot.im
