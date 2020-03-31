@@ -84,7 +84,7 @@ https://fediverse.blog/~/DonsBlog/videochat-server?responding_to=745
 * https://meeting.vm.uni-freiburg.de
 * https://jitsi.zfn.uni-bremen.de (valid Uni Bremen account is required for creating new rooms)
 * https://meet.lrz.de
-* https://vct.testsrv.gwdg.de
+* https://vct.testsrv.gwdg.de (valid GWDG account is required for creating new rooms)
 * https://jitsi.netways.de/
 * https://jitsi.mpi-bremen.de
 
