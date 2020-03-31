@@ -82,9 +82,12 @@ https://fediverse.blog/~/DonsBlog/videochat-server?responding_to=745
 * [meet.linus-neumann.de](https://meet.linus-neumann.de/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.linus%2dneumann.de)
 * https://jitsi.random-redirect.de/
 * https://meeting.vm.uni-freiburg.de
-* https://jitsi.zfn.uni-bremen.de
+* https://jitsi.zfn.uni-bremen.de (valid Uni Bremen account is required for creating new rooms)
 * https://meet.lrz.de
 * https://vct.testsrv.gwdg.de
+* https://jitsi.netways.de/
+* https://jitsi.mpi-bremen.de
+
 * ...
 
 *(feel free to add other servers you know of here)*
