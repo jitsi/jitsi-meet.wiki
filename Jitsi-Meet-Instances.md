@@ -112,7 +112,6 @@ https://fediverse.blog/~/DonsBlog/videochat-server?responding_to=745
 * https://framatalk.org 
 * https://meeting.rezopole.net
 * https://framatalk.jesuisfrancobelge.eu
-* https://talk.fdn.fr
 * https://meet.drycat.fr 
 * https://meet.nevers-libre.org
 * https://meet.artifaille.fr 
