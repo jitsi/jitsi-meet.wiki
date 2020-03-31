@@ -46,7 +46,7 @@ https://fediverse.blog/~/DonsBlog/videochat-server?responding_to=745
 * https://jitsi.freifunk-duesseldorf.de
 * https://meet.ffrn.de
 * https://meet.f3n-ac.de
-* https://www.kuketz-meet.de
+* ✅ https://www.kuketz-meet.de
 * https://freejitsi01.netcup.net
 * https://meet.cybercyber.digital
 * https://jitsi.php-friends.de
@@ -71,7 +71,7 @@ https://fediverse.blog/~/DonsBlog/videochat-server?responding_to=745
 * https://meet.neanderfunk.de/
 * https://jitsi.piratenpartei-duesseldorf.de/
 * https://meet.piratenpartei-sh.de/
-* https://meet.piraten-witten.de
+* ✅ https://meet.piraten-witten.de
 * https://meet.weimarnetz.de/
 * https://meet.fyber.space/
 * https://meet.alpha.berlin
