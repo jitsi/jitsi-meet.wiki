@@ -63,8 +63,8 @@ https://fediverse.blog/~/DonsBlog/videochat-server?responding_to=745
 * https://meet.darmstadt.social
 * https://meet.ubergeek.cx
 * https://meet.no42.org
-* https://meet.adminforge.de  - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.adminforge.de)
-* https://meet2.adminforge.de
+* ✅ https://meet.adminforge.de - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.adminforge.de)
+* ✅ https://meet2.adminforge.de - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet2.adminforge.de)
 * https://jitsi.hbs.ac
 * https://meet.cybernauts.science - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.cybernauts.science)
 * https://jitsi.cc
