@@ -14,9 +14,9 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 
 ❌: Provider Amazon, Google, Cloudflare or Microsoft
 
-https://fediverse.blog/~/DonsBlog/videochat-server?responding_to=745
+**in https://fediverse.blog/~/DonsBlog/videochat-server?responding_to=745**
 
-*(feel free to add other servers you know of here, sorting against earlier-mentioned instances needed)*
+*(feel free to add other servers you know of here)*
 ### Germany
 
 *for a subset collected by the folks at Chaos Computer Club, see [pads.ccc.de/jitsiliste](https://pads.ccc.de/jitsiliste)*
