@@ -164,6 +164,7 @@ https://fediverse.blog/~/DonsBlog/videochat-server?responding_to=745
 * https://noalyss.free-solutions.org (https://www.noalyss.eu/)
 * https://jitsi.math.uzh.ch
 * https://meet.dssr.ch
+* http://www.infomaniak.com/meet (sortie le 1er avril 2020)
 
 ### Italy
 
