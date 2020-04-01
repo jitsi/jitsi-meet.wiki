@@ -42,7 +42,7 @@ https://fediverse.blog/~/DonsBlog/videochat-server?responding_to=745
 * https://meet.golem.de
 * https://konf.ddns.net
 * [jitsi.hamburg.freifunk.net](https://jitsi.hamburg.freifunk.net/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hamburg.freifunk.net)
-* [meet.freifunk-rhein-sieg.net](https://meet.freifunk-rhein-sieg.net/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.freifunk-rhein-sieg.net)
+* ✅ [meet.freifunk-rhein-sieg.net](https://meet.freifunk-rhein-sieg.net/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.freifunk-rhein-sieg.net)
 * https://jitsi.freifunk-duesseldorf.de
 * https://meet.ffrn.de
 * https://meet.f3n-ac.de
