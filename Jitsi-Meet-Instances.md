@@ -86,7 +86,7 @@ https://fediverse.blog/~/DonsBlog/videochat-server?responding_to=745
 * https://vct.testsrv.gwdg.de (valid GWDG account is required for creating new rooms)
 * https://jitsi.netways.de/
 * https://jitsi.mpi-bremen.de
-* [https://meet.teamcloud.work](https://meet.teamcloud.work)
+* ✅[https://meet.teamcloud.work](https://meet.teamcloud.work)
 
 * ...
 
