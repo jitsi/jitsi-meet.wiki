@@ -88,7 +88,7 @@ https://fediverse.blog/~/DonsBlog/videochat-server?responding_to=745
 * https://jitsi.mpi-bremen.de
 * ✅[https://meet.teamcloud.work](https://meet.teamcloud.work)
 
-* ...
+
 
 *(feel free to add other servers you know of here)*
 
