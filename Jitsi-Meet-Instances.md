@@ -58,7 +58,7 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://jitsi.osna.social
 * https://meet.alps.one
 * https://jitsi.q2r.net
-* https://meet.schnuud.de
+* ✅ https://meet.schnuud.de - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?viaform=on&d=meet.schnuud.de)
 * [meet.corrently.cloud](https://meet.corrently.cloud/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.corrently.cloud)
 * https://meet.darmstadt.social
 * https://meet.ubergeek.cx
