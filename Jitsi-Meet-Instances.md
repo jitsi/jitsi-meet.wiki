@@ -140,6 +140,7 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://meet.alolise.org
 * https://rendez-vous.renater.fr/
 * https://ensemble.scaleway.com/
+* https://talk.ouvaton.coop/
 
 ### Belgium
 
