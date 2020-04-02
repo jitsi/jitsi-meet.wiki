@@ -85,8 +85,9 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://meet.lrz.de
 * https://vct.testsrv.gwdg.de (valid GWDG account is required for creating new rooms)
 * https://jitsi.netways.de/
-* https://jitsi.mpi-bremen.de
+* https://jitsi.mpi-bremen.de - Issuer:  Let's Encrypt [Verification](
 * ✅[https://meet.teamcloud.work](https://meet.teamcloud.work)
+* [jitsi.dorf-post.de](https://jitsi.dorf-post.de) - Issuer: Let's Encrypt [Verification]( https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.dorf-post.de&latest)
 
 
 
