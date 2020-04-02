@@ -68,23 +68,23 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://jitsi.hbs.ac
 * https://meet.cybernauts.science - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.cybernauts.science)
 * https://jitsi.cc
-* https://meet.neanderfunk.de/
-* https://jitsi.piratenpartei-duesseldorf.de/
-* https://meet.piratenpartei-sh.de/
+* https://meet.neanderfunk.de
+* https://jitsi.piratenpartei-duesseldorf.de
+* https://meet.piratenpartei-sh.de
 * ✅ https://meet.piraten-witten.de
-* https://meet.weimarnetz.de/
-* https://meet.fyber.space/
+* https://meet.weimarnetz.de
+* https://meet.fyber.space
 * https://meet.alpha.berlin
 * [talk.snopyta.org](https://talk.snopyta.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=talk.snopyta.org)
 * [jitsi.fem.tu-ilmenau.de](https://jitsi.fem.tu-ilmenau.de/) - Issuer:  TU Ilmenau [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.fem.tu-ilmenau.de)
 * [meet.spielmannsolutions.com](https://meet.spielmannsolutions.com/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.spielmannsolutions.com)
 * [meet.linus-neumann.de](https://meet.linus-neumann.de/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.linus%2dneumann.de)
-* https://jitsi.random-redirect.de/
+* https://jitsi.random-redirect.de
 * https://meeting.vm.uni-freiburg.de
 * https://jitsi.zfn.uni-bremen.de (valid Uni Bremen account is required for creating new rooms)
 * https://meet.lrz.de
 * https://vct.testsrv.gwdg.de (valid GWDG account is required for creating new rooms)
-* https://jitsi.netways.de/
+* https://jitsi.netways.de
 * https://jitsi.mpi-bremen.de - Issuer:  Let's Encrypt [Verification](
 * ✅[https://meet.teamcloud.work](https://meet.teamcloud.work)
 * ✅[jitsi.dorf-post.de](https://jitsi.dorf-post.de) - Issuer: Let's Encrypt [Verification]( https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.dorf-post.de&latest)
@@ -139,9 +139,9 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://videoconf.faimaison.net
 * https://meet.lacaveatonton.ovh
 * https://meet.alolise.org
-* https://rendez-vous.renater.fr/
-* https://ensemble.scaleway.com/
-* https://talk.ouvaton.coop/
+* https://rendez-vous.renater.fr
+* https://ensemble.scaleway.com
+* https://talk.ouvaton.coop
 
 ### Belgium
 
@@ -180,6 +180,7 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * [seeweb1.iorestoacasa.work](https://seeweb1.iorestoacasa.work) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=seeweb1.iorestoacasa.work)
 * [jitsi.unicorni.team](https://jitsi.unicorni.team/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.unicorni.team)
 * [webmeeting.opensolution.it](https://webmeeting.opensolution.it/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=webmeeting.opensolution.it)
+* https://vc.autistici.org
 
 ### Netherlands
 
@@ -191,12 +192,15 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 * https://jitsi.hivos.org
 * https://meet.waag.org
 * https://jitsi.nluug.nl
+* https://vdc.dyne.org
+* https://meet.greenhost.net
+
 
 ### Sweden
 
 * https://meet.collective.tools
 * https://jitsi.brainmill.com
-* https://meet.operationtulip.com/
+* https://meet.operationtulip.com
 
 ### UK
 
@@ -204,7 +208,7 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 
 ### Spain
 
-* https://meet.guifi.net/
+* https://meet.guifi.net
 * https://jitsi.komun.org
 
 ### Czech Republic
@@ -217,16 +221,19 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 ### Canada
 
 * [meet.equalit.ie](https://meet.equalit.ie) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.equalit.ie)
-* https://appels.dev.facil.services/
+* https://appels.dev.facil.services
 
 ### Uruguay
 
-* https://jitsi.amikoop.coop/
+* https://jitsi.amikoop.coop
 
 
 ### Argentina
 
-* https://jitsi.dcarsat.com.ar/
+* https://jitsi.dcarsat.com.ar
+
+### United States
+* https://meet.mayfirst.org
 
 
 ---
