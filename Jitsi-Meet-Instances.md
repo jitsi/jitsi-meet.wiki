@@ -148,7 +148,7 @@ as decentralized additive approach to lessen the load on https://meet.jit.si/
 
 ### Austria
 
-* [fairmeeting.net](https://fairmeeting.net/) - 4 videobridges, fully GDPR compliant, no Google or other external services, donation or self service plan, FAQs [EN](https://git.fairkom.net/hosting/fairmeeting/-/wikis/home)/[DE](https://git.fairkom.net/hosting/fairmeeting/-/wikis/Wiki-Deutsch), [LE certificate](https://www.ssllabs.com/ssltest/analyze.html?d=fairmeeting.net)         
+* ✅[fairmeeting.net](https://fairmeeting.net/) - 4 videobridges, fully GDPR compliant, no Google or other external services, donation or self service plan, FAQs [EN](https://git.fairkom.net/hosting/fairmeeting/-/wikis/home)/[DE](https://git.fairkom.net/hosting/fairmeeting/-/wikis/Wiki-Deutsch), [LE certificate](https://www.ssllabs.com/ssltest/analyze.html?d=fairmeeting.net)         
 * https://meet.bitblaze.io 
 
 ### Switzerland
