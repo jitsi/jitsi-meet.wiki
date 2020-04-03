@@ -16,6 +16,7 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 - [Framasoft](https://framatalk.org/accueil/en/info/)
 - [Chaos Computer Club](https://pads.ccc.de/jitsiliste)
 - [@favstarmafia](https://fediverse.blog/~/DonsBlog/videochat-server)
+- [flavoursofopen - community-run instances](https://hackmd.io/@flavoursofopen/rJkSMWb8I/edit)
 
 
 ## Europe
