@@ -270,7 +270,6 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 
 ## International
 
-* [meet.nixnet.xyz](https://meet.nixnet.xyz) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.nixnet.xyz)
 * [jitsi-wue.ddns.net](https://jitsi-wue.ddns.net/) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi%2dwue.ddns.net)
 * [cyber.librebits.space/](https://cyber.librebits.space/)
 * [jitsi.debian.social/](https://jitsi.debian.social/)
