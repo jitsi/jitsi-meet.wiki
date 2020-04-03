@@ -31,3 +31,20 @@
 * T - Mostrar estadísticas del locutor
 * 0 - Concentrar en tu video
 * 1-9 - Concentrar en el video de otra persona
+
+# Nederlands - Sneltoetsen
+
+* F - Videominiaturen weergeven of verbergen
+* M - Uw microfoon dempen of het dempen opheffen
+* V - Uw camera starten of stoppen
+* A - Beheer de gesprekskwaliteit
+* C - Chatgesprek openen of sluiten
+* D - Schakelen tussen camera en het delen van het scherm
+* R - Uw hand opsteken of laten zakken
+* S - Volledig scherm weergeven of afsluiten
+* W - Tegelweergave schakelen
+* ? - Sneltoetsen weergeven of verbergen
+* SPATIE - Druk om te spreken
+* T - Sprekerstatistieken weergeven
+* 0 - Focus op uw video
+* 1-9 - Focus op de video van een andere persoon
