@@ -142,112 +142,129 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 * [ensemble.scaleway.com](https://ensemble.scaleway.com)
 * [talk.ouvaton.coop](https://talk.ouvaton.coop)
 
+### Austria
 
-### Belgium	
- * 	jitsi-1.belnet.be  //  ✅  //   // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi-1.belnet.be&latest)
- * 	praatbox.be  //   //   // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=praatbox.be&latest)
-	
-	
-### Czech Republic	
- * 	jitsi.ssps.cz  //  ✅    //    //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.ssps.cz&latest)
- * 	meet.vpsfree.cz  // ✅    //    //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.vpsfree.cz&latest)
-	
-### Finland	
- * 	jitsi.riot.im  //  ✅    //    //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.riot.im&latest)
-	
-### Switzerland	
- * 	open.meet.switch.ch  // ✅   //   // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=open.meet.switch.ch&latest)
- * 	meet.raksha.ch  //   //   // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.raksha.ch&latest)
- * 	vidconf.tech4good.ch  //  ✅   //   //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=vidconf.tech4good.ch&latest)
- * 	www.free-solutions.org  // ✅  //   //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=www.free-solutions.org&latest)
- * 	swisschat.free-solutions.org  // ✅   //    //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=swisschat.free-solutions.org&latest)
- * 	tel.free-solutions.org  // ✅  //    // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=tel.free-solutions.org&latest)
- * 	eelo.free-solutions.org  // ✅  //    // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=eelo.free-solutions.org&latest)
- * 	noalyss.free-solutions.org  // ✅   //    // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=noalyss.free-solutions.org&latest)
- * 	www.infomaniak.com/meet  //   //   //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=www.infomaniak.com/meet&latest)
- * 	meet.dssr.ch  //   //   //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.dssr.ch&latest)
- * 	jitsi.math.uzh.ch  //   //   // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.math.uzh.ch&latest)
- * 	jitsi.ff3l.net  //   //   // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.ff3l.net&latest)
- * 	jitsi.thedark.xyz  //   //   // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.thedark.xyz&latest)
- * 	talk.youthforclimate.fr  //   //   // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=talk.youthforclimate.fr&latest)
- * 	jitsi.thedark.xyz  //   //   // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.thedark.xyz&latest)
- * 	unibe.meet.switch.ch  // ✅   //   // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=unibe.meet.switch.ch&latest)
- * 	unifr.meet.switch.ch  // ✅   //   // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=unifr.meet.switch.ch&latest)
- * 	uzh.meet.switch.ch  // ✅   //   // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=uzh.meet.switch.ch&latest)
- * 	visio.paquerette.eu  //    //   // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=visio.paquerette.eu&latest)
-	
-	
-### Italy	
- * 	jitsi.linux.it  //   //   // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.linux.it&latest)
- * 	jitsi2.linux.it  //   //   // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi2.linux.it&latest)
- * 	meet.alps.one  //   //   // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.alps.one&latest)
- * 	video.beic.it  //   //   // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=video.beic.it&latest)
- * 	befair1.iorestoacasa.work  //   //   //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=befair1.iorestoacasa.work&latest)
- * 	befair2.iorestoacasa.work  //   //   //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=befair2.iorestoacasa.work&latest)
- * 	seeweb1.iorestoacasa.work  //   //   //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=seeweb1.iorestoacasa.work&latest)
- * 	jitsi.unicorni.team  //   //   //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.unicorni.team&latest)
- * 	vc.autistici.org  //   //   //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=vc.autistici.org&latest)
- * 	webmeeting.opensolution.it  //   //   //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=webmeeting.opensolution.it&latest)
-	
-### Netherlands	
- * 	beeldbellen.vc4all.nl  //   //   // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=beeldbellen.vc4all.nl&latest)
- * 	jitsi.tuxis.net  //   //   //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.tuxis.net&latest)
- * 	meetme.bit.nl  //  ✅   //   //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meetme.bit.nl&latest)
- * 	videobelpilot.surf.nl  //   ✅  //   //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=videobelpilot.surf.nl&latest)
- * 	calls.disroot.org  //  ✅   //   //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=calls.disroot.org&latest)
- * 	jitsi.0x5e.eu  //   //   //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.0x5e.eu&latest)
- * 	jitsi.hivos.org  //   //   // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hivos.org&latest)
- * 	meet.waag.org  //   //   //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.waag.org&latest)
- * 	jitsi.nluug.nl  //  ✅   //   //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.nluug.nl&latest)
- * 	nl-ams-1.jitsi.rocks  //    //   //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=nl-ams-1.jitsi.rocks&latest)
- * 	jitsi.nluug.nl  //     //   //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.nluug.nl&latest)
- * 	vdc.dyne.org  //     //   //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=vdc.dyne.org&latest)
- * 	meet.greenhost.net  //     //   //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.greenhost.net&latest)
-	
-	
-### Romania	
- * 	jitsi.is  //    //    //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.is&latest)
-	
-### Sweden	
- * 	meet.collective.tools  //   //   // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.collective.tools&latest)
- * 	jitsi.brainmill.com  //   //   // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.brainmill.com&latest)
- * 	meet.operationtulip.com/  //   //   // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.operationtulip.com&latest)
-	
-### Spain	
- * 	meet.guifi.net  // ✅    //    //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.guifi.net&latest)
- * 	jitsi.komun.org  // ✅    //    // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.komun.org&latest)
-	
-### UK / GB	UK / GB
- * 	visio.ecloud.global  // ✅    //    // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=visio.ecloud.global&latest)
- * 	gb-lon-1.jitsi.rocks  //    //    // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=gb-lon-1.jitsi.rocks&latest)
- * 	jitsi.debamax.com  // ✅    //    // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.debamax.com&latest)
- * 	visio.opportunis.me  // ✅    //    // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=visio.opportunis.me&latest)
- * 	jitsi.partipirate.org  //     //    // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.partipirate.org&latest)
- * 	meet.kbu.freifunk.net  //     //    // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.kbu.freifunk.net&latest)
- * 	suricate.tv  //     //    // [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=suricate.tv&latest)
-	
-	
-	
-## South & North America	
-	
-### Canada	
- * 	meet.equalit.ie  //     //    //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.equalit.ie&latest)
- * 	appels.dev.facil.services  //     //    //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=appels.dev.facil.services&latest)
-	
-### United States	
- * 	gruveo.com  // ✅    //  ❌   //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=gruveo.com&latest)
- * 	meet.ffmuc.net  //     //  ❌   //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.ffmuc.net&latest)
- * 	meet.jit.si  //     //  ❌   //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.jit.si&latest)
- * 	meet.mayfirst.org  //  ✅   //     //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.mayfirst.org&latest)
- * 	team.video  //  ✅   //     //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=team.video&latest)
- * 	us-nyc-1.jitsi.rocks  //     //     //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=us-nyc-1.jitsi.rocks&latest)
-	
-### Uruguay	
- * 	jitsi.amikoop.coop  //     //    //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.amikoop.coop&latest)
-	
-	
-### Argentina	
- * 	jitsi.dcarsat.com.ar  //     //    //  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.dcarsat.com.ar&latest)
+-  fairmeeting.net -  ✅  -   -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=fairmeeting.net&latest) -   -  
+-  meet.bitblaze.io -   ✅ -   -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.bitblaze.io&latest) -  Next Layer Telekom- und Beratungs GmbH
+  -  
+
+### Belgium
+
+-  jitsi-1.belnet.be -   ✅ -   -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi-1.belnet.be&latest) -  BELNET -  
+-  praatbox.be -   -   -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=praatbox.be&latest) -   -  
+
+### Czech Republic
+
+-  jitsi.ssps.cz -   ✅   -    -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.ssps.cz&latest) -  Futruy s.r.o. -  
+-  meet.vpsfree.cz -  ✅   -    -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.vpsfree.cz&latest) -   Master Internet s.r.o.  -  
+
+### Finland
+
+-  jitsi.riot.im -   ✅   -    -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.riot.im&latest) -  UpCloud Ltd -  
+
+### Switzerland
+
+-  open.meet.switch.ch -  ✅  -   -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=open.meet.switch.ch&latest) -  SWITCH -  
+-  meet.raksha.ch -   -   -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.raksha.ch&latest) -  Akenes SA -  
+-  vidconf.tech4good.ch -   ✅  -   -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=vidconf.tech4good.ch&latest) -  VTX Services SA  -  
+-  www.free-solutions.org -  ✅ -   -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=www.free-solutions.org&latest) -  VTX Services SA  -  
+-  swisschat.free-solutions.org -  ✅  -    -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=swisschat.free-solutions.org&latest) -  VTX Services SA -  
+-  tel.free-solutions.org -  ✅ -    -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=tel.free-solutions.org&latest) -  VTX Services SA  -  
+-  eelo.free-solutions.org -  ✅ -    -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=eelo.free-solutions.org&latest) -  VTX Services SA -  
+-  noalyss.free-solutions.org -  ✅  -    -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=noalyss.free-solutions.org&latest) -  VTX Services SA -  
+-  www.infomaniak.com/meet -   -   -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=www.infomaniak.com/meet&latest) -   -  
+-  meet.dssr.ch -   -   -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.dssr.ch&latest) -  Init7  -  
+-  jitsi.math.uzh.ch -   -   -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.math.uzh.ch&latest) -  SWITCH -  
+-  jitsi.ff3l.net -   -   -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.ff3l.net&latest) -  Init7 -  
+-  jitsi.thedark.xyz -   -   -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.thedark.xyz&latest) -  Infomaniak Network SA -  
+-  talk.youthforclimate.fr -   -   -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=talk.youthforclimate.fr&latest) -  Sapinet -  
+-  jitsi.thedark.xyz -   -   -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.thedark.xyz&latest) -  Infomaniak Network SA - 
+-  unibe.meet.switch.ch -  ✅  -   -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=unibe.meet.switch.ch&latest) -  SWITCH - 
+-  unifr.meet.switch.ch -  ✅  -   -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=unifr.meet.switch.ch&latest) -  SWITCH - 
+-  uzh.meet.switch.ch -  ✅  -   -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=uzh.meet.switch.ch&latest) -  SWITCH - 
+-  visio.paquerette.eu -    -   -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=visio.paquerette.eu&latest) -  Infomaniak Network SA - 
+
+
+### Italy
+
+-  jitsi.linux.it -   -   -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.linux.it&latest) -   -  
+-  jitsi2.linux.it -   -   -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi2.linux.it&latest) -   -  
+-  meet.alps.one -   -   -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.alps.one&latest) -   -  
+-  video.beic.it -   -   -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=video.beic.it&latest) -   Consortium GARR -  
+-  befair1.iorestoacasa.work -   -   -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=befair1.iorestoacasa.work&latest) -   - 
+-  befair2.iorestoacasa.work -   -   -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=befair2.iorestoacasa.work&latest) -   - 
+-  seeweb1.iorestoacasa.work -   -   -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=seeweb1.iorestoacasa.work&latest) -  SEEWEB s.r.l. - 
+-  jitsi.unicorni.team -   -   -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.unicorni.team&latest) -   - 
+-  vc.autistici.org -   -   -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=vc.autistici.org&latest) -   - 
+-  webmeeting.opensolution.it -   -   -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=webmeeting.opensolution.it&latest) -   - 
+
+### Netherlands
+
+-  beeldbellen.vc4all.nl -   -   -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=beeldbellen.vc4all.nl&latest) -  Transip B.V. -  
+-  jitsi.tuxis.net -   -   -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.tuxis.net&latest) -   -  
+-  meetme.bit.nl -   ✅  -   -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meetme.bit.nl&latest) -  BIT BV  -  
+-  videobelpilot.surf.nl -    ✅ -   -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=videobelpilot.surf.nl&latest) -   SURFnet bv -  
+-  calls.disroot.org -   ✅  -   -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=calls.disroot.org&latest) -  Serverius Holding B.V.  -  
+-  jitsi.0x5e.eu -   -   -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.0x5e.eu&latest) -  Netwerkvereniging Coloclue -  
+-  jitsi.hivos.org -   -   -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hivos.org&latest) -  WorldStream B.V.  -  
+-  meet.waag.org -   -   -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.waag.org&latest) -   -  
+-  jitsi.nluug.nl -   ✅  -   -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.nluug.nl&latest) -   ProcoliX B.V. -  
+-  nl-ams-1.jitsi.rocks -    -   -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=nl-ams-1.jitsi.rocks&latest) -   DIGITALOCEAN-ASN -  
+-  jitsi.nluug.nl -     -   -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.nluug.nl&latest) -   -  
+-  vdc.dyne.org -     -   -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=vdc.dyne.org&latest) -   -  
+-  meet.greenhost.net -     -   -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.greenhost.net&latest) -   -  
+
+
+### Romania 
+
+-  jitsi.is -    -    -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.is&latest) -  Flokinet Ltd  -  
+
+### Sweden
+
+-  meet.collective.tools -   -   -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.collective.tools&latest) -   -  
+-  jitsi.brainmill.com -   -   -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.brainmill.com&latest) -  Stiftelsen Chalmers Studenthem -  
+-  meet.operationtulip.com/ -   -   -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.operationtulip.com&latest) -  Bahnhof AB  -  
+
+### Spain 
+
+-  meet.guifi.net -  ✅   -    -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.guifi.net&latest) -  Fundacio Privada per a la Xarxa Lliure, Oberta i Neutral, guifi.net  -  
+-  jitsi.komun.org -  ✅   -    -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.komun.org&latest) -   -  
+
+### UK / GB 
+
+-  visio.ecloud.global -  ✅   -    -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=visio.ecloud.global&latest) -   -  
+-  gb-lon-1.jitsi.rocks -    -    -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=gb-lon-1.jitsi.rocks&latest) -  DIGITALOCEAN-ASN -  
+-  jitsi.debamax.com -  ✅   -    -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.debamax.com&latest) -  Online S.a.s. -  
+-  visio.opportunis.me -  ✅   -    -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=visio.opportunis.me&latest) -  Online S.a.s. -  
+-  jitsi.partipirate.org -     -    -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.partipirate.org&latest) -  Online S.a.s. -  
+-  meet.kbu.freifunk.net -     -    -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.kbu.freifunk.net&latest) -  Online S.a.s. -  
+-  suricate.tv -     -    -  [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=suricate.tv&latest) -  Online S.a.s. -  
+
+## South & North America
+
+### Canada
+
+-  meet.equalit.ie -     -    -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.equalit.ie&latest) -   -  
+-  appels.dev.facil.services -     -    -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=appels.dev.facil.services&latest) -  OVH SAS  -  
+
+### United States
+
+-  gruveo.com -  ✅   -   ❌  -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=gruveo.com&latest) -  AMAZON-AES  -  
+-  meet.ffmuc.net -     -   ❌  -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.ffmuc.net&latest) -  CLOUDFLARENET  -  
+-  meet.jit.si -     -   ❌  -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.jit.si&latest) -  AMAZON-02  -  
+-  meet.mayfirst.org -   ✅  -     -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=meet.mayfirst.org&latest) -  HURRICANE  -  
+-  team.video -   ✅  -     -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=team.video&latest) -  HURRICANE  -  
+-  us-nyc-1.jitsi.rocks -     -     -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=us-nyc-1.jitsi.rocks&latest) -  DIGITALOCEAN-ASN  -  
+
+### Uruguay
+
+-  jitsi.amikoop.coop -     -    -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.amikoop.coop&latest) -   -  
+
+
+### Argentina
+
+-  jitsi.dcarsat.com.ar -     -    -   [run SSL check!](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.dcarsat.com.ar&latest) -  Empresa Argentina de Soluciones Satelitales S.A.
+  -  
 
 ---
 
