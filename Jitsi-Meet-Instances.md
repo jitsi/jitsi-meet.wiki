@@ -104,7 +104,7 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 *	meet.leinelab.org	   --   ✅  --		[SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.leinelab.org&latest)	  --  	Contabo GmbH
 *	meet.linus-neumann.de  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.linus-neumann.de&latest)	  --  	AS250.net Foundation
 *	meet.lrz.de	   --   ✅  --		[SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.lrz.de&latest)	  --  	Leibniz-Rechenzentrum
-*	meet.lug-stormarn.de  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.lug-stormarn.de&latest)	  --
+*	meet.lug-stormarn.de  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.lug-stormarn.de&latest)	  -- Hetzner Online GmbH
 *	meet.meerfarbig.net  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.meerfarbig.net&latest)	  --  	meerfarbig GmbH & Co. KG
 *	meet.moeritz.cc  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.moeritz.cc&latest)	  --  	Hetzner Online GmbH
 *	meet.neanderfunk.de  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.neanderfunk.de&latest)	  --  	Hetzner Online GmbH
