@@ -62,7 +62,7 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 *	jitsi.hamburg.ccc.de	   --   ✅  --		[SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hamburg.ccc.de&latest)		Hetzner Online GmbH
 *	jitsi.hamburg.freifunk.net	   --   ✅  --		[SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hamburg.freifunk.net&latest)		myLoc managed IT AG
 *	jitsi.hbs.ac  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hbs.ac&latest)		RWTH Aachen University
-*	jitsi.jotbe.reunite.earth  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.jotbe.reunite.earth&latest)
+*	jitsi.jotbe.reunite.earth  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.jotbe.reunite.earth&latest)	netcup GmbH
 *	jitsi.komun.org  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.komun.org&latest)		Contabo GmbH
 *	jitsi.linux.it	   --   ✅  --		[SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.linux.it&latest)		Hetzner Online GmbH
 *	jitsi.mpi-bremen.de  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.mpi-bremen.de&latest)		DFN
