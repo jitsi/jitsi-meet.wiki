@@ -18,6 +18,7 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 
 
 ✅ = this jitsi setup does not use Google as STUN/TURN server
+
 ❌ = hosted on Amazon, Google, Cloudflare or Microsoft servers
 
 *(feel free to add other servers you know of here)*
