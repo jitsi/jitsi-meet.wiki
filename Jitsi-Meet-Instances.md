@@ -92,6 +92,7 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 * [jitsi.dorf-post.de](https://jitsi.dorf-post.de) - Issuer: Let's Encrypt [Verification]( https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.dorf-post.de&latest)
 * [meet.lug-stormarn.de](https://meet.lug-stormarn.de) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=meet.lug%2dstormarn.de&latest)
 * [jitsi.jotbe.reunite.earth](https://jitsi.jotbe.reunite.earth)
+* [besprechung.net](https://besprechung.net) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=besprechung.net)
 
 ### France
 
