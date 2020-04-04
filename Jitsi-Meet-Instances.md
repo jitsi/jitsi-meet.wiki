@@ -100,6 +100,7 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 *	meet.hasi.it  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.hasi.it&latest)	  --  	Hetzner Online GmbH
 *	meet.in-berlin.de	   --   ✅  --		[SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.in-berlin.de&latest)	  --  	Individual Network Berlin e.V.
 *	meet.inittab.de	   --   ✅  --		[SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.inittab.de&latest)	  --  	netcup GmbH
+*	meet.jotbe.io	    --		[SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.jotbe.io&latest)	  --  	netcup GmbH
 *	meet.jugendrecht.org  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.jugendrecht.org&latest)	  --  	Hetzner Online GmbH
 *	meet.kobschaetzki.de  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.kobschaetzki.de&latest)	  --  	myLoc managed IT AG
 *	meet.leinelab.org	   --   ✅  --		[SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.leinelab.org&latest)	  --  	Contabo GmbH
