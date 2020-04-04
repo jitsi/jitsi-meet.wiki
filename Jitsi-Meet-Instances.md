@@ -27,7 +27,7 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 
 ### Germany
 
-*	[meet.teamcloud.work](meet.teamcloud.work) -- [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.teamcloud.work&latest) Hetzner Online GmbH
+*	[meet.teamcloud.work](meet.teamcloud.work) -- ✅-- [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.teamcloud.work&latest) Hetzner Online GmbH
 *	befair1.iorestoacasa.work  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=befair1.iorestoacasa.work&latest)		Hetzner Online GmbH
 *	befair2.iorestoacasa.work  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=befair2.iorestoacasa.work&latest)		Hetzner Online GmbH
 *	besprechung.net  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=besprechung.net&latest)		Host Europe GmbH
