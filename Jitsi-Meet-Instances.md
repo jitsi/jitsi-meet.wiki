@@ -27,6 +27,7 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 
 ### Germany
 
+*	meet.teamcloud.work  -- ✅-- [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.teamcloud.work&latest) Hetzner Online GmbH
 *	befair1.iorestoacasa.work  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=befair1.iorestoacasa.work&latest)		Hetzner Online GmbH
 *	befair2.iorestoacasa.work  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=befair2.iorestoacasa.work&latest)		Hetzner Online GmbH
 *	besprechung.net  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=besprechung.net&latest)		Host Europe GmbH
@@ -35,7 +36,6 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 *	meet.f3n-ac.de  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.f3n-ac.de&latest)
 *	www.kuketz-meet.de  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=www.kuketz-meet.de&latest)
 *	xeon.omata.de  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=xeon.omata.de&latest)		
-*	meet.teamcloud.work  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.teamcloud.work&latest)
 *	meet.bitblaze.io  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.bitblaze.io&latest)
 *	meet.freifunk-rhein-sieg.net/  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.freifunk-rhein-sieg.net/&latest)
 *	jitsi.partei-duesseldorf.de  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.partei-duesseldorf.de&latest)
