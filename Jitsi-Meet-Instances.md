@@ -8,8 +8,6 @@
 
 as decentralized additive approach to lessen the load on meet.jit.si.
 
-*(feel free to add other servers you know of here)*
-
 ## Other lists of instances:
 
 - [ADN56](https://adn56.net/wiki/index.php?title=La_visio_conf%C3%A9rence#Les_outils)
@@ -18,6 +16,11 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 - [@favstarmafia](https://fediverse.blog/~/DonsBlog/videochat-server)
 - [flavoursofopen - community-run instances](https://hackmd.io/@flavoursofopen/rJkSMWb8I/edit)
 
+
+✅ = this jitsi setup does not use Google as STUN/TURN server
+❌ = hosted on Amazon, Google, Cloudflare or Microsoft servers
+
+*(feel free to add other servers you know of here)*
 
 ## Europe
 
