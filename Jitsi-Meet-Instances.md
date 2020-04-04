@@ -98,6 +98,7 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 *	meet.fyber.space  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.fyber.space&latest)	  --  	Hetzner Online GmbH
 *	meet.golem.de  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.golem.de&latest)	  --  	Hetzner Online GmbH
 *	meet.hasi.it  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.hasi.it&latest)	  --  	Hetzner Online GmbH
+*	meet.in-berlin.de	   --   ✅  --		[SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.in-berlin.de&latest)	  --  	Individual Network Berlin e.V.
 *	meet.inittab.de	   --   ✅  --		[SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.inittab.de&latest)	  --  	netcup GmbH
 *	meet.jugendrecht.org  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.jugendrecht.org&latest)	  --  	Hetzner Online GmbH
 *	meet.kobschaetzki.de  --  [SSL check](https://www.ssllabs.com/ssltest/analyze.html?d=meet.kobschaetzki.de&latest)	  --  	myLoc managed IT AG
