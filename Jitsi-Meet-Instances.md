@@ -248,6 +248,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 
 * [beeldbellen.vc4all.nl](https://beeldbellen.vc4all.nl) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=beeldbellen.vc4all.nl&latest) -  Transip B.V. -  
 * [jitsi.tuxis.net](https://jitsi.tuxis.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.tuxis.net&latest) -- 
+* [meet.domov.de](https://meet.domov.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.domov.de&latest) -   - 
 * [meet.greenmini.host](https://meet.greenmini.host) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.greenmini.host&latest) -   - 
 * [meetme.bit.nl](https://meetme.bit.nl) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meetme.bit.nl&latest) -  BIT BV  -  
 * [videobelpilot.surf.nl](https://videobelpilot.surf.nl) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=videobelpilot.surf.nl&latest) -   SURFnet bv -  
