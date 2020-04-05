@@ -139,6 +139,25 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 * [jitsi.zfn.uni-bremen.de](https://jitsi.zfn.uni-bremen.de) (valid Uni Bremen account is required for creating new rooms)
 * [vct.testsrv.gwdg.de](https://vct.testsrv.gwdg.de) (valid GWDG account is required for creating new rooms)
 
+### Austria
+
+* [fairmeeting.net](https://fairmeeting.net) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=fairmeeting.net&latest) -- 
+* [meet.bitblaze.io](https://meet.bitblaze.io) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.bitblaze.io&latest) -  Next Layer Telekom- und Beratungs GmbH -- 
+
+### Belgium
+
+* [jitsi-1.belnet.be](https://) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi-1.belnet.be&latest) -  BELNET -  
+* [praatbox.be](https://praatbox.be) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=praatbox.be&latest) -- 
+
+### Czech Republic
+
+* [jitsi.ssps.cz](https://jitsi.ssps.cz) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.ssps.cz&latest) -  Futruy s.r.o. -  
+* [meet.vpsfree.cz](https://meet.vpsfree.cz) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.vpsfree.cz&latest) -   Master Internet s.r.o.  -  
+
+### Finland
+
+* [jitsi.riot.im](https://jitsi.riot.im) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.riot.im&latest) -  UpCloud Ltd -  
+
 ### France
 
 * [allo.bim.land](https://allo.bim.land) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=allo.bim.land&latest) -- ILOTH
@@ -208,26 +227,6 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 * [vidconf.tech4good.ch](https://vidconf.tech4good.ch) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=vidconf.tech4good.ch&latest) -- 
 * [www.free-solutions.org](https://www.free-solutions.org) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=www.free-solutions.org&latest) -- 
 * [swisschat.free-solutions.org](https://swisschat.free-solutions.org) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=swisschat.free-solutions.org&latest) -- 
-* [tel.free-solutions.org](https://tel.free-solutions.org) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=tel.free-solutions.org&latest) -- 
-
-### Austria
-
-* [fairmeeting.net](https://fairmeeting.net) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=fairmeeting.net&latest) -- 
-* [meet.bitblaze.io](https://meet.bitblaze.io) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.bitblaze.io&latest) -  Next Layer Telekom- und Beratungs GmbH -- 
-
-### Belgium
-
-* [jitsi-1.belnet.be](https://) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi-1.belnet.be&latest) -  BELNET -  
-* [praatbox.be](https://praatbox.be) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=praatbox.be&latest) -- 
-
-### Czech Republic
-
-* [jitsi.ssps.cz](https://jitsi.ssps.cz) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.ssps.cz&latest) -  Futruy s.r.o. -  
-* [meet.vpsfree.cz](https://meet.vpsfree.cz) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.vpsfree.cz&latest) -   Master Internet s.r.o.  -  
-
-### Finland
-
-* [jitsi.riot.im](https://jitsi.riot.im) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.riot.im&latest) -  UpCloud Ltd -  
 
 ### Switzerland
 
