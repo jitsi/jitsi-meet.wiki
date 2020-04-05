@@ -1,3 +1,5 @@
+This page has its [own topic](https://community.jitsi.org/t/wiki-ldap-authentication/30140) in the Jitsi Community if you have questions or want to discuss things.
+
 There are two options of enabling ldap:
 
 * Using [ldap2](#ldap-authentication-for-jitsi-meet-via-ldap2)
