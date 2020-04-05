@@ -203,7 +203,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [meet.roflcopter.fr](https://meet.roflcopter.fr) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.roflcopter.fr&latest) -- Hetzner Online GmbH
 * [meet.schnuud.de](https://meet.schnuud.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.schnuud.de&latest) -- Hetzner Online GmbH
 * [meet.spielmannsolutions.com](https://meet.spielmannsolutions.com) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.spielmannsolutions.com&latest) -- Hetzner Online GmbH
-* [meet.stura.uni-heidelberg.de](https://meet.stura.uni-heidelberg.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.stura.uni-heidelberg.de&latest) -- 
+* [meet.stura.uni-heidelberg.de](https://meet.stura.uni-heidelberg.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.stura.uni-heidelberg.de&latest) -- Universität Heidelberg
 * [meet.systemli.org](https://meet.systemli.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.systemli.org&latest) -- Digitale Partizipation e.V.
 * [meet.teckids.org](https://meet.teckids.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.teckids.org&latest) -- SpeedPartner GmbH
 * [meet.ubergeek.cx](https://meet.ubergeek.cx) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.ubergeek.cx&latest) -- Contabo GmbH
