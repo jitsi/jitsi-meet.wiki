@@ -51,7 +51,7 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 * [jitsi-wue.ddns.net](https://jitsi-wue.ddns.net) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi-wue.ddns.net&latest) -- 23media GmbH
 * [jitsi.amikoop.coop](https://jitsi.amikoop.coop) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.amikoop.coop&latest) -- Contabo GmbH
 * [jitsi.arl.wtf](https://jitsi.arl.wtf) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.arl.wtf&latest) -- fux eG
-* [jitsi.cc](https:/jitsi.cc) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.cc&latest) -- Hetzner Online GmbH
+* [jitsi.cc](https://jitsi.cc) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.cc&latest) -- Hetzner Online GmbH
 * [jitsi.debian.social](https://jitsi.debian.social) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.debian.social&latest) -- Hetzner Online GmbH
 * [jitsi.derhagen.eu](https://jitsi.derhagen.eu) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.derhagen.eu&latest) -- Hetzner Online GmbH
 * [jitsi.dorf-post.de](https://jitsi.dorf-post.de) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.dorf-post.de&latest)
