@@ -221,8 +221,6 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 * [webcall.paulla.asso.fr](https://webcall.paulla.asso.fr) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=webcall.paulla.asso.fr&latest) -- Axione S.a.s.
 * [webconf.viviers-fibre.net](https://webconf.viviers-fibre.net) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=webconf.viviers-fibre.net&latest) -- OVH SAS
 * [ws.alyve.be](https://ws.alyve.be) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=ws.alyve.be&latest) -- OVH SAS
-* [talk.youthforclimate.fr](https://talk.youthforclimate.fr) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.youthforclimate.fr&latest) -- 
-* [jitsi.thedark.xyz](https://jitsi.thedark.xyz) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.thedark.xyz&latest) -- 
 
 ### Switzerland
 
