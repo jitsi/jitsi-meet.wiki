@@ -224,9 +224,6 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 * [jitsi.riot.im](https://jitsi.riot.im) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.riot.im&latest) -- 
 * [talk.youthforclimate.fr](https://talk.youthforclimate.fr) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.youthforclimate.fr&latest) -- 
 * [jitsi.thedark.xyz](https://jitsi.thedark.xyz) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.thedark.xyz&latest) -- 
-* [vidconf.tech4good.ch](https://vidconf.tech4good.ch) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=vidconf.tech4good.ch&latest) -- 
-* [www.free-solutions.org](https://www.free-solutions.org) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=www.free-solutions.org&latest) -- 
-* [swisschat.free-solutions.org](https://swisschat.free-solutions.org) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=swisschat.free-solutions.org&latest) -- 
 
 ### Switzerland
 
