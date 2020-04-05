@@ -209,7 +209,6 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 * [www.free-solutions.org](https://www.free-solutions.org) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=www.free-solutions.org&latest) -- 
 * [swisschat.free-solutions.org](https://swisschat.free-solutions.org) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=swisschat.free-solutions.org&latest) -- 
 * [tel.free-solutions.org](https://tel.free-solutions.org) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=tel.free-solutions.org&latest) -- 
-* [eelo.free-solutions.org](https://eelo.free-solutions.org) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=eelo.free-solutions.org&latest) -- 
 * [noalyss.free-solutions.org](https://noalyss.free-solutions.org) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=noalyss.free-solutions.org&latest) -- 
 
 ### Austria
