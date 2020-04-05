@@ -106,6 +106,8 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 * [visio.svnet.fr](https://visio.svnet.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.svnet.fr&latest) -- OVH SAS
 * [visio.yujo.fr](https://visio.yujo.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.yujo.fr&latest) -- Free SAS
 * [webcall.paulla.asso.fr](https://webcall.paulla.asso.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=webcall.paulla.asso.fr&latest) -- Axione S.a.s.
+/ssltest/analyze.html?d=webconf.viviers-fibre.net&latest) -- OVH SAS
+* [webconf.numerique.gouv.fr](https://webconf.numerique.gouv.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=webconf.numerique.gouv.fr&latest) -- OVH SAS
 * [webconf.viviers-fibre.net](https://webconf.viviers-fibre.net) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=webconf.viviers-fibre.net&latest) -- OVH SAS
 * [ws.alyve.be](https://ws.alyve.be) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=ws.alyve.be&latest) -- OVH SAS
 
