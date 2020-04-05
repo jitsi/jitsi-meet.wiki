@@ -4,7 +4,7 @@
 * [8x8.vc](https://8x8.vc)
 
 
-# User- and/or community-run jit.si instances by country
+# User- and/or community-run jit.si instances by country server
 
 as decentralized additive approach to lessen the load on meet.jit.si.
 
