@@ -48,6 +48,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 
 * [allo.bim.land](https://allo.bim.land) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=allo.bim.land&latest) -- ILOTH
 * [audioconf.defis.info](https://audioconf.defis.info) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=audioconf.defis.info&latest) -- Bouygues Telecom SA
+* [avecvous.linagora.com](https://avecvous.linagora.com) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=avecvous.linagora.com&latest) -- 
 * [blabla.aquilenet.fr](https://blabla.aquilenet.fr) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=blabla.aquilenet.fr&latest) -- AQUILENET
 * [blabla.dedidream.com](https://blabla.dedidream.com) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=blabla.dedidream.com&latest) -- Online S.a.s.
 * [callme.tadaa.cloud](https://callme.tadaa.cloud) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=callme.tadaa.cloud&latest) -- OVH SAS
