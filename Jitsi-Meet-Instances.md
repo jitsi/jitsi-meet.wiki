@@ -33,7 +33,7 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 ### Belgium
 
 * [jitsi-1.belnet.be](https://) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi-1.belnet.be&latest) -  BELNET -  
-* [praatbox.be](https://praatbox.be) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=praatbox.be&latest) -- 
+* [praatbox.be](https://praatbox.be) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=praatbox.be&latest) -- 
 
 ### Czech Republic
 
@@ -49,173 +49,174 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 * [allo.bim.land](https://allo.bim.land) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=allo.bim.land&latest) -- ILOTH
 * [audioconf.defis.info](https://audioconf.defis.info) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=audioconf.defis.info&latest) -- Bouygues Telecom SA
 * [blabla.aquilenet.fr](https://blabla.aquilenet.fr) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=blabla.aquilenet.fr&latest) -- AQUILENET
-* [blabla.dedidream.com](https://blabla.dedidream.com) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=blabla.dedidream.com&latest) -- Online S.a.s.
+* [blabla.dedidream.com](https://blabla.dedidream.com) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=blabla.dedidream.com&latest) -- Online S.a.s.
 * [callme.tadaa.cloud](https://callme.tadaa.cloud) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=callme.tadaa.cloud&latest) -- OVH SAS
-* [conconf.org](https://conconf.org) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=conconf.org&latest) -- Online S.a.s.
+* [conconf.org](https://conconf.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=conconf.org&latest) -- Online S.a.s.
 * [conf.underworld.fr](https://conf.underworld.fr) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=conf.underworld.fr&latest) -- Bouygues Telecom SA
 * [ensemble.scaleway.com](https://ensemble.scaleway.com) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=ensemble.scaleway.com&latest) -- Online S.a.s.
 * [fairmeeting.net](https://fairmeeting.net) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=fairmeeting.net&latest) -- OVH SAS
-* [framatalk.grifon.fr](https://framatalk.grifon.fr) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=framatalk.grifon.fr&latest) -- Association GRIFON
+* [framatalk.grifon.fr](https://framatalk.grifon.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=framatalk.grifon.fr&latest) -- Association GRIFON
 * [jitsi.cheezecake.ovh](https://jitsi.cheezecake.ovh) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.cheezecake.ovh&latest) -- Online S.a.s.
 * [jitsi.correns.org](https://jitsi.correns.org) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.correns.org&latest) -- OVH SAS
-* [jitsi.geekinfo.fr](https://jitsi.geekinfo.fr) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.geekinfo.fr&latest) -- Orange
+* [jitsi.geekinfo.fr](https://jitsi.geekinfo.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.geekinfo.fr&latest) -- Orange
 * [jitsi.hadoly.fr](https://jitsi.hadoly.fr) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hadoly.fr&latest) -- Grenode
 * [jitsi.hivane.net](https://jitsi.hivane.net) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hivane.net&latest) -- Hivane
-* [jitsi.l-internet.fr](https://jitsi.l-internet.fr) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.l-internet.fr&latest) -- Octopuce s.a.r.l.
+* [jitsi.l-internet.fr](https://jitsi.l-internet.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.l-internet.fr&latest) -- Octopuce s.a.r.l.
+* [jitsi.laas.fr](https://jitsi.laas.fr) --  ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.laas.fr&latest) -- MilkyWan
 * [jitsi.milkywan.fr](https://jitsi.milkywan.fr) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.milkywan.fr&latest) -- MilkyWan
 * [jitsi.nextmap.io](https://jitsi.nextmap.io) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.nextmap.io&latest) -- NXT Initiative SAS
 * [jitsi.q2r.net](https://jitsi.q2r.net) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.q2r.net&latest) -- Online S.a.s.
 * [jitsi.silentt.fr](https://jitsi.silentt.fr) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.silentt.fr&latest) -- Netrix SAS
 * [jitsi.tetaneutral.net](https://jitsi.tetaneutral.net) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.tetaneutral.net&latest) -- Tetaneutral.net
-* [jitsi.unicorni.team](https://jitsi.unicorni.team) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.unicorni.team&latest) -- OVH SAS
-* [jitsi.videodulib.re](https://jitsi.videodulib.re) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.videodulib.re&latest) -- Tetaneutral.net
+* [jitsi.unicorni.team](https://jitsi.unicorni.team) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.unicorni.team&latest) -- OVH SAS
+* [jitsi.videodulib.re](https://jitsi.videodulib.re) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.videodulib.re&latest) -- Tetaneutral.net
 * [jitsi.zwindler.fr](https://jitsi.zwindler.fr) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.zwindler.fr&latest) -- Online S.a.s.
-* [meet.alolise.org](https://meet.alolise.org) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.alolise.org&latest) -- Rezopole A.D.
-* [meet.artifaille.fr](https://meet.artifaille.fr) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.artifaille.fr&latest) -- Free SAS
-* [meet.devloprog.org](https://meet.devloprog.org) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.devloprog.org&latest) -- Bouygues Telecom SA
-* [meet.digdeo.fr](https://meet.digdeo.fr) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.digdeo.fr&latest) -- OVH SAS
-* [meet.evolix.org](https://meet.evolix.org) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.evolix.org&latest) -- Evolix SARL
+* [meet.alolise.org](https://meet.alolise.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.alolise.org&latest) -- Rezopole A.D.
+* [meet.artifaille.fr](https://meet.artifaille.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.artifaille.fr&latest) -- Free SAS
+* [meet.devloprog.org](https://meet.devloprog.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.devloprog.org&latest) -- Bouygues Telecom SA
+* [meet.digdeo.fr](https://meet.digdeo.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.digdeo.fr&latest) -- OVH SAS
+* [meet.evolix.org](https://meet.evolix.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.evolix.org&latest) -- Evolix SARL
 * [meet.fab-l3.org](https://meet.fab-l3.org]) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.fab-l3.org&latest) -- OVH SAS
-* [meet.jitsi.world](https://meet.jitsi.world) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.jitsi.world&latest) -- OVH SAS
-* [meet.jitsi.xyz](https://meet.jitsi.xyz) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.jitsi.xyz&latest) -- OVH SAS
-* [meet.koutakou.pm](https://meet.koutakou.pm) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.koutakou.pm&latest) -- Online S.a.s.
+* [meet.jitsi.world](https://meet.jitsi.world) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.jitsi.world&latest) -- OVH SAS
+* [meet.jitsi.xyz](https://meet.jitsi.xyz) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.jitsi.xyz&latest) -- OVH SAS
+* [meet.koutakou.pm](https://meet.koutakou.pm) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.koutakou.pm&latest) -- Online S.a.s.
 * [meet.lacaveatonton.ovh](https://meet.lacaveatonton.ovh) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.lacaveatonton.ovh&latest) -- OVH SAS
-* [meet.lenalio.fr](https://meet.lenalio.fr) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.lenalio.fr&latest) -- Oceanet Technology SAS
-* [meet.librement-votre.fr](https://meet.librement-votre.fr) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.librement-votre.fr&latest) -- Online S.a.s.
+* [meet.lenalio.fr](https://meet.lenalio.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.lenalio.fr&latest) -- Oceanet Technology SAS
+* [meet.librement-votre.fr](https://meet.librement-votre.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.librement-votre.fr&latest) -- Online S.a.s.
 * [meet.nevers-libre.org](https://meet.nevers-libre.org) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.nevers-libre.org&latest) -- Netrix SAS
 * [meet.tedomum.net](https://meet.tedomum.net) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.tedomum.net&latest) -- Online S.a.s.
 * [meet.webelys.com](https://meet.webelys.com) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.webelys.com&latest) -- Hexanode SARL
 * [meet.yapbreak.fr](https://meet.yapbreak.fr) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.yapbreak.fr&latest) -- OVH SAS
 * [meeting.rezopole.net](https://meeting.rezopole.net) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meeting.rezopole.net&latest) -- Rezopole A.D.
 * [rendez-vous.renater.fr](https://rendez-vous.renater.fr) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=rendez-vous.renater.fr&latest) -- Renater
-* [talk.azerty.xyz](https://talk.azerty.xyz) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.azerty.xyz&latest) -- Axione S.a.s.
-* [talk.fdn.fr](https://talk.fdn.fr) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.fdn.fr&latest) -- Association Gitoyen
+* [talk.azerty.xyz](https://talk.azerty.xyz) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.azerty.xyz&latest) -- Axione S.a.s.
+* [talk.fdn.fr](https://talk.fdn.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.fdn.fr&latest) -- Association Gitoyen
 * [talk.ouvaton.coop](https://talk.ouvaton.coop) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.ouvaton.coop&latest) -- Inulogic Sarl
-* [valde.live](https://valde.live) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=valde.live&latest) -- Online S.a.s.
-* [video.omicro.org](https://video.omicro.org) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=video.omicro.org&latest) -- OVH SAS
+* [valde.live](https://valde.live) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=valde.live&latest) -- Online S.a.s.
+* [video.omicro.org](https://video.omicro.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=video.omicro.org&latest) -- OVH SAS
 * [videoconf.defis.info](https://videoconf.defis.info) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=videoconf.defis.info&latest) -- Orange
-* [videoconf.faimaison.net](https://videoconf.faimaison.net) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=videoconf.faimaison.net&latest) -- Association FAImaison
+* [videoconf.faimaison.net](https://videoconf.faimaison.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=videoconf.faimaison.net&latest) -- Association FAImaison
 * [videoconf.wevox.eu](https://videoconf.wevox.eu) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=videoconf.wevox.eu&latest) -- OVH SAS
-* [visio-conference.supras.io](https://visio-conference.supras.io) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio-conference.supras.io&latest) -- OVH SAS
-* [visio.champs-libres.be](https://visio.champs-libres.be) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.champs-libres.be&latest) -- OVH SAS
+* [visio-conference.supras.io](https://visio-conference.supras.io) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio-conference.supras.io&latest) -- OVH SAS
+* [visio.champs-libres.be](https://visio.champs-libres.be) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.champs-libres.be&latest) -- OVH SAS
 * [visio.ecloud.global](https://visio.ecloud.global) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.ecloud.global&latest) -- Online S.a.s.
 * [visio.ironie.fr](https://visio.ironie.fr) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.ironie.fr&latest) -- OVH SAS
-* [visio.lafranceinsoumise.fr](https://visio.lafranceinsoumise.fr) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.lafranceinsoumise.fr&latest) -- Online S.a.s.
+* [visio.lafranceinsoumise.fr](https://visio.lafranceinsoumise.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.lafranceinsoumise.fr&latest) -- Online S.a.s.
 * [visio.myceliandre.fr](https://visio.myceliandre.fr) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.myceliandre.fr&latest) -- OVH SAS
-* [visio.svnet.fr](https://visio.svnet.fr) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.svnet.fr&latest) -- OVH SAS
-* [visio.yujo.fr](https://visio.yujo.fr) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.yujo.fr&latest) -- Free SAS
-* [webcall.paulla.asso.fr](https://webcall.paulla.asso.fr) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=webcall.paulla.asso.fr&latest) -- Axione S.a.s.
+* [visio.svnet.fr](https://visio.svnet.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.svnet.fr&latest) -- OVH SAS
+* [visio.yujo.fr](https://visio.yujo.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.yujo.fr&latest) -- Free SAS
+* [webcall.paulla.asso.fr](https://webcall.paulla.asso.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=webcall.paulla.asso.fr&latest) -- Axione S.a.s.
 * [webconf.viviers-fibre.net](https://webconf.viviers-fibre.net) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=webconf.viviers-fibre.net&latest) -- OVH SAS
-* [ws.alyve.be](https://ws.alyve.be) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=ws.alyve.be&latest) -- OVH SAS
+* [ws.alyve.be](https://ws.alyve.be) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=ws.alyve.be&latest) -- OVH SAS
 
 ### Germany
 
 * [meet.teamcloud.work](https://meet.teamcloud.work) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.teamcloud.work&latest) Hetzner Online GmbH
-* [befair1.iorestoacasa.work](https://befair1.iorestoacasa.work) --  [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=befair1.iorestoacasa.work&latest) -- Hetzner Online GmbH
-* [befair2.iorestoacasa.work](https://befair2.iorestoacasa.work) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=befair2.iorestoacasa.work&latest) -- Hetzner Online GmbH
-* [besprechung.net](https://besprechung.net) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=besprechung.net&latest) -- Host Europe GmbH
-* [byteweise.de](https://byteweise.de) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=byteweise.de&latest) -- Host Europe GmbH
-* [cyber.librebits.space](https://cyber.librebits.space) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=cyber.librebits.space&latest) -- Hetzner Online GmbH
-* [meet.f3n-ac.de](https://meet.f3n-ac.de) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.f3n-ac.de&latest)
-* [www.kuketz-meet.de](https://www.kuketz-meet.de) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=www.kuketz-meet.de&latest)
-* [xeon.omata.de](https://xeon.omata.de) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=xeon.omata.de&latest) -- 
-* [meet.bitblaze.io](https://meet.bitblaze.io) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.bitblaze.io&latest)
-* [meet.freifunk-rhein-sieg.net](https://meet.freifunk-rhein-sieg.net) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.freifunk-rhein-sieg.net/&latest)
-* [jitsi.partei-duesseldorf.de](https://jitsi.partei-duesseldorf.de) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.partei-duesseldorf.de&latest)
-* [de-fsn-1.jitsi.rocks](https://de-fsn-1.jitsi.rocks) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=de-fsn-1.jitsi.rocks&latest) -- Hetzner Online GmbH
-* [de-fsn-2.jitsi.rocks](https://de-fsn-2.jitsi.rocks) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=de-fsn-2.jitsi.rocks&latest) -- Hetzner Online GmbH
-* [de-nue-1.jitsi.rocks](https://de-nue-1.jitsi.rocks) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=de-nue-1.jitsi.rocks&latest) -- Hetzner Online GmbH
-* [de-nue-2.jitsi.rocks](https://de-nue-2.jitsi.rocks) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=de-nue-2.jitsi.rocks&latest) -- Hetzner Online GmbH
-* [de-wob-1.jitsi.rocks](https://de-wob-1.jitsi.rocks) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=de-wob-1.jitsi.rocks&latest) -- David Weber
-* [fi-hel-1.jitsi.rocks](https://fi-hel-1.jitsi.rocks) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=fi-hel-1.jitsi.rocks&latest) -- Hetzner Online GmbH
-* [fi-hel-2.jitsi.rocks](https://fi-hel-2.jitsi.rocks) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=fi-hel-2.jitsi.rocks&latest) -- Hetzner Online GmbH
+* [befair1.iorestoacasa.work](https://befair1.iorestoacasa.work) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=befair1.iorestoacasa.work&latest) -- Hetzner Online GmbH
+* [befair2.iorestoacasa.work](https://befair2.iorestoacasa.work) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=befair2.iorestoacasa.work&latest) -- Hetzner Online GmbH
+* [besprechung.net](https://besprechung.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=besprechung.net&latest) -- Host Europe GmbH
+* [byteweise.de](https://byteweise.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=byteweise.de&latest) -- Host Europe GmbH
+* [cyber.librebits.space](https://cyber.librebits.space) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=cyber.librebits.space&latest) -- Hetzner Online GmbH
+* [meet.f3n-ac.de](https://meet.f3n-ac.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.f3n-ac.de&latest)
+* [www.kuketz-meet.de](https://www.kuketz-meet.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=www.kuketz-meet.de&latest)
+* [xeon.omata.de](https://xeon.omata.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=xeon.omata.de&latest) -- 
+* [meet.bitblaze.io](https://meet.bitblaze.io) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.bitblaze.io&latest)
+* [meet.freifunk-rhein-sieg.net](https://meet.freifunk-rhein-sieg.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.freifunk-rhein-sieg.net/&latest)
+* [jitsi.partei-duesseldorf.de](https://jitsi.partei-duesseldorf.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.partei-duesseldorf.de&latest)
+* [de-fsn-1.jitsi.rocks](https://de-fsn-1.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=de-fsn-1.jitsi.rocks&latest) -- Hetzner Online GmbH
+* [de-fsn-2.jitsi.rocks](https://de-fsn-2.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=de-fsn-2.jitsi.rocks&latest) -- Hetzner Online GmbH
+* [de-nue-1.jitsi.rocks](https://de-nue-1.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=de-nue-1.jitsi.rocks&latest) -- Hetzner Online GmbH
+* [de-nue-2.jitsi.rocks](https://de-nue-2.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=de-nue-2.jitsi.rocks&latest) -- Hetzner Online GmbH
+* [de-wob-1.jitsi.rocks](https://de-wob-1.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=de-wob-1.jitsi.rocks&latest) -- David Weber
+* [fi-hel-1.jitsi.rocks](https://fi-hel-1.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=fi-hel-1.jitsi.rocks&latest) -- Hetzner Online GmbH
+* [fi-hel-2.jitsi.rocks](https://fi-hel-2.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=fi-hel-2.jitsi.rocks&latest) -- Hetzner Online GmbH
 * [framatalk.org](https://framatalk.org) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=framatalk.org&latest) -- Hetzner Online GmbH
-* [freejitsi01.netcup.net](https://freejitsi01.netcup.net) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=freejitsi01.netcup.net&latest) -- netcup GmbH
-* [jitsi-wue.ddns.net](https://jitsi-wue.ddns.net) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi-wue.ddns.net&latest) -- 23media GmbH
-* [jitsi.amikoop.coop](https://jitsi.amikoop.coop) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.amikoop.coop&latest) -- Contabo GmbH
+* [freejitsi01.netcup.net](https://freejitsi01.netcup.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=freejitsi01.netcup.net&latest) -- netcup GmbH
+* [jitsi-wue.ddns.net](https://jitsi-wue.ddns.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi-wue.ddns.net&latest) -- 23media GmbH
+* [jitsi.amikoop.coop](https://jitsi.amikoop.coop) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.amikoop.coop&latest) -- Contabo GmbH
 * [jitsi.arl.wtf](https://jitsi.arl.wtf) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.arl.wtf&latest) -- fux eG
-* [jitsi.cc](https://jitsi.cc) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.cc&latest) -- Hetzner Online GmbH
-* [jitsi.debian.social](https://jitsi.debian.social) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.debian.social&latest) -- Hetzner Online GmbH
-* [jitsi.derhagen.eu](https://jitsi.derhagen.eu) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.derhagen.eu&latest) -- Hetzner Online GmbH
-* [jitsi.dorf-post.de](https://jitsi.dorf-post.de) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.dorf-post.de&latest)
+* [jitsi.cc](https://jitsi.cc) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.cc&latest) -- Hetzner Online GmbH
+* [jitsi.debian.social](https://jitsi.debian.social) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.debian.social&latest) -- Hetzner Online GmbH
+* [jitsi.derhagen.eu](https://jitsi.derhagen.eu) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.derhagen.eu&latest) -- Hetzner Online GmbH
+* [jitsi.dorf-post.de](https://jitsi.dorf-post.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.dorf-post.de&latest)
 * [jitsi.fem.tu-ilmenau.de](https://jitsi.fem.tu-ilmenau.de) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.fem.tu-ilmenau.de&latest) -- DFN
 * [jitsi.flyingcircus.io](https://jitsi.flyingcircus.io) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.flyingcircus.io&latest) -- KAMP Netzwerkdienste GmbH
 * [jitsi.freifunk-duesseldorf.de](https://jitsi.freifunk-duesseldorf.de) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.freifunk-duesseldorf.de&latest) -- Freifunk Duesseldorf e.V.
 * [jitsi.hamburg.ccc.de](https://jitsi.hamburg.ccc.de) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hamburg.ccc.de&latest) -- Hetzner Online GmbH
 * [jitsi.hamburg.freifunk.net](https://jitsi.hamburg.freifunk.net) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hamburg.freifunk.net&latest) -- myLoc managed IT AG
-* [jitsi.hbs.ac](https://jitsi.hbs.ac) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hbs.ac&latest) -- RWTH Aachen University
-* [jitsi.jotbe.reunite.earth](https://jitsi.jotbe.reunite.earth) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.jotbe.reunite.earth&latest)	netcup GmbH
-* [jitsi.komun.org](https://jitsi.komun.org) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.komun.org&latest) -- Contabo GmbH
+* [jitsi.hbs.ac](https://jitsi.hbs.ac) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hbs.ac&latest) -- RWTH Aachen University
+* [jitsi.jotbe.reunite.earth](https://jitsi.jotbe.reunite.earth) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.jotbe.reunite.earth&latest)	netcup GmbH
+* [jitsi.komun.org](https://jitsi.komun.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.komun.org&latest) -- Contabo GmbH
 * [jitsi.linux.it](https://jitsi.linux.it) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.linux.it&latest) -- Hetzner Online GmbH
-* [jitsi.mpi-bremen.de](https://jitsi.mpi-bremen.de) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.mpi-bremen.de&latest) -- DFN
+* [jitsi.mpi-bremen.de](https://jitsi.mpi-bremen.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.mpi-bremen.de&latest) -- DFN
 * [jitsi.netways.de](https://jitsi.netways.de) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.netways.de&latest) -- NETWAYS GmbH
 * [jitsi.osna.social](https://jitsi.osna.social) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.osna.social&latest) -- DFN
-* [jitsi.php-friends.de](https://jitsi.php-friends.de) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.php-friends.de&latest) -- First Colo GmbH
-* [jitsi.piratenpartei-duesseldorf.de](https://jitsi.piratenpartei-duesseldorf.de) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.piratenpartei-duesseldorf.de&latest) -- Contabo GmbH
-* [jitsi.sixtopia.net](https://jitsi.sixtopia.net) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.sixtopia.net&latest) -- Alexej Senderkin
-* [jitsi.timlukas.de](https://jitsi.timlukas.de) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.timlukas.de&latest) -- AS-CHOOPA
-* [jitsi.uni-due.de](https://jitsi.uni-due.de) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.uni-due.de&latest) -- DFN
+* [jitsi.php-friends.de](https://jitsi.php-friends.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.php-friends.de&latest) -- First Colo GmbH
+* [jitsi.piratenpartei-duesseldorf.de](https://jitsi.piratenpartei-duesseldorf.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.piratenpartei-duesseldorf.de&latest) -- Contabo GmbH
+* [jitsi.sixtopia.net](https://jitsi.sixtopia.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.sixtopia.net&latest) -- Alexej Senderkin
+* [jitsi.timlukas.de](https://jitsi.timlukas.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.timlukas.de&latest) -- AS-CHOOPA
+* [jitsi.uni-due.de](https://jitsi.uni-due.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.uni-due.de&latest) -- DFN
 * [jitsi.v3g.de](https://jitsi.v3g.de]) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.v3g.de&latest) -- Liberty Global B.V.
-* [jitsi.zfn.uni-bremen.de](https://jitsi.zfn.uni-bremen.de) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.zfn.uni-bremen.de&latest) -- DFN
+* [jitsi.zfn.uni-bremen.de](https://jitsi.zfn.uni-bremen.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.zfn.uni-bremen.de&latest) -- DFN
 * [jitsi2.linux.it](https://jitsi2.linux.it) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi2.linux.it&latest) -- DIGITALOCEAN-ASN
 * [konf.ddns.net](https://konf.ddns.net) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=konf.ddns.net&latest) -- 23media GmbH
 * [konferenz.netzbegruenung.de](https://konferenz.netzbegruenung.de) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=konferenz.netzbegruenung.de&latest) -- Hetzner Online GmbH
 * [kuketz-meet.de](https://kuketz-meet.de) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=kuketz-meet.de&latest) -- netcup GmbH
 * [meet.adminforge.de](https://meet.adminforge.de) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.adminforge.de&latest) -- Hetzner Online GmbH
 * [meet.alpha.berlin](https://meet.alpha.berlin) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.alpha.berlin&latest) -- manitu GmbH
-* [meet.alps.one](https://meet.alps.one) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.alps.one&latest) -- Hetzner Online GmbH
+* [meet.alps.one](https://meet.alps.one) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.alps.one&latest) -- Hetzner Online GmbH
 * [meet.chaosdata.de](https://meet.chaosdata.de) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.chaosdata.de&latest) -- 1&1 Ionos Se
-* [meet.collective.tools](https://meet.collective.tools) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.collective.tools&latest) -- Hetzner Online GmbH
+* [meet.collective.tools](https://meet.collective.tools) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.collective.tools&latest) -- Hetzner Online GmbH
 * [meet.computerwerk.org](https://meet.computerwerk.org) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.computerwerk.org&latest) -- Man-da.de GmbH
-* [meet.corrently.cloud](https://meet.corrently.cloud) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.corrently.cloud&latest) -- AS-CHOOPA
-* [meet.cyber4edu.org](https://meet.cyber4edu.org) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.cyber4edu.org&latest) -- Hetzner Online GmbH
-* [meet.cybercyber.digital](https://meet.cybercyber.digital) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.cybercyber.digital&latest) -- Hetzner Online GmbH
+* [meet.corrently.cloud](https://meet.corrently.cloud) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.corrently.cloud&latest) -- AS-CHOOPA
+* [meet.cyber4edu.org](https://meet.cyber4edu.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.cyber4edu.org&latest) -- Hetzner Online GmbH
+* [meet.cybercyber.digital](https://meet.cybercyber.digital) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.cybercyber.digital&latest) -- Hetzner Online GmbH
 * [meet.cybernauts.science](https://meet.cybernauts.science) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.cybernauts.science&latest) -- DFN
-* [meet.darknebu.la](https://meet.darknebu.la) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.darknebu.la&latest) -- Hetzner Online GmbH
+* [meet.darknebu.la](https://meet.darknebu.la) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.darknebu.la&latest) -- Hetzner Online GmbH
 * [meet.darmstadt.social](https://meet.darmstadt.social) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.darmstadt.social&latest) -- netcup GmbH
-* [meet.drycat.fr](https://meet.drycat.fr) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.drycat.fr&latest) -- Hetzner Online GmbH
-* [meet.ffrn.de](https://meet.ffrn.de) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.ffrn.de&latest) -- Hetzner Online GmbH
-* [meet.freifunk-aachen.de](https://meet.freifunk-aachen.de) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.freifunk-aachen.de&latest) -- RelAix Networks GmbH
+* [meet.drycat.fr](https://meet.drycat.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.drycat.fr&latest) -- Hetzner Online GmbH
+* [meet.ffrn.de](https://meet.ffrn.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.ffrn.de&latest) -- Hetzner Online GmbH
+* [meet.freifunk-aachen.de](https://meet.freifunk-aachen.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.freifunk-aachen.de&latest) -- RelAix Networks GmbH
 * [meet.freifunk-rhein-sieg.net](https://meet.freifunk-rhein-sieg.net) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.freifunk-rhein-sieg.net&latest) -- Hetzner Online GmbH
-* [meet.fyber.space](https://meet.fyber.space) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.fyber.space&latest) -- Hetzner Online GmbH
-* [meet.golem.de](https://meet.golem.de) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.golem.de&latest) -- Hetzner Online GmbH
-* [meet.hasi.it](https://meet.hasi.it) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.hasi.it&latest) -- Hetzner Online GmbH
+* [meet.fyber.space](https://meet.fyber.space) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.fyber.space&latest) -- Hetzner Online GmbH
+* [meet.golem.de](https://meet.golem.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.golem.de&latest) -- Hetzner Online GmbH
+* [meet.hasi.it](https://meet.hasi.it) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.hasi.it&latest) -- Hetzner Online GmbH
 * [meet.in-berlin.de](https://meet.in-berlin.de) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.in-berlin.de&latest) -- Individual Network Berlin e.V.
 * [meet.inittab.de](https://meet.inittab.de) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.inittab.de&latest) -- netcup GmbH
-* [meet.jotbe.io](https://meet.jotbe.io) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.jotbe.io&latest) -- netcup GmbH
-* [meet.jugendrecht.org](https://meet.jugendrecht.org) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.jugendrecht.org&latest) -- Hetzner Online GmbH
-* [meet.kobschaetzki.de](https://meet.kobschaetzki.de) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.kobschaetzki.de&latest) -- myLoc managed IT AG
+* [meet.jotbe.io](https://meet.jotbe.io) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.jotbe.io&latest) -- netcup GmbH
+* [meet.jugendrecht.org](https://meet.jugendrecht.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.jugendrecht.org&latest) -- Hetzner Online GmbH
+* [meet.kobschaetzki.de](https://meet.kobschaetzki.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.kobschaetzki.de&latest) -- myLoc managed IT AG
 * [meet.leinelab.org](https://meet.leinelab.org) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.leinelab.org&latest) -- Contabo GmbH
-* [meet.linus-neumann.de](https://meet.linus-neumann.de) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.linus-neumann.de&latest) -- AS250.net Foundation
+* [meet.linus-neumann.de](https://meet.linus-neumann.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.linus-neumann.de&latest) -- AS250.net Foundation
 * [meet.lrz.de](https://meet.lrz.de) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.lrz.de&latest) -- Leibniz-Rechenzentrum
-* [meet.lug-stormarn.de](https://meet.lug-stormarn.de) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.lug-stormarn.de&latest) -- Hetzner Online GmbH
-* [meet.meerfarbig.net](https://meet.meerfarbig.net) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.meerfarbig.net&latest) -- meerfarbig GmbH & Co. KG
-* [meet.moeritz.cc](https://meet.moeritz.cc) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.moeritz.cc&latest) -- Hetzner Online GmbH
-* [meet.neanderfunk.de](https://meet.neanderfunk.de) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.neanderfunk.de&latest) -- Hetzner Online GmbH
+* [meet.lug-stormarn.de](https://meet.lug-stormarn.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.lug-stormarn.de&latest) -- Hetzner Online GmbH
+* [meet.meerfarbig.net](https://meet.meerfarbig.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.meerfarbig.net&latest) -- meerfarbig GmbH & Co. KG
+* [meet.moeritz.cc](https://meet.moeritz.cc) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.moeritz.cc&latest) -- Hetzner Online GmbH
+* [meet.neanderfunk.de](https://meet.neanderfunk.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.neanderfunk.de&latest) -- Hetzner Online GmbH
 * [meet.nerd.re](https://meet.nerd.re) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.nerd.re&latest) -- Contabo GmbH
-* [meet.netzfraktion.org](https://meet.netzfraktion.org) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.netzfraktion.org&latest) -- Hetzner Online GmbH
-* [meet.no42.org](https://meet.no42.org) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.no42.org&latest) -- 1&1 Ionos Se
+* [meet.netzfraktion.org](https://meet.netzfraktion.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.netzfraktion.org&latest) -- Hetzner Online GmbH
+* [meet.no42.org](https://meet.no42.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.no42.org&latest) -- 1&1 Ionos Se
 * [meet.piraten-witten.de](https://meet.piraten-witten.de) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.piraten-witten.de&latest) -- netcup GmbH
-* [meet.piratenpartei-sh.de](https://meet.piratenpartei-sh.de) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.piratenpartei-sh.de&latest) -- ISPpro Internet KG
-* [meet.prjx.de](https://meet.prjx.de) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.prjx.de&latest) -- netcup GmbH
+* [meet.piratenpartei-sh.de](https://meet.piratenpartei-sh.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.piratenpartei-sh.de&latest) -- ISPpro Internet KG
+* [meet.prjx.de](https://meet.prjx.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.prjx.de&latest) -- netcup GmbH
 * [meet.roflcopter.fr](https://meet.roflcopter.fr) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.roflcopter.fr&latest) -- Hetzner Online GmbH
 * [meet.schnuud.de](https://meet.schnuud.de) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.schnuud.de&latest) -- Hetzner Online GmbH
 * [meet.spielmannsolutions.com](https://meet.spielmannsolutions.com) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.spielmannsolutions.com&latest) -- Hetzner Online GmbH
 * [meet.systemli.org](https://meet.systemli.org) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.systemli.org&latest) -- Digitale Partizipation e.V.
 * [meet.teckids.org](https://meet.teckids.org) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.teckids.org&latest) -- SpeedPartner GmbH
-* [meet.ubergeek.cx](https://meet.ubergeek.cx) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.ubergeek.cx&latest) -- Contabo GmbH
-* [meet.weimarnetz.de](https://meet.weimarnetz.de) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.weimarnetz.de&latest) -- Foerderverein Freie Netzwerke e.V.
+* [meet.ubergeek.cx](https://meet.ubergeek.cx) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.ubergeek.cx&latest) -- Contabo GmbH
+* [meet.weimarnetz.de](https://meet.weimarnetz.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.weimarnetz.de&latest) -- Foerderverein Freie Netzwerke e.V.
 * [meet2.adminforge.de](https://meet2.adminforge.de) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet2.adminforge.de&latest) -- Hetzner Online GmbH
 * [meeting.kabi.tk](https://meeting.kabi.tk) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meeting.kabi.tk&latest) -- Hetzner Online GmbH
 * [meeting.vm.uni-freiburg.de](https://meeting.vm.uni-freiburg.de) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meeting.vm.uni-freiburg.de&latest) -- Universitaet Stuttgart
-* [talk.pizzas.ze.cx](https://talk.pizzas.ze.cx) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.pizzas.ze.cx&latest) -- COGENT-174
+* [talk.pizzas.ze.cx](https://talk.pizzas.ze.cx) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.pizzas.ze.cx&latest) -- COGENT-174
 * [talk.snopyta.org](https://talk.snopyta.org]) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.snopyta.org&latest) -- Hetzner Online GmbH
 * [vc.autistici.org](https://vc.autistici.org) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=vc.autistici.org&latest) -- Hetzner Online GmbH
-* [vct.testsrv.gwdg.de](https://vct.testsrv.gwdg.de) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=vct.testsrv.gwdg.de&latest) -- DFN
-* [videokonferenz.homeip.net](https://videokonferenz.homeip.net) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=videokonferenz.homeip.net&latest) -- Liberty Global B.V.
+* [vct.testsrv.gwdg.de](https://vct.testsrv.gwdg.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=vct.testsrv.gwdg.de&latest) -- DFN
+* [videokonferenz.homeip.net](https://videokonferenz.homeip.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=videokonferenz.homeip.net&latest) -- Liberty Global B.V.
 * [viko.extinctionrebellion.de](https://viko.extinctionrebellion.de) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=viko.extinctionrebellion.de&latest) -- SysEleven GmbH
 * [visio.colibris-outilslibres.org](https://visio.colibris-outilslibres.org) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.colibris-outilslibres.org&latest) -- Hetzner Online GmbH
-* [webmeeting.opensolution.it](https://webmeeting.opensolution.it) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=webmeeting.opensolution.it&latest) -- DIGITALOCEAN-ASN
+* [webmeeting.opensolution.it](https://webmeeting.opensolution.it) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=webmeeting.opensolution.it&latest) -- DIGITALOCEAN-ASN
 
 #### special cases (limited access)
 
@@ -225,65 +226,65 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 ### Switzerland
 
 * [open.meet.switch.ch](https://open.meet.switch.ch) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=open.meet.switch.ch&latest) -  SWITCH -  
-* [meet.raksha.ch](https://meet.raksha.ch) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.raksha.ch&latest) -  Akenes SA -  
+* [meet.raksha.ch](https://meet.raksha.ch) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.raksha.ch&latest) -  Akenes SA -  
 * [vidconf.tech4good.ch](https://vidconf.tech4good.ch) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=vidconf.tech4good.ch&latest) -  VTX Services SA  -  
 * [www.free-solutions.org](https://www.free-solutions.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=www.free-solutions.org&latest) -  VTX Services SA  -  
 * [swisschat.free-solutions.org](https://swisschat.free-solutions.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=swisschat.free-solutions.org&latest) -  VTX Services SA -  
 * [tel.free-solutions.org](https://tel.free-solutions.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=tel.free-solutions.org&latest) -  VTX Services SA  -  
 * [eelo.free-solutions.org](https://eelo.free-solutions.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=eelo.free-solutions.org&latest) -  VTX Services SA -  
 * [noalyss.free-solutions.org](https://noalyss.free-solutions.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=noalyss.free-solutions.org&latest) -  VTX Services SA -  
-* [www.infomaniak.com/meet/](https://www.infomaniak.com/meet/) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=www.infomaniak.com/meet&latest) -- 
-* [meet.dssr.ch](https://meet.dssr.ch) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.dssr.ch&latest) -  Init7  -  
-* [jitsi.math.uzh.ch](https://jitsi.math.uzh.ch) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.math.uzh.ch&latest) -  SWITCH -  
-* [jitsi.ff3l.net](https://jitsi.ff3l.net) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.ff3l.net&latest) -  Init7 -  
-* [jitsi.thedark.xyz](https://jitsi.thedark.xyz) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.thedark.xyz&latest) -  Infomaniak Network SA -  
-* [talk.youthforclimate.fr](https://talk.youthforclimate.fr) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.youthforclimate.fr&latest) -  Sapinet -  
-* [jitsi.thedark.xyz](https://jitsi.thedark.xyz) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.thedark.xyz&latest) -  Infomaniak Network SA - 
+* [www.infomaniak.com/meet/](https://www.infomaniak.com/meet/) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=www.infomaniak.com/meet&latest) -- 
+* [meet.dssr.ch](https://meet.dssr.ch) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.dssr.ch&latest) -  Init7  -  
+* [jitsi.math.uzh.ch](https://jitsi.math.uzh.ch) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.math.uzh.ch&latest) -  SWITCH -  
+* [jitsi.ff3l.net](https://jitsi.ff3l.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.ff3l.net&latest) -  Init7 -  
+* [jitsi.thedark.xyz](https://jitsi.thedark.xyz) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.thedark.xyz&latest) -  Infomaniak Network SA -  
+* [talk.youthforclimate.fr](https://talk.youthforclimate.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.youthforclimate.fr&latest) -  Sapinet -  
+* [jitsi.thedark.xyz](https://jitsi.thedark.xyz) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.thedark.xyz&latest) -  Infomaniak Network SA - 
 * [unibe.meet.switch.ch](https://unibe.meet.switch.ch) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=unibe.meet.switch.ch&latest) -  SWITCH - 
 * [unifr.meet.switch.ch](https://unifr.meet.switch.ch) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=unifr.meet.switch.ch&latest) -  SWITCH - 
 * [uzh.meet.switch.ch](https://uzh.meet.switch.ch) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=uzh.meet.switch.ch&latest) -  SWITCH - 
-* [visio.paquerette.eu](https://visio.paquerette.eu) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.paquerette.eu&latest) -  Infomaniak Network SA - 
+* [visio.paquerette.eu](https://visio.paquerette.eu) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.paquerette.eu&latest) -  Infomaniak Network SA - 
 
 
 ### Italy
 
-* [jitsi.linux.it](https://jitsi.linux.it) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.linux.it&latest) -- 
-* [jitsi2.linux.it](https://jitsi2.linux.it) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi2.linux.it&latest) -- 
-* [meet.alps.one](https://meet.alps.one) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.alps.one&latest) -- 
-* [video.beic.it](https://video.beic.it) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=video.beic.it&latest) -   Consortium GARR -  
-* [befair1.iorestoacasa.work](https://efair1.iorestoacasa.work) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=befair1.iorestoacasa.work&latest) -   - 
-* [befair2.iorestoacasa.work](https://befair2.iorestoacasa.work) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=befair2.iorestoacasa.work&latest) -   - 
-* [seeweb1.iorestoacasa.work](https://seeweb1.iorestoacasa.work) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=seeweb1.iorestoacasa.work&latest) -  SEEWEB s.r.l. - 
-* [jitsi.unicorni.team](https://jitsi.unicorni.team) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.unicorni.team&latest) -   - 
-* [vc.autistici.org](https://vc.autistici.org) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=vc.autistici.org&latest) -   - 
-* [webmeeting.opensolution.it](https://webmeeting.opensolution.it) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=webmeeting.opensolution.it&latest) -   - 
+* [jitsi.linux.it](https://jitsi.linux.it) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.linux.it&latest) -- 
+* [jitsi2.linux.it](https://jitsi2.linux.it) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi2.linux.it&latest) -- 
+* [meet.alps.one](https://meet.alps.one) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.alps.one&latest) -- 
+* [video.beic.it](https://video.beic.it) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=video.beic.it&latest) -   Consortium GARR -  
+* [befair1.iorestoacasa.work](https://efair1.iorestoacasa.work) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=befair1.iorestoacasa.work&latest) -   - 
+* [befair2.iorestoacasa.work](https://befair2.iorestoacasa.work) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=befair2.iorestoacasa.work&latest) -   - 
+* [seeweb1.iorestoacasa.work](https://seeweb1.iorestoacasa.work) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=seeweb1.iorestoacasa.work&latest) -  SEEWEB s.r.l. - 
+* [jitsi.unicorni.team](https://jitsi.unicorni.team) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.unicorni.team&latest) -   - 
+* [vc.autistici.org](https://vc.autistici.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=vc.autistici.org&latest) -   - 
+* [webmeeting.opensolution.it](https://webmeeting.opensolution.it) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=webmeeting.opensolution.it&latest) -   - 
 
 ### Netherlands
 
-* [beeldbellen.vc4all.nl](https://beeldbellen.vc4all.nl) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=beeldbellen.vc4all.nl&latest) -  Transip B.V. -  
-* [jitsi.tuxis.net](https://jitsi.tuxis.net) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.tuxis.net&latest) -- 
+* [beeldbellen.vc4all.nl](https://beeldbellen.vc4all.nl) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=beeldbellen.vc4all.nl&latest) -  Transip B.V. -  
+* [jitsi.tuxis.net](https://jitsi.tuxis.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.tuxis.net&latest) -- 
 * [meetme.bit.nl](https://meetme.bit.nl) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meetme.bit.nl&latest) -  BIT BV  -  
 * [videobelpilot.surf.nl](https://videobelpilot.surf.nl) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=videobelpilot.surf.nl&latest) -   SURFnet bv -  
 * [calls.disroot.org](https://calls.disroot.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=calls.disroot.org&latest) -  Serverius Holding B.V.  -  
-* [jitsi.0x5e.eu](https://jitsi.0x5e.eu) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.0x5e.eu&latest) -  Netwerkvereniging Coloclue -  
-* [jitsi.hivos.org](https://jitsi.hivos.org) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hivos.org&latest) -  WorldStream B.V.  -  
-* [meet.waag.org](https://meet.waag.org) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.waag.org&latest) -- 
+* [jitsi.0x5e.eu](https://jitsi.0x5e.eu) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.0x5e.eu&latest) -  Netwerkvereniging Coloclue -  
+* [jitsi.hivos.org](https://jitsi.hivos.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hivos.org&latest) -  WorldStream B.V.  -  
+* [meet.waag.org](https://meet.waag.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.waag.org&latest) -- 
 * [jitsi.nluug.nl](https://jitsi.nluug.nl) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.nluug.nl&latest) -   ProcoliX B.V. -  
-* [nl-ams-1.jitsi.rocks](https://nl-ams-1.jitsi.rocks) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=nl-ams-1.jitsi.rocks&latest) -   DIGITALOCEAN-ASN -  
-* [jitsi.nluug.nl](https://jitsi.nluug.nl) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.nluug.nl&latest) -- 
-* [vdc.dyne.org](https://vdc.dyne.org) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=vdc.dyne.org&latest) -- 
-* [meet.greenhost.net](https://meet.greenhost.net) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.greenhost.net&latest) -- 
+* [nl-ams-1.jitsi.rocks](https://nl-ams-1.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=nl-ams-1.jitsi.rocks&latest) -   DIGITALOCEAN-ASN -  
+* [jitsi.nluug.nl](https://jitsi.nluug.nl) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.nluug.nl&latest) -- 
+* [vdc.dyne.org](https://vdc.dyne.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=vdc.dyne.org&latest) -- 
+* [meet.greenhost.net](https://meet.greenhost.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.greenhost.net&latest) -- 
 
 
 ### Romania 
 
-* [jitsi.is](https://jitsi.is) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.is&latest) -  Flokinet Ltd  -  
+* [jitsi.is](https://jitsi.is) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.is&latest) -  Flokinet Ltd  -  
 
 ### Sweden
 
-* [meet.collective.tools](https://meet.collective.tools) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.collective.tools&latest) -- 
-* [jitsi.brainmill.com](https://jitsi.brainmill.com) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.brainmill.com&latest) -  Stiftelsen Chalmers Studenthem -  
-* [meet.operationtulip.com](https://meet.operationtulip.com) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.operationtulip.com&latest) -  Bahnhof AB  -  
+* [meet.collective.tools](https://meet.collective.tools) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.collective.tools&latest) -- 
+* [jitsi.brainmill.com](https://jitsi.brainmill.com) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.brainmill.com&latest) -  Stiftelsen Chalmers Studenthem -  
+* [meet.operationtulip.com](https://meet.operationtulip.com) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.operationtulip.com&latest) -  Bahnhof AB  -  
 
 ### Spain 
 
@@ -293,19 +294,19 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 ### UK / GB 
 
 * [visio.ecloud.global](https://visio.ecloud.global) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.ecloud.global&latest) -- 
-* [gb-lon-1.jitsi.rocks](https://gb-lon-1.jitsi.rocks) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=gb-lon-1.jitsi.rocks&latest) -  DIGITALOCEAN-ASN -  
+* [gb-lon-1.jitsi.rocks](https://gb-lon-1.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=gb-lon-1.jitsi.rocks&latest) -  DIGITALOCEAN-ASN -  
 * [jitsi.debamax.com](https://jitsi.debamax.com) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.debamax.com&latest) -  Online S.a.s. -  
 * [visio.opportunis.me](https://visio.opportunis.me) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.opportunis.me&latest) -  Online S.a.s. -  
-* [jitsi.partipirate.org](https://jitsi.partipirate.org) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.partipirate.org&latest) -  Online S.a.s. -  
-* [meet.kbu.freifunk.net](https://meet.kbu.freifunk.net]) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.kbu.freifunk.net&latest) -  Online S.a.s. -  
-* [suricate.tv](https://suricate.tv) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=suricate.tv&latest) -  Online S.a.s. -  
+* [jitsi.partipirate.org](https://jitsi.partipirate.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.partipirate.org&latest) -  Online S.a.s. -  
+* [meet.kbu.freifunk.net](https://meet.kbu.freifunk.net]) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.kbu.freifunk.net&latest) -  Online S.a.s. -  
+* [suricate.tv](https://suricate.tv) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=suricate.tv&latest) -  Online S.a.s. -  
 
 ## South & North America
 
 ### Canada
 
-* [meet.equalit.ie](https://meet.equalit.ie) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.equalit.ie&latest) -- 
-* [appels.dev.facil.services](https://appels.dev.facil.services) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=appels.dev.facil.services&latest) -  OVH SAS  -  
+* [meet.equalit.ie](https://meet.equalit.ie) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.equalit.ie&latest) -- 
+* [appels.dev.facil.services](https://appels.dev.facil.services) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=appels.dev.facil.services&latest) -  OVH SAS  -  
 
 ### United States
 
@@ -314,16 +315,16 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 * [meet.jit.si](https://meet.jit.si) -- ❌ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.jit.si&latest) -  AMAZON-02  -  
 * [meet.mayfirst.org](https://meet.mayfirst.org)  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.mayfirst.org&latest) -  HURRICANE  -  
 * [team.video](https://team.video)  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=team.video&latest) -  HURRICANE  -  
-* [us-nyc-1.jitsi.rocks](https://us-nyc-1.jitsi.rocks) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=us-nyc-1.jitsi.rocks&latest) -  DIGITALOCEAN-ASN  -  
+* [us-nyc-1.jitsi.rocks](https://us-nyc-1.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=us-nyc-1.jitsi.rocks&latest) -  DIGITALOCEAN-ASN  -  
 
 ### Uruguay
 
-* [jitsi.amikoop.coop](https://jitsi.amikoop.coop) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.amikoop.coop&latest) -- 
+* [jitsi.amikoop.coop](https://jitsi.amikoop.coop) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.amikoop.coop&latest) -- 
 
 
 ### Argentina
 
-* [jitsi.dcarsat.com.ar](https://jitsi.dcarsat.com.ar) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.dcarsat.com.ar&latest) -  Empresa Argentina de Soluciones Satelitales S.A.  -  
+* [jitsi.dcarsat.com.ar](https://jitsi.dcarsat.com.ar) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.dcarsat.com.ar&latest) -  Empresa Argentina de Soluciones Satelitales S.A.  -  
 
 ---
 
