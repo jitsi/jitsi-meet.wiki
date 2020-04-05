@@ -119,7 +119,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [byteweise.de](https://byteweise.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=byteweise.de&latest) -- Host Europe GmbH
 * [cyber.librebits.space](https://cyber.librebits.space) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=cyber.librebits.space&latest) -- Hetzner Online GmbH
 * [meet.f3n-ac.de](https://meet.f3n-ac.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.f3n-ac.de&latest)
-* [meet.ffmuc.net](https://meet.ffmuc.net) -- ? -- Frontend protected by Cloudflare -- ✅ Videotraffic Germany-only
+* [meet.ffmuc.net](https://meet.ffmuc.net) -- ❌ -- Frontend protected by Cloudflare -- ✅ Videotraffic Germany-only 
 * [www.kuketz-meet.de](https://www.kuketz-meet.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=www.kuketz-meet.de&latest)
 * [xeon.omata.de](https://xeon.omata.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=xeon.omata.de&latest) -- 
 * [meet.bitblaze.io](https://meet.bitblaze.io) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.bitblaze.io&latest)
