@@ -119,6 +119,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [byteweise.de](https://byteweise.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=byteweise.de&latest) -- Host Europe GmbH
 * [cyber.librebits.space](https://cyber.librebits.space) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=cyber.librebits.space&latest) -- Hetzner Online GmbH
 * [meet.f3n-ac.de](https://meet.f3n-ac.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.f3n-ac.de&latest)
+* [meet.ffmuc.net](https://meet.ffmuc.net) -- ? -- Frontend protected by Cloudflare -- Videotraffic Germany-only
 * [www.kuketz-meet.de](https://www.kuketz-meet.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=www.kuketz-meet.de&latest)
 * [xeon.omata.de](https://xeon.omata.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=xeon.omata.de&latest) -- 
 * [meet.bitblaze.io](https://meet.bitblaze.io) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.bitblaze.io&latest)
@@ -314,7 +315,6 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 ### United States
 
 * [gruveo.com](https://gruveo.com) -- ✅ -- ❌ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=gruveo.com&latest) -  AMAZON-AES  -  
-* [meet.ffmuc.net](https://meet.ffmuc.net) -- ❌ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.ffmuc.net&latest) -  CLOUDFLARENET  -  
 * [meet.jit.si](https://meet.jit.si) -- ❌ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.jit.si&latest) -  AMAZON-02  -  
 * [meet.mayfirst.org](https://meet.mayfirst.org)  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.mayfirst.org&latest) -  HURRICANE  -  
 * [team.video](https://team.video)  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=team.video&latest) -  HURRICANE  -  
