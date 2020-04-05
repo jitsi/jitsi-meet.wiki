@@ -90,7 +90,6 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [meet.webelys.com](https://meet.webelys.com) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.webelys.com&latest) -- Hexanode SARL
 * [meet.yapbreak.fr](https://meet.yapbreak.fr) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.yapbreak.fr&latest) -- OVH SAS
 * [meeting.rezopole.net](https://meeting.rezopole.net) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meeting.rezopole.net&latest) -- Rezopole A.D.
-* [rendez-vous.renater.fr](https://rendez-vous.renater.fr) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=rendez-vous.renater.fr&latest) -- Renater
 * [talk.azerty.xyz](https://talk.azerty.xyz) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.azerty.xyz&latest) -- Axione S.a.s.
 * [talk.fdn.fr](https://talk.fdn.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.fdn.fr&latest) -- Association Gitoyen
 * [talk.ouvaton.coop](https://talk.ouvaton.coop) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.ouvaton.coop&latest) -- Inulogic Sarl
@@ -108,9 +107,13 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [visio.svnet.fr](https://visio.svnet.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.svnet.fr&latest) -- OVH SAS
 * [visio.yujo.fr](https://visio.yujo.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.yujo.fr&latest) -- Free SAS
 * [webcall.paulla.asso.fr](https://webcall.paulla.asso.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=webcall.paulla.asso.fr&latest) -- Axione S.a.s.
-* [webconf.numerique.gouv.fr](https://webconf.numerique.gouv.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=webconf.numerique.gouv.fr&latest) -- 
 * [webconf.viviers-fibre.net](https://webconf.viviers-fibre.net) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=webconf.viviers-fibre.net&latest) -- OVH SAS
 * [ws.alyve.be](https://ws.alyve.be) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=ws.alyve.be&latest) -- OVH SAS
+
+#### Special cases (limited access)
+
+* [rendez-vous.renater.fr](https://rendez-vous.renater.fr) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=rendez-vous.renater.fr&latest) -- Renater
+* [webconf.numerique.gouv.fr](https://webconf.numerique.gouv.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=webconf.numerique.gouv.fr&latest) -- 
 
 ### Germany
 
@@ -223,10 +226,56 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [visio.colibris-outilslibres.org](https://visio.colibris-outilslibres.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.colibris-outilslibres.org&latest) -- Hetzner Online GmbH
 * [webmeeting.opensolution.it](https://webmeeting.opensolution.it) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=webmeeting.opensolution.it&latest) -- DIGITALOCEAN-ASN
 
-#### special cases (limited access)
+#### Special cases (limited access)
 
 * [jitsi.zfn.uni-bremen.de](https://jitsi.zfn.uni-bremen.de) (valid Uni Bremen account is required for creating new rooms)
 * [vct.testsrv.gwdg.de](https://vct.testsrv.gwdg.de) (valid GWDG account is required for creating new rooms)
+
+### Italy
+
+* [jitsi.linux.it](https://jitsi.linux.it) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.linux.it&latest) -- 
+* [jitsi2.linux.it](https://jitsi2.linux.it) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi2.linux.it&latest) -- 
+* [meet.alps.one](https://meet.alps.one) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.alps.one&latest) -- 
+* [video.beic.it](https://video.beic.it) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=video.beic.it&latest) -   Consortium GARR -  
+* [befair1.iorestoacasa.work](https://efair1.iorestoacasa.work) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=befair1.iorestoacasa.work&latest) -   - 
+* [befair2.iorestoacasa.work](https://befair2.iorestoacasa.work) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=befair2.iorestoacasa.work&latest) -   - 
+* [seeweb1.iorestoacasa.work](https://seeweb1.iorestoacasa.work) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=seeweb1.iorestoacasa.work&latest) -  SEEWEB s.r.l. - 
+* [jitsi.unicorni.team](https://jitsi.unicorni.team) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.unicorni.team&latest) -   - 
+* [vc.autistici.org](https://vc.autistici.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=vc.autistici.org&latest) -   - 
+* [webmeeting.opensolution.it](https://webmeeting.opensolution.it) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=webmeeting.opensolution.it&latest) -   - 
+
+### Netherlands
+
+* [beeldbellen.vc4all.nl](https://beeldbellen.vc4all.nl) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=beeldbellen.vc4all.nl&latest) -  Transip B.V. -  
+* [jitsi.tuxis.net](https://jitsi.tuxis.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.tuxis.net&latest) -- 
+* [meet.greenmini.host](https://meet.greenmini.host) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.greenmini.host&latest) -   - 
+* [meetme.bit.nl](https://meetme.bit.nl) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meetme.bit.nl&latest) -  BIT BV  -  
+* [videobelpilot.surf.nl](https://videobelpilot.surf.nl) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=videobelpilot.surf.nl&latest) -   SURFnet bv -  
+* [calls.disroot.org](https://calls.disroot.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=calls.disroot.org&latest) -  Serverius Holding B.V.  -  
+* [jitsi.0x5e.eu](https://jitsi.0x5e.eu) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.0x5e.eu&latest) -  Netwerkvereniging Coloclue -  
+* [jitsi.hivos.org](https://jitsi.hivos.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hivos.org&latest) -  WorldStream B.V.  -  
+* [meet.waag.org](https://meet.waag.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.waag.org&latest) -- 
+* [jitsi.nluug.nl](https://jitsi.nluug.nl) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.nluug.nl&latest) -   ProcoliX B.V. -  
+* [nl-ams-1.jitsi.rocks](https://nl-ams-1.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=nl-ams-1.jitsi.rocks&latest) -   DIGITALOCEAN-ASN -  
+* [jitsi.nluug.nl](https://jitsi.nluug.nl) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.nluug.nl&latest) -- 
+* [vdc.dyne.org](https://vdc.dyne.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=vdc.dyne.org&latest) -- 
+* [meet.greenhost.net](https://meet.greenhost.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.greenhost.net&latest) -- 
+
+
+### Romania 
+
+* [jitsi.is](https://jitsi.is) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.is&latest) -  Flokinet Ltd  -  
+
+### Spain 
+
+* [meet.guifi.net](https://meet.guifi.net) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.guifi.net&latest) -  Fundacio Privada per a la Xarxa Lliure, Oberta i Neutral, guifi.net  -  
+* [jitsi.komun.org](https://jitsi.komun.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.komun.org&latest) -- 
+
+### Sweden
+
+* [meet.collective.tools](https://meet.collective.tools) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.collective.tools&latest) -- 
+* [jitsi.brainmill.com](https://jitsi.brainmill.com) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.brainmill.com&latest) -  Stiftelsen Chalmers Studenthem -  
+* [meet.operationtulip.com](https://meet.operationtulip.com) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.operationtulip.com&latest) -  Bahnhof AB  -  
 
 ### Switzerland
 
@@ -251,52 +300,6 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [visio.paquerette.eu](https://visio.paquerette.eu) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.paquerette.eu&latest) -  Infomaniak Network SA - 
 * [meet.tellifon.ch](https://meet.tellifon.ch/)  -- ✅ [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.tellifon.ch&latest) - SWITCH ran by amazee.io
 
-
-### Italy
-
-* [jitsi.linux.it](https://jitsi.linux.it) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.linux.it&latest) -- 
-* [jitsi2.linux.it](https://jitsi2.linux.it) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi2.linux.it&latest) -- 
-* [meet.alps.one](https://meet.alps.one) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.alps.one&latest) -- 
-* [video.beic.it](https://video.beic.it) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=video.beic.it&latest) -   Consortium GARR -  
-* [befair1.iorestoacasa.work](https://efair1.iorestoacasa.work) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=befair1.iorestoacasa.work&latest) -   - 
-* [befair2.iorestoacasa.work](https://befair2.iorestoacasa.work) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=befair2.iorestoacasa.work&latest) -   - 
-* [seeweb1.iorestoacasa.work](https://seeweb1.iorestoacasa.work) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=seeweb1.iorestoacasa.work&latest) -  SEEWEB s.r.l. - 
-* [jitsi.unicorni.team](https://jitsi.unicorni.team) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.unicorni.team&latest) -   - 
-* [vc.autistici.org](https://vc.autistici.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=vc.autistici.org&latest) -   - 
-* [webmeeting.opensolution.it](https://webmeeting.opensolution.it) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=webmeeting.opensolution.it&latest) -   - 
-
-### Netherlands
-
-* [beeldbellen.vc4all.nl](https://beeldbellen.vc4all.nl) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=beeldbellen.vc4all.nl&latest) -  Transip B.V. -  
-* [jitsi.tuxis.net](https://jitsi.tuxis.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.tuxis.net&latest) -- 
-* [meetme.bit.nl](https://meetme.bit.nl) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meetme.bit.nl&latest) -  BIT BV  -  
-* [videobelpilot.surf.nl](https://videobelpilot.surf.nl) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=videobelpilot.surf.nl&latest) -   SURFnet bv -  
-* [calls.disroot.org](https://calls.disroot.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=calls.disroot.org&latest) -  Serverius Holding B.V.  -  
-* [jitsi.0x5e.eu](https://jitsi.0x5e.eu) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.0x5e.eu&latest) -  Netwerkvereniging Coloclue -  
-* [jitsi.hivos.org](https://jitsi.hivos.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hivos.org&latest) -  WorldStream B.V.  -  
-* [meet.waag.org](https://meet.waag.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.waag.org&latest) -- 
-* [jitsi.nluug.nl](https://jitsi.nluug.nl) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.nluug.nl&latest) -   ProcoliX B.V. -  
-* [nl-ams-1.jitsi.rocks](https://nl-ams-1.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=nl-ams-1.jitsi.rocks&latest) -   DIGITALOCEAN-ASN -  
-* [jitsi.nluug.nl](https://jitsi.nluug.nl) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.nluug.nl&latest) -- 
-* [vdc.dyne.org](https://vdc.dyne.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=vdc.dyne.org&latest) -- 
-* [meet.greenhost.net](https://meet.greenhost.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.greenhost.net&latest) -- 
-
-
-### Romania 
-
-* [jitsi.is](https://jitsi.is) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.is&latest) -  Flokinet Ltd  -  
-
-### Sweden
-
-* [meet.collective.tools](https://meet.collective.tools) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.collective.tools&latest) -- 
-* [jitsi.brainmill.com](https://jitsi.brainmill.com) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.brainmill.com&latest) -  Stiftelsen Chalmers Studenthem -  
-* [meet.operationtulip.com](https://meet.operationtulip.com) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.operationtulip.com&latest) -  Bahnhof AB  -  
-
-### Spain 
-
-* [meet.guifi.net](https://meet.guifi.net) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.guifi.net&latest) -  Fundacio Privada per a la Xarxa Lliure, Oberta i Neutral, guifi.net  -  
-* [jitsi.komun.org](https://jitsi.komun.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.komun.org&latest) -- 
-
 ### UK / GB 
 
 * [visio.ecloud.global](https://visio.ecloud.global) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.ecloud.global&latest) -- 
@@ -308,6 +311,10 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [suricate.tv](https://suricate.tv) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=suricate.tv&latest) -  Online S.a.s. -  
 
 ## South & North America
+
+### Argentina
+
+* [jitsi.dcarsat.com.ar](https://jitsi.dcarsat.com.ar) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.dcarsat.com.ar&latest) -  Empresa Argentina de Soluciones Satelitales S.A.  -  
 
 ### Canada
 
@@ -325,11 +332,6 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 ### Uruguay
 
 * [jitsi.amikoop.coop](https://jitsi.amikoop.coop) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.amikoop.coop&latest) -- 
-
-
-### Argentina
-
-* [jitsi.dcarsat.com.ar](https://jitsi.dcarsat.com.ar) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.dcarsat.com.ar&latest) -  Empresa Argentina de Soluciones Satelitales S.A.  -  
 
 ---
 
