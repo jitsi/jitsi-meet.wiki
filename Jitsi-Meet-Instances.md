@@ -136,8 +136,8 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 
 #### special cases (limited access)
 
-*    https://jitsi.zfn.uni-bremen.de (valid Uni Bremen account is required for creating new rooms)
-*    https://vct.testsrv.gwdg.de (valid GWDG account is required for creating new rooms)
+* [jitsi.zfn.uni-bremen.de](https://jitsi.zfn.uni-bremen.de) (valid Uni Bremen account is required for creating new rooms)
+* [vct.testsrv.gwdg.de](https://vct.testsrv.gwdg.de) (valid GWDG account is required for creating new rooms)
 
 ### France
 
