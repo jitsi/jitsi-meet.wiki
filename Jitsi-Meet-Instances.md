@@ -246,6 +246,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [unifr.meet.switch.ch](https://unifr.meet.switch.ch) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=unifr.meet.switch.ch&latest) -  SWITCH - 
 * [uzh.meet.switch.ch](https://uzh.meet.switch.ch) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=uzh.meet.switch.ch&latest) -  SWITCH - 
 * [visio.paquerette.eu](https://visio.paquerette.eu) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.paquerette.eu&latest) -  Infomaniak Network SA - 
+* [meet.tellifon.ch](https://meet.tellifon.ch/)  -- ✅ [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.tellifon.ch&latest) - SWITCH ran by amazee.io
 
 
 ### Italy
