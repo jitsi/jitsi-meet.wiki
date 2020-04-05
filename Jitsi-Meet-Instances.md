@@ -6,7 +6,7 @@
 
 # User- and/or community-run jit.si instances by country
 
-You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) and [GeoIP Lookup tool] to find the country of the server.
+You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) and [GeoIP Lookup tool](https://www.ultratools.com/tools/geoIpResult) to find the country of the server.
 
 ## Other lists of instances:
 
