@@ -51,7 +51,6 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 * [jitsi-wue.ddns.net](https://jitsi-wue.ddns.net) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi-wue.ddns.net&latest) -- 23media GmbH
 * [jitsi.amikoop.coop](https://jitsi.amikoop.coop) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.amikoop.coop&latest) -- Contabo GmbH
 * [jitsi.arl.wtf](https://jitsi.arl.wtf) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.arl.wtf&latest) -- fux eG
-* [meet.nerd.re](https://meet.nerd.re) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.c3re.de&latest) -- Contabo GmbH
 * [jitsi.cc](https:/jitsi.cc) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.cc&latest) -- Hetzner Online GmbH
 * [jitsi.debian.social](https://jitsi.debian.social) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.debian.social&latest) -- Hetzner Online GmbH
 * [jitsi.derhagen.eu](https://jitsi.derhagen.eu) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.derhagen.eu&latest) -- Hetzner Online GmbH
@@ -110,6 +109,7 @@ as decentralized additive approach to lessen the load on meet.jit.si.
 * [meet.meerfarbig.net](https://meet.meerfarbig.net) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.meerfarbig.net&latest) -- meerfarbig GmbH & Co. KG
 * [meet.moeritz.cc](https://meet.moeritz.cc) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.moeritz.cc&latest) -- Hetzner Online GmbH
 * [meet.neanderfunk.de](https://meet.neanderfunk.de) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.neanderfunk.de&latest) -- Hetzner Online GmbH
+* [meet.nerd.re](https://meet.nerd.re) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.c3re.de&latest) -- Contabo GmbH
 * [meet.netzfraktion.org](https://meet.netzfraktion.org) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.netzfraktion.org&latest) -- Hetzner Online GmbH
 * [meet.no42.org](https://meet.no42.org) -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.no42.org&latest) -- 1&1 Ionos Se
 * [meet.piraten-witten.de](https://meet.piraten-witten.de) --  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.piraten-witten.de&latest) -- netcup GmbH
