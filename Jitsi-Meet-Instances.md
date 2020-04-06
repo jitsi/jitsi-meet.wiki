@@ -266,6 +266,10 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 
 * [jitsi.is](https://jitsi.is) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.is&latest) -  Flokinet Ltd  -  
 
+### Slovenia 
+
+* [meet.ustavimokorono.si](https://meet.ustavimokorono.si) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.ustavimokorono.si&latest) -- 
+
 ### Spain 
 
 * [meet.guifi.net](https://meet.guifi.net) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.guifi.net&latest) -  Fundacio Privada per a la Xarxa Lliure, Oberta i Neutral, guifi.net  -  
