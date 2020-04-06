@@ -120,7 +120,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [meet.teamcloud.work](https://meet.teamcloud.work) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.teamcloud.work&latest) Hetzner Online GmbH
 * [befair1.iorestoacasa.work](https://befair1.iorestoacasa.work) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=befair1.iorestoacasa.work&latest) -- Hetzner Online GmbH
 * [befair2.iorestoacasa.work](https://befair2.iorestoacasa.work) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=befair2.iorestoacasa.work&latest) -- Hetzner Online GmbH
-* [besprechung.net](https://besprechung.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=besprechung.net&latest) -- Host Europe GmbH
+* [besprechung.net](https://besprechung.net) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=besprechung.net&latest) -- Host Europe GmbH
 * [byteweise.de](https://byteweise.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=byteweise.de&latest) -- Host Europe GmbH
 * [cyber.librebits.space](https://cyber.librebits.space) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=cyber.librebits.space&latest) -- Hetzner Online GmbH
 * [meet.f3n-ac.de](https://meet.f3n-ac.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.f3n-ac.de&latest)
