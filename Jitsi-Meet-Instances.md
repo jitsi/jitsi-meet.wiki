@@ -58,7 +58,6 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [fairmeeting.net](https://fairmeeting.net) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=fairmeeting.net&latest) -- OVH SAS
 * [framatalk.jesuisfrancobelge.eu](https://framatalk.jesuisfrancobelge.eu) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=framatalk.jesuisfrancobelge.eu&latest) -- 
 * [framatalk.grifon.fr](https://framatalk.grifon.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=framatalk.grifon.fr&latest) -- Association GRIFON
-* [jitsi.cheezecake.ovh](https://jitsi.cheezecake.ovh) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.cheezecake.ovh&latest) -- Online S.a.s.
 * [jitsi.correns.org](https://jitsi.correns.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.correns.org&latest) -- OVH SAS
 * [jitsi.geekinfo.fr](https://jitsi.geekinfo.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.geekinfo.fr&latest) -- Orange
 * [jitsi.hadoly.fr](https://jitsi.hadoly.fr) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hadoly.fr&latest) -- Grenode
