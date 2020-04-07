@@ -21,3 +21,4 @@ See [How to contribute](https://github.com/jitsi/jitsi-meet/blob/master/CONTRIBU
 * [Quick install instructions](https://github.com/jitsi/jitsi-meet/blob/master/doc/quick-install.md)
 * [Ubuntu, Debian GNU/Linux instructions](https://jitsi.org/downloads/ubuntu-debian-installations-instructions/)
 * [Video tutorial](https://jitsi.org/news/new-tutorial-installing-jitsi-meet-on-your-own-linux-server/) (2018)
+* [jitsi-meet load-balancing installation on Ubuntu18.04 with MUC and JID](https://github.com/jitsi/jitsi-meet/wiki/jitsi-meet-load-balancing-installation-Ubuntu-18.04-with-MUC-and-JID)
