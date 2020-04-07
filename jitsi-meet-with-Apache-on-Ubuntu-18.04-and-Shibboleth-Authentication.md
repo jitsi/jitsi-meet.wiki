@@ -84,6 +84,11 @@ apt install libapache2-mod-shib2 shibboleth-sp2-common shibboleth-sp2-utils
          <!-- Simple file-based resolver for using a single keypair. -->
         <CredentialResolver type="File" key="/etc/ssl/<yourkeyfileforjitsimeetserver>.key" certificate="/etc/ssl/<yourcertfileforjitsimeetserver>.crt"/>
 ```
+> create metadata directory and change ownership:
+```
+mkdir -p /etc/shibboleth/metadata
+chown -R _shibd:_shibd /etc/shibboleth/metadata
+```
 
 > enable the apache2 shib2 module: 
 ```
