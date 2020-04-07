@@ -40,7 +40,7 @@ apt install libapache2-mod-shib2 shibboleth-sp2-common shibboleth-sp2-utils
                             <DisplayName xml:lang="de">Jitsimeet Login</DisplayName>
                             <DisplayName xml:lang="en">Jitimeet Login</DisplayName>
                             <Description xml:lang="de">Loggen Sie sich hier Jitsimeet ein.</Description>
-                            <Description xml:lang="en">Login for IDM Jitsimeet.</Description>
+                            <Description xml:lang="en">Login for Jitsimeet.</Description>
                             <Logo height="65" width="192">https://<yourserver>logo.gif</Logo>
                     </UIInfo>
                     <Organization>
