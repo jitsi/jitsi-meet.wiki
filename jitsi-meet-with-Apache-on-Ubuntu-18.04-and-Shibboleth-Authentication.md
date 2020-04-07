@@ -20,8 +20,7 @@ ufw enable
 apt install -y apache2
 ```
 ### Install jitsi-meet
-Before installing Jitsi, 
-Please Refer to the Quick-Installation Guide: https://github.com/jitsi/jitsi-meet/blob/master/doc/quick-install.md
+Please Refer to the Quick-Installation Guide to install jitsi: https://github.com/jitsi/jitsi-meet/blob/master/doc/quick-install.md
 ### Set up Shibboleth Authentication
 ```
 apt install libapache2-mod-shib2 shibboleth-sp2-common shibboleth-sp2-utils
