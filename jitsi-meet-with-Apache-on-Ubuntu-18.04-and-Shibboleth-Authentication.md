@@ -36,37 +36,38 @@ apt install libapache2-mod-shib2 shibboleth-sp2-common shibboleth-sp2-utils
             </SSO>
 
             <!-- Extension service that generates "approximate" metadata based on SP configuration. -->
-            <Handler type="MetadataGenerator" Location="/Metadata" signing="true">
-                    <UIInfo>
-                            <DisplayName xml:lang="de">Jitsimeet Login</DisplayName>
-                            <DisplayName xml:lang="en">Jitsimeet Login</DisplayName>
-                            <Description xml:lang="de">Loggen Sie sich hier an Jitsimeet ein.</Description>
-                            <Description xml:lang="en">Login for Jitsimeet.</Description>
-                            <Logo height="65" width="192">https://<yourserver>logo.gif</Logo>
-                    </UIInfo>
-                    <Organization>
-                            <OrganizationName xml:lang="de"><your orgname></OrganizationName>
-                            <OrganizationName xml:lang="en"><your orgname en></OrganizationName>
-                            <OrganizationDisplayName xml:lang="de"><your orgname></OrganizationDisplayName>
-                            <OrganizationDisplayName xml:lang="en"><your orgname en></OrganizationDisplayName>
-                            <OrganizationURL xml:lang="de">https://<your url></OrganizationURL>
-                            <OrganizationURL xml:lang="en">https://<your url></OrganizationURL>
-                    </Organization>
-                    <ContactPerson contactType="support">
-                            <GivenName>CHANGEME</GivenName>
-                            <SurName>CHANGEME</SurName>
-                            <EmailAddress>CHANGEME</EmailAddress>
-                    </ContactPerson>
-                    <ContactPerson contactType="technical">
-                            <GivenName>CHANGEME</GivenName>
-                            <SurName>CHANGEME</SurName>
-                            <EmailAddress>CHANGEME</EmailAddress>
-                    </ContactPerson>
-                    <ContactPerson contactType="administrative">
-                            <GivenName>CHANGEME</GivenName>
-                            <SurName>CHANGEME</SurName>
-                            <EmailAddress>CHANGEME</EmailAddress>
-                    </ContactPerson>
+            <Handler type="MetadataGenerator" Location="/Metadata" signing="true">                    
+                    <!-- Don't forget to add xmlns:mdui="urn:oasis:names:tc:SAML:metadata:ui" in the namespace defintion at SPConfig on top of this file if you want to use UIInfo -->
+                    <mdui:UIInfo>
+                            <mdui:DisplayName xml:lang="de">Jitsimeet Login</mdui:DisplayName>
+                            <mdui:DisplayName xml:lang="en">Jitsimeet Login</mdui:DisplayName>
+                            <mdui:Description xml:lang="de">Loggen Sie sich hier an Jitsimeet ein.</mdui:Description>
+                            <mdui:Description xml:lang="en">Login for Jitsimeet.</mdui:Description>
+                            <mdui:Logo height="65" width="192">https://<yourserver>logo.gif</mdui:Logo>
+                    </mdui:UIInfo>
+                    <md:Organization>
+                            <md:OrganizationName xml:lang="de"><your orgname></md:OrganizationName>
+                            <md:OrganizationName xml:lang="en"><your orgname en></md:OrganizationName>
+                            <md:OrganizationDisplayName xml:lang="de"><your orgname></md:OrganizationDisplayName>
+                            <md:OrganizationDisplayName xml:lang="en"><your orgname en></md:OrganizationDisplayName>
+                            <md:OrganizationURL xml:lang="de">https://<your url></md:OrganizationURL>
+                            <md:OrganizationURL xml:lang="en">https://<your url></md:OrganizationURL>
+                    </md:Organization>
+                    <md:ContactPerson contactType="support">
+                            <md:GivenName>CHANGEME</md:GivenName>
+                            <md:SurName>CHANGEME</md:SurName>
+                            <md:EmailAddress>CHANGEME</md:EmailAddress>
+                    </md:ContactPerson>
+                    <md:ContactPerson contactType="technical">
+                            <md:GivenName>CHANGEME</md:GivenName>
+                            <md:SurName>CHANGEME</md:SurName>
+                            <md:EmailAddress>CHANGEME</md:EmailAddress>
+                    </md:ContactPerson>
+                    <md:ContactPerson contactType="administrative">
+                            <md:GivenName>CHANGEME</md:GivenName>
+                            <md:SurName>CHANGEME</md:SurName>
+                            <md:EmailAddress>CHANGEME</md:EmailAddress>
+                    </md:ContactPerson>
             </Handler>
 
             <!-- Status reporting service. -->
