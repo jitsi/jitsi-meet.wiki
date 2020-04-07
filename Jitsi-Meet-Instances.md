@@ -226,6 +226,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [videokonferenz.homeip.net](https://videokonferenz.homeip.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=videokonferenz.homeip.net&latest) -- Liberty Global B.V.
 * [viko.extinctionrebellion.de](https://viko.extinctionrebellion.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=viko.extinctionrebellion.de&latest) -- SysEleven GmbH
 * [visio.colibris-outilslibres.org](https://visio.colibris-outilslibres.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.colibris-outilslibres.org&latest) -- Hetzner Online GmbH
+* [dorlanjitsi.ddns.net](https://dorlanjitsi.ddns.net) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=dorlanjitsi.ddns.net) -- DorlanServices
 
 #### Special cases (limited access)
 
