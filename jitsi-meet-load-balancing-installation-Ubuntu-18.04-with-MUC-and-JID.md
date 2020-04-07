@@ -62,7 +62,7 @@ JVB_HOST=
 JVB_PORT=5347
 
 # sets the shared secret used to authenticate to the XMPP server
-JVB_SECRET=fg4t55z
+JVB_SECRET=<your secret>
 
 # extra options to pass to the JVB daemon
 JVB_OPTS="--apis=,"
