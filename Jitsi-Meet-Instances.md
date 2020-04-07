@@ -135,6 +135,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [de-nue-1.jitsi.rocks](https://de-nue-1.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=de-nue-1.jitsi.rocks&latest) -- Hetzner Online GmbH
 * [de-nue-2.jitsi.rocks](https://de-nue-2.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=de-nue-2.jitsi.rocks&latest) -- Hetzner Online GmbH
 * [de-wob-1.jitsi.rocks](https://de-wob-1.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=de-wob-1.jitsi.rocks&latest) -- David Weber
+* [dorlanjitsi.ddns.net](https://dorlanjitsi.ddns.net) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=dorlanjitsi.ddns.net) -- DorlanServices
 * [fi-hel-1.jitsi.rocks](https://fi-hel-1.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=fi-hel-1.jitsi.rocks&latest) -- Hetzner Online GmbH
 * [fi-hel-2.jitsi.rocks](https://fi-hel-2.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=fi-hel-2.jitsi.rocks&latest) -- Hetzner Online GmbH
 * [framatalk.org](https://framatalk.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=framatalk.org&latest) -- Hetzner Online GmbH
@@ -226,7 +227,6 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [videokonferenz.homeip.net](https://videokonferenz.homeip.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=videokonferenz.homeip.net&latest) -- Liberty Global B.V.
 * [viko.extinctionrebellion.de](https://viko.extinctionrebellion.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=viko.extinctionrebellion.de&latest) -- SysEleven GmbH
 * [visio.colibris-outilslibres.org](https://visio.colibris-outilslibres.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.colibris-outilslibres.org&latest) -- Hetzner Online GmbH
-* [dorlanjitsi.ddns.net](https://dorlanjitsi.ddns.net) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=dorlanjitsi.ddns.net) -- DorlanServices
 
 #### Special cases (limited access)
 
