@@ -1,4 +1,5 @@
 > Commands are issed as root user
+
 > it is important to first install apache and after that jitsi-meet!
 
 ### Install a clean Ubuntu 18.04 and update it
