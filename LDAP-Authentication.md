@@ -3,7 +3,7 @@ This page has its [own topic](https://community.jitsi.org/t/wiki-ldap-authentica
 There are two options of enabling ldap:
 
 * Using [ldap2](#ldap-authentication-for-jitsi-meet-via-ldap2)
-* Using [saslauthd](#ldap-authentication-for-jitsi-meet-via-cyrussaslauthd-in-progress)
+* Using [saslauthd](#ldap-authentication-for-jitsi-meet-via-cyrussaslauthd)
 
 # LDAP authentication for jitsi-meet via ldap2
 
@@ -97,7 +97,7 @@ Finally restart the modified services and refresh your browser:
 sudo service prosody restart; sudo service jicofo restart
 ```
 
-# LDAP authentication for jitsi-meet via cyrus/saslauthd (in progress)
+# LDAP authentication for jitsi-meet via cyrus/saslauthd
 
 This way is used by jitsi-docker as well.
 
@@ -209,7 +209,6 @@ One could say, thats it. But there is another issue: **Prosody cant talk to sasl
 
 The bad thing: This gets reset everytime saslauthd restarts (server reboot as example), so you need to ensure that this folder gets chmod'ed every time saslauthd restarts.
 
-A possible solution is adding prosody to the sasl group in `/etc/group`, change the according line to:
-```sasl:x:45:prosody```
+A possible solution is adding prosody to the sasl group by executing `usermod -aG sasl prosody`.
 
 I dont have a solution to this but I'll keep you updated since I setup a new machine with this config soon.
