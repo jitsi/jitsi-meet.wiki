@@ -326,7 +326,6 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 
 ### Canada
 
-* [meet.equalit.ie](https://meet.equalit.ie) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.equalit.ie&latest) -- 
 * [appels.dev.facil.services](https://appels.dev.facil.services) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=appels.dev.facil.services&latest) -  OVH SAS  -  
 
 ### United States
