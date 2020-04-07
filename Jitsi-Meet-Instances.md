@@ -123,6 +123,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [byteweise.de](https://byteweise.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=byteweise.de&latest) -- Host Europe GmbH
 * [cyber.librebits.space](https://cyber.librebits.space) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=cyber.librebits.space&latest) -- Hetzner Online GmbH
 * [meet.f3n-ac.de](https://meet.f3n-ac.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.f3n-ac.de&latest)
+* [meet-6.immerda.ch](https://meet-6.immerda.ch) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet-6.immerda.ch&latest) -   - 
 * [meet.ffmuc.net](https://meet.ffmuc.net) -- ❌ -- Frontend Cloudflare -- ✅ Videotraffic Germany-only and **NOT** Cloudflare
 * [www.kuketz-meet.de](https://www.kuketz-meet.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=www.kuketz-meet.de&latest)
 * [xeon.omata.de](https://xeon.omata.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=xeon.omata.de&latest) -- 
@@ -292,11 +293,10 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [tel.free-solutions.org](https://tel.free-solutions.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=tel.free-solutions.org&latest) -  VTX Services SA  -  
 * [eelo.free-solutions.org](https://eelo.free-solutions.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=eelo.free-solutions.org&latest) -  VTX Services SA -  
 * [noalyss.free-solutions.org](https://noalyss.free-solutions.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=noalyss.free-solutions.org&latest) -  VTX Services SA -  
-* [www.infomaniak.com/meet/](https://www.infomaniak.com/meet/) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=www.infomaniak.com/meet&latest) -- 
+* [meet.infomaniak.com](https://meet.infomaniak.com) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.infomaniak.com&latest) -- 
 * [meet.dssr.ch](https://meet.dssr.ch) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.dssr.ch&latest) -  Init7  -  
 * [jitsi.math.uzh.ch](https://jitsi.math.uzh.ch) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.math.uzh.ch&latest) -  SWITCH -  
 * [jitsi.ff3l.net](https://jitsi.ff3l.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.ff3l.net&latest) -  Init7 -  
-* [jitsi.thedark.xyz](https://jitsi.thedark.xyz) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.thedark.xyz&latest) -  Infomaniak Network SA -  
 * [talk.youthforclimate.fr](https://talk.youthforclimate.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.youthforclimate.fr&latest) -  Sapinet -  
 * [jitsi.thedark.xyz](https://jitsi.thedark.xyz) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.thedark.xyz&latest) -  Infomaniak Network SA - 
 * [unibe.meet.switch.ch](https://unibe.meet.switch.ch) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=unibe.meet.switch.ch&latest) -  SWITCH - 
@@ -304,6 +304,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [uzh.meet.switch.ch](https://uzh.meet.switch.ch) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=uzh.meet.switch.ch&latest) -  SWITCH - 
 * [visio.paquerette.eu](https://visio.paquerette.eu) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.paquerette.eu&latest) -  Infomaniak Network SA - 
 * [meet.tellifon.ch](https://meet.tellifon.ch/)  -- ✅ [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.tellifon.ch&latest) - SWITCH ran by amazee.io
+* [meet-7.immerda.ch](https://meet-7.immerda.ch) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet-7.immerda.ch&latest) -   - 
 
 ### UK / GB 
 
@@ -320,6 +321,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 ### Argentina
 
 * [jitsi.dcarsat.com.ar](https://jitsi.dcarsat.com.ar) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.dcarsat.com.ar&latest) -  Empresa Argentina de Soluciones Satelitales S.A.  -  
+* [jitsi.partidopirata.com.ar](https://jitsi.dcarsat.com.ar) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.partidopirata.com.ar&latest) -    -  
 
 ### Canada
 
@@ -333,6 +335,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [meet.mayfirst.org](https://meet.mayfirst.org)  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.mayfirst.org&latest) -  HURRICANE  -  
 * [team.video](https://team.video)  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=team.video&latest) -  HURRICANE  -  
 * [us-nyc-1.jitsi.rocks](https://us-nyc-1.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=us-nyc-1.jitsi.rocks&latest) -  DIGITALOCEAN-ASN  -  
+* [meet-13.immerda.ch](https://meet-13.immerda.ch) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet-13.immerda.ch&latest) -   - 
 
 ### Uruguay
 
