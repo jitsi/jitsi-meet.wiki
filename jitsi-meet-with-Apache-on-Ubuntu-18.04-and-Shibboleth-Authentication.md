@@ -37,8 +37,8 @@ apt install libapache2-mod-shib2 shibboleth-sp2-common shibboleth-sp2-utils
             <Handler type="MetadataGenerator" Location="/Metadata" signing="true">
                     <UIInfo>
                             <DisplayName xml:lang="de">Jitsimeet Login</DisplayName>
-                            <DisplayName xml:lang="en">Jitimeet Login</DisplayName>
-                            <Description xml:lang="de">Loggen Sie sich hier Jitsimeet ein.</Description>
+                            <DisplayName xml:lang="en">Jitsimeet Login</DisplayName>
+                            <Description xml:lang="de">Loggen Sie sich hier an Jitsimeet ein.</Description>
                             <Description xml:lang="en">Login for Jitsimeet.</Description>
                             <Logo height="65" width="192">https://<yourserver>logo.gif</Logo>
                     </UIInfo>
@@ -71,7 +71,7 @@ apt install libapache2-mod-shib2 shibboleth-sp2-common shibboleth-sp2-utils
             <Handler type="Status" Location="/Status" acl="127.0.0.1 ::1"/>
 
             <!-- Session diagnostic service. -->
-            <Handler type="Session" Location="/Session" showAttributeValues="true"/>
+            <Handler type="Session" Location="/Session" showAttributeValues="false"/>
 
             <!-- JSON feed of discovery information. -->
             <Handler type="DiscoveryFeed" Location="/DiscoFeed"/>
