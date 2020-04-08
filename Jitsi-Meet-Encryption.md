@@ -1,5 +1,7 @@
 Being WebRTC compatible, and running in a browser-like environment, the encryption is provided by this environment.
 
+All communication between the clients and the server are encrypted, signalling (messages and so on) go over https, the media is encrypted by WebRTC.
+
 WebRTC mandates SRTP-DTLS to be used, so that's what's used in Jitsi Meet. You can find some [more detail about the ciphers and hashes here](https://www.callstats.io/blog/2018/05/16/a-explaining-the-secure-real-time-transport-protocol-srtp).  
 
 Galois/Counter Mode (GCM) is not enabled by default yet, take a look at [this Chromium issue report](https://bugs.chromium.org/p/chromium/issues/detail?id=713701).
