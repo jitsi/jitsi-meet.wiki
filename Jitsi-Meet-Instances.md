@@ -308,6 +308,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [visio.paquerette.eu](https://visio.paquerette.eu) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.paquerette.eu&latest) -  Infomaniak Network SA - 
 * [meet.tellifon.ch](https://meet.tellifon.ch/)  -- ✅ [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.tellifon.ch&latest) - SWITCH ran by amazee.io
 * [meet-7.immerda.ch](https://meet-7.immerda.ch) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet-7.immerda.ch&latest) -   - 
+* [Securemeet](https://meet.securemeet.ch) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.securemeet.ch) -   -
 
 ### UK / GB 
 
