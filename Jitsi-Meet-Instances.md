@@ -267,6 +267,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [jitsi.nluug.nl](https://jitsi.nluug.nl) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.nluug.nl&latest) -- 
 * [vdc.dyne.org](https://vdc.dyne.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=vdc.dyne.org&latest) -- 
 * [meet.greenhost.net](https://meet.greenhost.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.greenhost.net&latest) -- 
+* [https://meet.speakup.nl/](https://meet.speakup.nl/)-- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.speakup.nl&latest)
 
 
 ### Romania 
