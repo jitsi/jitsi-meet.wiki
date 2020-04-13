@@ -320,7 +320,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [jitsi.debamax.com](https://jitsi.debamax.com) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.debamax.com&latest) -  Online S.a.s. -  
 * [visio.opportunis.me](https://visio.opportunis.me) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.opportunis.me&latest) -  Online S.a.s. -  
 * [jitsi.partipirate.org](https://jitsi.partipirate.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.partipirate.org&latest) -  Online S.a.s. -  
-* [meet.kbu.freifunk.net](https://meet.kbu.freifunk.net]) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.kbu.freifunk.net&latest) -  Online S.a.s. -  
+* [meet.kbu.freifunk.net](https://meet.kbu.freifunk.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.kbu.freifunk.net&latest) -  Online S.a.s. -  
 * [suricate.tv](https://suricate.tv) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=suricate.tv&latest) -  Online S.a.s. -  
 
 ## South & North America
