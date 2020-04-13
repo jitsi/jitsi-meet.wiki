@@ -23,3 +23,4 @@ See [How to contribute](https://github.com/jitsi/jitsi-meet/blob/master/CONTRIBU
 * [jitsi-meet with Apache Webserver on Ubuntu 18.04 and Shibboleth Authentication](https://github.com/jitsi/jitsi-meet/wiki/jitsi-meet-with-Apache-on-Ubuntu-18.04-and-Shibboleth-Authentication)
 * [Video tutorial](https://jitsi.org/news/new-tutorial-installing-jitsi-meet-on-your-own-linux-server/) (2018)
 * [jitsi-meet load-balancing installation on Ubuntu18.04 with MUC and JID](https://github.com/jitsi/jitsi-meet/wiki/jitsi-meet-load-balancing-installation-Ubuntu-18.04-with-MUC-and-JID)
+* [Jibri as Docker connected to a standard Jitsi Meet installation](https://github.com/jitsi/jitsi-meet/wiki/Jibri-as-Docker-connected-to-a-standard-Jitsi-Meet-installation)
