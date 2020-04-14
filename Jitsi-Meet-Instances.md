@@ -27,6 +27,9 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 
 ## Europe
 
+### Portugal
+* [jitsipodcast.linuxtech.pt](https://jitsipodcast.linuxtech.pt) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsipodcast.linuxtech.pt&latest) -- Xervers.net Portugal
+
 ### Austria
 
 * [fairmeeting.net](https://fairmeeting.net) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=fairmeeting.net&latest) -- fairkom Gesellschaft
