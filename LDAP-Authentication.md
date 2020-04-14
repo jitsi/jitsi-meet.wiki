@@ -114,7 +114,7 @@ Change the authentication to `cyrus` and add the `auth_cyrus` to `modules_enable
 You also have to add the config options
 ```
     cyrus_application_name = "xmpp"
-    allow_unencrypted_plain_auth = true`
+    allow_unencrypted_plain_auth = true
 ```
 
 as well. The file should now be looking like this:
