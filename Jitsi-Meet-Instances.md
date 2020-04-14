@@ -27,9 +27,6 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 
 ## Europe
 
-### Portugal
-* [jitsipodcast.linuxtech.pt](https://jitsipodcast.linuxtech.pt) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsipodcast.linuxtech.pt&latest) -- Xervers.net Portugal
-
 ### Austria
 
 * [fairmeeting.net](https://fairmeeting.net) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=fairmeeting.net&latest) -- fairkom Gesellschaft
@@ -274,6 +271,8 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [meet.greenhost.net](https://meet.greenhost.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.greenhost.net&latest) -- 
 * [https://meet.speakup.nl/](https://meet.speakup.nl/)-- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.speakup.nl&latest)
 
+### Portugal
+* [jitsipodcast.linuxtech.pt](https://jitsipodcast.linuxtech.pt) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsipodcast.linuxtech.pt&latest) -- Xervers.net Portugal
 
 ### Romania 
 
