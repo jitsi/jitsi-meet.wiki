@@ -42,6 +42,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 
 * [jitsi.ssps.cz](https://jitsi.ssps.cz) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.ssps.cz&latest) -  Futruy s.r.o. -  
 * [meet.vpsfree.cz](https://meet.vpsfree.cz) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.vpsfree.cz&latest) -   Master Internet s.r.o.  -  
+* [mee.nofech.cz](https://mee.nofech.cz) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=mee.nofech.cz&latest) -   PC Praha  -  
 
 ### Finland
 
