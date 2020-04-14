@@ -25,6 +25,10 @@ See [How to contribute](https://github.com/jitsi/jitsi-meet/blob/master/CONTRIBU
 * [jitsi-meet load-balancing installation on Ubuntu18.04 with MUC and JID](https://github.com/jitsi/jitsi-meet/wiki/jitsi-meet-load-balancing-installation-Ubuntu-18.04-with-MUC-and-JID)
 * [Jibri as Docker connected to a standard Jitsi Meet installation](https://github.com/jitsi/jitsi-meet/wiki/Jibri-as-Docker-connected-to-a-standard-Jitsi-Meet-installation)
 
-#### Examples and Templates
+#### Examples and templates
 
 * [Examples of scalable multi-Jitsi Meet setups](https://github.com/jitsi/jitsi-meet/wiki/Examples-of-scalable-multi-Jitsi-Meet-setups)
+
+#### Server extensions and 3rd party plugins
+
+* [3rd party plugins](https://github.com/jitsi/jitsi-meet/wiki/Plugins)
