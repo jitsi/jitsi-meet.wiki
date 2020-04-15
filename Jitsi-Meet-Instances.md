@@ -174,7 +174,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [jitsi.zfn.uni-bremen.de](https://jitsi.zfn.uni-bremen.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.zfn.uni-bremen.de&latest) -- DFN
 * [jitsi2.linux.it](https://jitsi2.linux.it) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi2.linux.it&latest) -- DIGITALOCEAN-ASN
 * [konf.ddns.net](https://konf.ddns.net) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=konf.ddns.net&latest) -- 23media GmbH
-* [konferenz.buehl.digital](https://konferenz.buehl.digital) --  -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=konferenz.buehl.digital&latest) -- 
+* [konferenz.buehl.digital](https://konferenz.buehl.digital) -- ❌ -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=konferenz.buehl.digital&latest) -- Microsoft Azure, Westeuropa
 * [konferenz.netzbegruenung.de](https://konferenz.netzbegruenung.de) -- ✅ -- 📞 -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=konferenz.netzbegruenung.de&latest) -- Hetzner Online GmbH
 * [kuketz-meet.de](https://kuketz-meet.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=kuketz-meet.de&latest) -- netcup GmbH
 * [meet.adminforge.de](https://meet.adminforge.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.adminforge.de&latest) -- Hetzner Online GmbH
