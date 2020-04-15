@@ -274,6 +274,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 
 ### Portugal
 * [jitsipodcast.linuxtech.pt](https://jitsipodcast.linuxtech.pt) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsipodcast.linuxtech.pt&latest) -- Xervers.net Portugal
+* [meet.xrv.pt](https://meet.xrv.pt) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.xrv.pt&latest) -- xervers.net Portugal
 
 ### Romania 
 
