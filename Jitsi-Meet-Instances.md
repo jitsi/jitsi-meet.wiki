@@ -133,6 +133,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [xeon.omata.de](https://xeon.omata.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=xeon.omata.de&latest) -- 
 * [meet.bitblaze.io](https://meet.bitblaze.io) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.bitblaze.io&latest)
 * [meet.freifunk-rhein-sieg.net](https://meet.freifunk-rhein-sieg.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.freifunk-rhein-sieg.net/&latest)
+* [jitsi.5711.org](https://jitsi.5711.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.5711.org&latest) -- Hetzner Online GmbH
 * [jitsi.partei-duesseldorf.de](https://jitsi.partei-duesseldorf.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.partei-duesseldorf.de&latest)
 * [de-fsn-1.jitsi.rocks](https://de-fsn-1.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=de-fsn-1.jitsi.rocks&latest) -- Hetzner Online GmbH
 * [de-fsn-2.jitsi.rocks](https://de-fsn-2.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=de-fsn-2.jitsi.rocks&latest) -- Hetzner Online GmbH
