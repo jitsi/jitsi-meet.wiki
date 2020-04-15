@@ -162,7 +162,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [jitsi.jotbe.reunite.earth](https://jitsi.jotbe.reunite.earth) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.jotbe.reunite.earth&latest)	netcup GmbH
 * [jitsi.komun.org](https://jitsi.komun.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.komun.org&latest) -- Contabo GmbH
 * [jitsi.linux.it](https://jitsi.linux.it) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.linux.it&latest) -- Hetzner Online GmbH
-* [jitsi.mpi-bremen.de](https://jitsi.mpi-bremen.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.mpi-bremen.de&latest) -- DFN
+* [jitsi.mpi-bremen.de](https://jitsi.mpi-bremen.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.mpi-bremen.de&latest) -- DFN
 * [jitsi.netways.de](https://jitsi.netways.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.netways.de&latest) -- NETWAYS GmbH
 * [jitsi.osna.social](https://jitsi.osna.social) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.osna.social&latest) -- DFN
 * [jitsi.php-friends.de](https://jitsi.php-friends.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.php-friends.de&latest) -- First Colo GmbH
