@@ -32,6 +32,23 @@
 * 0 - Concentrar en tu video
 * 1-9 - Concentrar en el video de otra persona
 
+# German - Tastenkürzel
+
+* F - Zeige oder verstecke Miniaturbilder
+* M - Mikrofon stumm oder laut schalten
+* V - Kamera starten oder stoppen
+* A - Qualität einstellen
+* C - Chat öffnen oder schließen
+* D - Zwischen Kamera und Bildschirm teilen wechseln
+* R - Hand heben oder senken
+* S - Vollbild an- oder ausschalten
+* W - gekachelte Ansicht an- oder ausschalten
+* ? - Tastenkürzel anzeigen oder verstecken
+* SPACE - Drücken zum Sprechen
+* T - Sprecherstatistik anzeigen
+* 0 - Fokus auf dein eigenes Videobild
+* 1-9 - Fokus auf das Videobild einer anderen Person
+
 # Nederlands - Sneltoetsen
 
 * F - Videominiaturen weergeven of verbergen
