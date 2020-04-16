@@ -24,6 +24,7 @@ See [How to contribute](https://github.com/jitsi/jitsi-meet/blob/master/CONTRIBU
 * [Video tutorial](https://jitsi.org/news/new-tutorial-installing-jitsi-meet-on-your-own-linux-server/) (2018)
 * [jitsi-meet load-balancing installation on Ubuntu18.04 with MUC and JID](https://github.com/jitsi/jitsi-meet/wiki/jitsi-meet-load-balancing-installation-Ubuntu-18.04-with-MUC-and-JID)
 * [Jibri as Docker connected to a standard Jitsi Meet installation](https://github.com/jitsi/jitsi-meet/wiki/Jibri-as-Docker-connected-to-a-standard-Jitsi-Meet-installation)
+* [Jitsi on AWS](https://aws.amazon.com/de/blogs/opensource/getting-started-with-jitsi-an-open-source-web-conferencing-solution/)
 
 #### Examples and templates
 
