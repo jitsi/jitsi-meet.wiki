@@ -335,7 +335,8 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 ### Argentina
 
 * [jitsi.dcarsat.com.ar](https://jitsi.dcarsat.com.ar) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.dcarsat.com.ar&latest) -  Empresa Argentina de Soluciones Satelitales S.A.  -  
-* [jitsi.partidopirata.com.ar](https://jitsi.dcarsat.com.ar) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.partidopirata.com.ar&latest) -    -  
+* [jitsi.partidopirata.com.ar](jitsi.partidopirata.com.ar) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.partidopirata.com.ar&latest) -    -  
+* [jitsi.unp.edu.ar](jitsi.unp.edu.ar) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.unp.edu.ar&latest) -    -  
 
 ### Canada
 
