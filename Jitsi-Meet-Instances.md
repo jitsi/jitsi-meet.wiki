@@ -205,7 +205,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [meet.leinelab.org](https://meet.leinelab.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.leinelab.org&latest) -- Contabo GmbH
 * [meet.linus-neumann.de](https://meet.linus-neumann.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.linus-neumann.de&latest) -- AS250.net Foundation
 * [meet.lrz.de](https://meet.lrz.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.lrz.de&latest) -- Leibniz-Rechenzentrum
-* [meet.lug-stormarn.de](https://meet.lug-stormarn.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.lug-stormarn.de&latest) -- Hetzner Online GmbH
+* [meet.lug-stormarn.de](https://meet.lug-stormarn.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.lug-stormarn.de&latest) -- Hetzner Online GmbH
 * [meet.meerfarbig.net](https://meet.meerfarbig.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.meerfarbig.net&latest) -- meerfarbig GmbH & Co. KG
 * [meet.moeritz.cc](https://meet.moeritz.cc) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.moeritz.cc&latest) -- Hetzner Online GmbH
 * [meet.neanderfunk.de](https://meet.neanderfunk.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.neanderfunk.de&latest) -- Hetzner Online GmbH
