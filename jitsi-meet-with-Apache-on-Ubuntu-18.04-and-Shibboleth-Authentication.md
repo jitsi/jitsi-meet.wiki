@@ -116,3 +116,26 @@ org.jitsi.jicofo.auth.URL=shibboleth:default
 org.jitsi.jicofo.auth.LOGOUT_URL=shibboleth:default
 ```
 Restart services: shibd, jicofo, apache2. After visiting jitsi-meet URL the user should be asked for authentication after he clicks on "i'm the host".
+
+
+***
+
+It is possible to use any authentications system to protect **/login** location when jicofo's Shibboleth authentication is enabled.
+There are two mandatory HTTP headers that should be passed to Jicofo (port 8888) after successful authentication:
+1. mail
+1. displayName
+
+You can configure [https://github.com/zmartzone/mod_auth_openidc](https://github.com/zmartzone/mod_auth_openidc) as connector for any OpenID Connect provider and use following clauses to mimic Shibboleth's behaviour:
+
+```
+OIDCPassClaimsAs both
+RequestHeader set mail %{OIDC_CLAIM_email}e
+RequestHeader set displayName %{OIDC_CLAIM_name}e
+```
+
+And even more, you can try with other authenticator - **mod_authnz_ldap** can query LDAP directory and expose received attributes as environment variables in Apache to let you fill required RequestHeader.
+All you need are that headers.
+
+Here is a PR to replace **Fellow Jitster** with **displayName** value taken from your SSO or LDAP
+[https://github.com/jitsi/jicofo/pull/328](https://github.com/jitsi/jicofo/pull/328)
+
