@@ -297,7 +297,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 
 ### Switzerland
 
-* [hosttech.chat](https://hosttech.chat) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=www.hosttech.chat&latest) -   -
+* [hosttech.chat](https://hosttech.chat) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=www.hosttech.chat&latest) - [hosttech GmbH](https://hosttech.ch)  -
 * [Securemeet](https://meet.securemeet.ch) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.securemeet.ch&latest) -   -
 * [open.meet.switch.ch](https://open.meet.switch.ch) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=open.meet.switch.ch&latest) -  SWITCH -  
 * [meet.raksha.ch](https://meet.raksha.ch) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.raksha.ch&latest) -  Akenes SA -  
