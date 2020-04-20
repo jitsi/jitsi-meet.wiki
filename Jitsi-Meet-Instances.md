@@ -281,8 +281,8 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [jitsi.is](https://jitsi.is) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.is&latest) -  Flokinet Ltd  -  
 
 ### Russian Federation
-*[conf.edu-kuban.ru](https://conf.edu-kuban.ru)
-*[jitsi.ufanet.ru](https://jitsi.ufanet.ru)
+* [conf.edu-kuban.ru](https://conf.edu-kuban.ru)
+* [jitsi.ufanet.ru](https://jitsi.ufanet.ru)
 
 ### Slovenia 
 
