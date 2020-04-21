@@ -1,7 +1,7 @@
 # Official instances
 
 * [meet.jit.si](https://meet.jit.si) -- 📞
-* [8x8.vc](https://8x8.vc)
+* [8x8.vc](https://8x8.vc) -- 📞
 
 
 # User- and/or community-run jit.si instances by country
@@ -176,7 +176,6 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [jitsi.timlukas.de](https://jitsi.timlukas.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.timlukas.de&latest) -- AS-CHOOPA
 * [jitsi.uni-due.de](https://jitsi.uni-due.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.uni-due.de&latest) -- DFN
 * [jitsi.v3g.de](https://jitsi.v3g.de]) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.v3g.de&latest) -- Liberty Global B.V.
-* [jitsi.zfn.uni-bremen.de](https://jitsi.zfn.uni-bremen.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.zfn.uni-bremen.de&latest) -- DFN
 * [jitsi2.linux.it](https://jitsi2.linux.it) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi2.linux.it&latest) -- DIGITALOCEAN-ASN
 * [konf.ddns.net](https://konf.ddns.net) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=konf.ddns.net&latest) -- 23media GmbH
 * [konferenz.buehl.digital](https://konferenz.buehl.digital) -- ❌ -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=konferenz.buehl.digital&latest) -- Microsoft Azure, Westeuropa
@@ -234,15 +233,15 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [talk.pizzas.ze.cx](https://talk.pizzas.ze.cx) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.pizzas.ze.cx&latest) -- COGENT-174
 * [talk.snopyta.org](https://talk.snopyta.org]) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.snopyta.org&latest) -- Hetzner Online GmbH
 * [vc.autistici.org](https://vc.autistici.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=vc.autistici.org&latest) -- Hetzner Online GmbH
-* [vct.testsrv.gwdg.de](https://vct.testsrv.gwdg.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=vct.testsrv.gwdg.de&latest) -- DFN
 * [videokonferenz.homeip.net](https://videokonferenz.homeip.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=videokonferenz.homeip.net&latest) -- Liberty Global B.V.
 * [viko.extinctionrebellion.de](https://viko.extinctionrebellion.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=viko.extinctionrebellion.de&latest) -- SysEleven GmbH
 * [visio.colibris-outilslibres.org](https://visio.colibris-outilslibres.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.colibris-outilslibres.org&latest) -- Hetzner Online GmbH
 
 #### Special cases (limited access)
 
-* [jitsi.zfn.uni-bremen.de](https://jitsi.zfn.uni-bremen.de) (valid Uni Bremen account is required for creating new rooms)
-* [vct.testsrv.gwdg.de](https://vct.testsrv.gwdg.de) (valid GWDG account is required for creating new rooms)
+* [jitsi.tu-dresden.de](https://jitsi.tu-dresden.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.tu%2ddresden.de&latest) (valid TU Dresden account is required for creating new rooms)
+* [jitsi.zfn.uni-bremen.de](https://jitsi.zfn.uni-bremen.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.zfn.uni-bremen.de&latest) -- DFN (valid Uni Bremen account is required for creating new rooms)
+* [vct.testsrv.gwdg.de](https://vct.testsrv.gwdg.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=vct.testsrv.gwdg.de&latest) -- DFN (valid GWDG account is required for creating new rooms)
 
 ### Italy
 
