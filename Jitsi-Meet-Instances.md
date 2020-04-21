@@ -33,6 +33,10 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [meet.bitblaze.io](https://meet.bitblaze.io) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.bitblaze.io&latest) -  Next Layer Telekom- und Beratungs GmbH -- 
 * [meet.graz.social](https://meet.graz.social) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.graz.social&latest)
 
+### Belarus
+
+* [meet.naveksoft.com](http://meet.naveksoft.com) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.naveksoft.com&latest) - Navek Soft & Mobile Service LTD
+
 ### Belgium
 
 * [jitsi-1.belnet.be](https://) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi-1.belnet.be&latest) -  BELNET -  
