@@ -86,7 +86,7 @@ org.jitsi.videobridge.xmpp.user.shard.MUC_JIDS=JvbBrewery@internal.auth.<your ji
 org.jitsi.videobridge.xmpp.user.shard.MUC_NICKNAME=<any unique name here; important: unique value for each videobridge like "jvb2">
 org.jitsi.videobridge.xmpp.user.shard.DISABLE_CERTIFICATE_VERIFICATION=true
 ``` 
-- the file on the JMS-Server should look nearly the same, only with a other MUC_NICKNAME (keep it from installation, it is fine).
+- the file on the JMS-Server should look nearly the same, only with a other MUC_NICKNAME (keep it from installation, it is fine) and be sure that the line `org.jitsi.videobridge.xmpp.user.shard.DISABLE_CERTIFICATE_VERIFICATION=true` is set.
 - restart the videobridge-service on JVB and you should be good to go!
 ```
 /etc/init.d/jitsi-videobridge2 restart
