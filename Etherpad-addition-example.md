@@ -3,7 +3,7 @@ Additional to the working nginix configuration, the following allows Etherpad to
 1) Install Etherpad according to
 [https://github.com/ether/etherpad-lite#installation](https://github.com/ether/etherpad-lite#installation)
 
-2) Add the following to /etc/nginx/sites-available/chat.exemple.net  
+2) Add the following to /etc/nginx/sites-available/chat.example.net  
 
 ```
    # Etherpad-lite
@@ -14,8 +14,8 @@ Additional to the working nginix configuration, the following allows Etherpad to
         proxy_set_header       Host $host;
     }
 ```
-3) Add the following to /etc/jitsi/meet/chat.exemple.net-config.js
+3) Add the following to /etc/jitsi/meet/chat.example.net-config.js
 
 ```
-      etherpad_base: 'https://chat.exemple.net/etherpad/p/',
+      etherpad_base: 'https://chat.example.net/etherpad/p/',
 ```
