@@ -48,6 +48,10 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [meet.vpsfree.cz](https://meet.vpsfree.cz) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.vpsfree.cz&latest) -   Master Internet s.r.o.  -  
 * [mee.nofech.cz](https://mee.nofech.cz) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=mee.nofech.cz&latest) -   PC Praha  -  
 
+### El Salvador
+
+* [meet.nomada.sv](https://meet.nomada.sv) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.nomada.sv&latest)
+
 ### Finland
 
 * [jitsi.riot.im](https://jitsi.riot.im) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.riot.im&latest) -  UpCloud Ltd -  
