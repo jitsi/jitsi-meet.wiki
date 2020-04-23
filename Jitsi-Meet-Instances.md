@@ -124,21 +124,11 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 
 ### Germany
 
-* [meet.teamcloud.work](https://meet.teamcloud.work) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.teamcloud.work&latest) Hetzner Online GmbH
 * [befair1.iorestoacasa.work](https://befair1.iorestoacasa.work) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=befair1.iorestoacasa.work&latest) -- Hetzner Online GmbH
 * [befair2.iorestoacasa.work](https://befair2.iorestoacasa.work) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=befair2.iorestoacasa.work&latest) -- Hetzner Online GmbH
 * [besprechung.net](https://besprechung.net) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=besprechung.net&latest) -- Host Europe GmbH
 * [byteweise.de](https://byteweise.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=byteweise.de&latest) -- Host Europe GmbH
 * [cyber.librebits.space](https://cyber.librebits.space) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=cyber.librebits.space&latest) -- Hetzner Online GmbH
-* [meet.f3n-ac.de](https://meet.f3n-ac.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.f3n-ac.de&latest)
-* [meet-6.immerda.ch](https://meet-6.immerda.ch) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet-6.immerda.ch&latest) -   - 
-* [meet.ffmuc.net](https://meet.ffmuc.net) -- ❌ -- Frontend Cloudflare -- ✅ Videotraffic Germany-only and **NOT** Cloudflare
-* [www.kuketz-meet.de](https://www.kuketz-meet.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=www.kuketz-meet.de&latest)
-* [xeon.omata.de](https://xeon.omata.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=xeon.omata.de&latest) -- 
-* [meet.bitblaze.io](https://meet.bitblaze.io) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.bitblaze.io&latest)
-* [meet.freifunk-rhein-sieg.net](https://meet.freifunk-rhein-sieg.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.freifunk-rhein-sieg.net/&latest)
-* [jitsi.5711.org](https://jitsi.5711.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.5711.org&latest) -- Hetzner Online GmbH
-* [jitsi.partei-duesseldorf.de](https://jitsi.partei-duesseldorf.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.partei-duesseldorf.de&latest)
 * [de-fsn-1.jitsi.rocks](https://de-fsn-1.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=de-fsn-1.jitsi.rocks&latest) -- Hetzner Online GmbH
 * [de-fsn-2.jitsi.rocks](https://de-fsn-2.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=de-fsn-2.jitsi.rocks&latest) -- Hetzner Online GmbH
 * [de-nue-1.jitsi.rocks](https://de-nue-1.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=de-nue-1.jitsi.rocks&latest) -- Hetzner Online GmbH
@@ -149,6 +139,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [fi-hel-2.jitsi.rocks](https://fi-hel-2.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=fi-hel-2.jitsi.rocks&latest) -- Hetzner Online GmbH
 * [framatalk.org](https://framatalk.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=framatalk.org&latest) -- Hetzner Online GmbH
 * [freejitsi01.netcup.net](https://freejitsi01.netcup.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=freejitsi01.netcup.net&latest) -- netcup GmbH
+* [jitsi.5711.org](https://jitsi.5711.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.5711.org&latest) -- Hetzner Online GmbH
 * [jitsi-wue.ddns.net](https://jitsi-wue.ddns.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi-wue.ddns.net&latest) -- 23media GmbH
 * [jitsi.amikoop.coop](https://jitsi.amikoop.coop) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.amikoop.coop&latest) -- Contabo GmbH
 * [jitsi.arl.wtf](https://jitsi.arl.wtf) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.arl.wtf&latest) -- fux eG
@@ -170,6 +161,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [jitsi.mpi-bremen.de](https://jitsi.mpi-bremen.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.mpi-bremen.de&latest) -- DFN
 * [jitsi.netways.de](https://jitsi.netways.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.netways.de&latest) -- NETWAYS GmbH
 * [jitsi.osna.social](https://jitsi.osna.social) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.osna.social&latest) -- DFN
+* [jitsi.partei-duesseldorf.de](https://jitsi.partei-duesseldorf.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.partei-duesseldorf.de&latest)
 * [jitsi.php-friends.de](https://jitsi.php-friends.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.php-friends.de&latest) -- First Colo GmbH
 * [jitsi.piratenpartei-duesseldorf.de](https://jitsi.piratenpartei-duesseldorf.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.piratenpartei-duesseldorf.de&latest) -- Contabo GmbH
 * [jitsi.sixtopia.net](https://jitsi.sixtopia.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.sixtopia.net&latest) -- Alexej Senderkin
@@ -181,9 +173,11 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [konferenz.buehl.digital](https://konferenz.buehl.digital) -- ❌ -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=konferenz.buehl.digital&latest) -- Microsoft Azure, Westeuropa
 * [konferenz.netzbegruenung.de](https://konferenz.netzbegruenung.de) -- ✅ -- 📞 -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=konferenz.netzbegruenung.de&latest) -- Hetzner Online GmbH
 * [kuketz-meet.de](https://kuketz-meet.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=kuketz-meet.de&latest) -- netcup GmbH
+* [meet-13.immerda.ch](https://meet-13.immerda.ch) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet-13.immerda.ch&latest) -   - 
 * [meet.adminforge.de](https://meet.adminforge.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.adminforge.de&latest) -- Hetzner Online GmbH
 * [meet.alpha.berlin](https://meet.alpha.berlin) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.alpha.berlin&latest) -- manitu GmbH
 * [meet.alps.one](https://meet.alps.one) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.alps.one&latest) -- Hetzner Online GmbH
+* [meet.bitblaze.io](https://meet.bitblaze.io) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.bitblaze.io&latest)
 * [meet.chaosdata.de](https://meet.chaosdata.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.chaosdata.de&latest) -- 1&1 Ionos Se
 * [meet.collective.tools](https://meet.collective.tools) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.collective.tools&latest) -- Hetzner Online GmbH
 * [meet.computerwerk.org](https://meet.computerwerk.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.computerwerk.org&latest) -- Man-da.de GmbH
@@ -194,11 +188,14 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [meet.darknebu.la](https://meet.darknebu.la) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.darknebu.la&latest) -- Hetzner Online GmbH
 * [meet.darmstadt.social](https://meet.darmstadt.social) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.darmstadt.social&latest) -- netcup GmbH
 * [meet.drycat.fr](https://meet.drycat.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.drycat.fr&latest) -- Hetzner Online GmbH
+* [meet.f3n-ac.de](https://meet.f3n-ac.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.f3n-ac.de&latest)
+* [meet.ffmuc.net](https://meet.ffmuc.net) -- ❌ -- Frontend Cloudflare -- ✅ Videotraffic Germany-only and **NOT** Cloudflare
 * [meet.ffrn.de](https://meet.ffrn.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.ffrn.de&latest) -- Hetzner Online GmbH
 * [meet.freifunk-aachen.de](https://meet.freifunk-aachen.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.freifunk-aachen.de&latest) -- RelAix Networks GmbH
 * [meet.freifunk-rhein-sieg.net](https://meet.freifunk-rhein-sieg.net) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.freifunk-rhein-sieg.net&latest) -- Hetzner Online GmbH
 * [meet.fyber.space](https://meet.fyber.space) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.fyber.space&latest) -- Hetzner Online GmbH
 * [meet.golem.de](https://meet.golem.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.golem.de&latest) -- Hetzner Online GmbH
+* [meet.hackerspace-bremen.de](https://meet.hackerspace-bremen.de/) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.hackerspace%2dbremen.de&latest) -- ?
 * [meet.hasi.it](https://meet.hasi.it) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.hasi.it&latest) -- Hetzner Online GmbH
 * [meet.in-berlin.de](https://meet.in-berlin.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.in-berlin.de&latest) -- Individual Network Berlin e.V.
 * [meet.inittab.de](https://meet.inittab.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.inittab.de&latest) -- netcup GmbH
@@ -225,6 +222,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [meet.stura.uni-heidelberg.de](https://meet.stura.uni-heidelberg.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.stura.uni-heidelberg.de&latest) -- Universität Heidelberg
 * [meet.stuvus.uni-stuttgart.de](https://meet.stuvus.uni-stuttgart.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.stuvus.uni%2dstuttgart.de&latest) -- Universität Stuttgart
 * [meet.systemli.org](https://meet.systemli.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.systemli.org&latest) -- Digitale Partizipation e.V.
+* [meet.teamcloud.work](https://meet.teamcloud.work) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.teamcloud.work&latest) Hetzner Online GmbH
 * [meet.teckids.org](https://meet.teckids.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.teckids.org&latest) -- SpeedPartner GmbH
 * [meet.ubergeek.cx](https://meet.ubergeek.cx) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.ubergeek.cx&latest) -- Contabo GmbH
 * [meet.weimarnetz.de](https://meet.weimarnetz.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.weimarnetz.de&latest) -- Foerderverein Freie Netzwerke e.V.
@@ -237,10 +235,12 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [videokonferenz.homeip.net](https://videokonferenz.homeip.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=videokonferenz.homeip.net&latest) -- Liberty Global B.V.
 * [viko.extinctionrebellion.de](https://viko.extinctionrebellion.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=viko.extinctionrebellion.de&latest) -- SysEleven GmbH
 * [visio.colibris-outilslibres.org](https://visio.colibris-outilslibres.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.colibris-outilslibres.org&latest) -- Hetzner Online GmbH
+* [www.kuketz-meet.de](https://www.kuketz-meet.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=www.kuketz-meet.de&latest)
+* [xeon.omata.de](https://xeon.omata.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=xeon.omata.de&latest) -- 
 
 #### Special cases (limited access)
 
-* [jitsi.tu-dresden.de](https://jitsi.tu-dresden.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.tu%2ddresden.de&latest) (valid TU Dresden account is required for creating new rooms)
+* [jitsi.tu-dresden.de](https://jitsi.tu-dresden.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.tu%2ddresden.de&latest) -- DFN (valid TU Dresden account is required for creating new rooms)
 * [jitsi.zfn.uni-bremen.de](https://jitsi.zfn.uni-bremen.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.zfn.uni-bremen.de&latest) -- DFN (valid Uni Bremen account is required for creating new rooms)
 * [vct.testsrv.gwdg.de](https://vct.testsrv.gwdg.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=vct.testsrv.gwdg.de&latest) -- DFN (valid GWDG account is required for creating new rooms)
 
