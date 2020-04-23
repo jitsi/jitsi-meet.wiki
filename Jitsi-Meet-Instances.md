@@ -329,6 +329,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [meet.tellifon.ch](https://meet.tellifon.ch/)  -- ✅ [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.tellifon.ch&latest) - SWITCH ran by amazee.io
 * [meet-7.immerda.ch](https://meet-7.immerda.ch) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet-7.immerda.ch&latest) -   - 
 * [meet.cyon.tools](https://meet.cyon.tools/)  -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.cyon.tools&latest) - cyon GmbH
+* [meet.init7.net](https://meet.init7.net)  -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.init7.net&latest) - Init7 (Schweiz) AG
 
 ### UK / GB 
 
