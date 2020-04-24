@@ -70,6 +70,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [fairmeeting.net](https://fairmeeting.net) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=fairmeeting.net&latest) -- OVH SAS
 * [framatalk.jesuisfrancobelge.eu](https://framatalk.jesuisfrancobelge.eu) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=framatalk.jesuisfrancobelge.eu&latest) -- 
 * [framatalk.grifon.fr](https://framatalk.grifon.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=framatalk.grifon.fr&latest) -- Association GRIFON
+* [jitsi.cheezecake.ovh](https://jitsi.cheezecake.ovh) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.cheezecake.ovh&latest) -- Online S.a.s.
 * [jitsi.correns.org](https://jitsi.correns.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.correns.org&latest) -- OVH SAS
 * [jitsi.geekinfo.fr](https://jitsi.geekinfo.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.geekinfo.fr&latest) -- Orange
 * [jitsi.hadoly.fr](https://jitsi.hadoly.fr) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hadoly.fr&latest) -- Grenode
@@ -134,17 +135,19 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [besprechung.net](https://besprechung.net) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=besprechung.net&latest) -- Host Europe GmbH
 * [byteweise.de](https://byteweise.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=byteweise.de&latest) -- Host Europe GmbH
 * [cyber.librebits.space](https://cyber.librebits.space) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=cyber.librebits.space&latest) -- Hetzner Online GmbH
+* [de-bra-1.jitsi.rocks](https://de-bra-1.jitsi.rocks) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=de-bra-1.jitsi.rocks&latest) -- DFN
 * [de-fsn-1.jitsi.rocks](https://de-fsn-1.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=de-fsn-1.jitsi.rocks&latest) -- Hetzner Online GmbH
 * [de-fsn-2.jitsi.rocks](https://de-fsn-2.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=de-fsn-2.jitsi.rocks&latest) -- Hetzner Online GmbH
 * [de-nue-1.jitsi.rocks](https://de-nue-1.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=de-nue-1.jitsi.rocks&latest) -- Hetzner Online GmbH
 * [de-nue-2.jitsi.rocks](https://de-nue-2.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=de-nue-2.jitsi.rocks&latest) -- Hetzner Online GmbH
-* [de-wob-1.jitsi.rocks](https://de-wob-1.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=de-wob-1.jitsi.rocks&latest) -- David Weber
+* [de-wob-2.jitsi.rocks](https://de-wob-2.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=de-wob-2.jitsi.rocks&latest) -- David Weber
 * [dorlanjitsi.ddns.net](https://dorlanjitsi.ddns.net) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=dorlanjitsi.ddns.net) -- DorlanServices
 * [fi-hel-1.jitsi.rocks](https://fi-hel-1.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=fi-hel-1.jitsi.rocks&latest) -- Hetzner Online GmbH
 * [fi-hel-2.jitsi.rocks](https://fi-hel-2.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=fi-hel-2.jitsi.rocks&latest) -- Hetzner Online GmbH
 * [framatalk.org](https://framatalk.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=framatalk.org&latest) -- Hetzner Online GmbH
 * [freejitsi01.netcup.net](https://freejitsi01.netcup.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=freejitsi01.netcup.net&latest) -- netcup GmbH
 * [jitsi.5711.org](https://jitsi.5711.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.5711.org&latest) -- Hetzner Online GmbH
+* [jitsi.c3re.de](https://jitsi.c3re.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.c3re.de&latest) -- Contabo GmbH
 * [jitsi-wue.ddns.net](https://jitsi-wue.ddns.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi-wue.ddns.net&latest) -- 23media GmbH
 * [jitsi.amikoop.coop](https://jitsi.amikoop.coop) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.amikoop.coop&latest) -- Contabo GmbH
 * [jitsi.arl.wtf](https://jitsi.arl.wtf) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.arl.wtf&latest) -- fux eG
@@ -277,7 +280,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [jitsi.nluug.nl](https://jitsi.nluug.nl) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.nluug.nl&latest) -- 
 * [vdc.dyne.org](https://vdc.dyne.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=vdc.dyne.org&latest) -- 
 * [meet.greenhost.net](https://meet.greenhost.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.greenhost.net&latest) -- 
-* [https://meet.speakup.nl/](https://meet.speakup.nl/)-- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.speakup.nl&latest)
+* [meet.speakup.nl](https://meet.speakup.nl/)-- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.speakup.nl&latest)
 
 ### Portugal
 * [jitsipodcast.linuxtech.pt](https://jitsipodcast.linuxtech.pt) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsipodcast.linuxtech.pt&latest) -- xervers.net Portugal
@@ -352,6 +355,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [jitsi.partidopirata.com.ar](https://jitsi.partidopirata.com.ar) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.partidopirata.com.ar&latest) -    -  
 * [jitsi.unp.edu.ar](https://jitsi.unp.edu.ar) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.unp.edu.ar&latest) -    -  
 * [jitsi.uner.edu.ar](https://jitsi.uner.edu.ar) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.uner.edu.ar&latest) -    -  
+* [jitsi.hostcero.com](https://jitsi.hostcero.com) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hostcero.com&latest) -  Servicios y Telecomunicaciones S.A.  -  
 
 ### Canada
 
