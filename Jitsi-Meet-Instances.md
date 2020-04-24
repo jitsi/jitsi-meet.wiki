@@ -336,6 +336,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [meet-7.immerda.ch](https://meet-7.immerda.ch) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet-7.immerda.ch&latest) -   - 
 * [meet.cyon.tools](https://meet.cyon.tools/)  -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.cyon.tools&latest) - cyon GmbH
 * [meet.init7.net](https://meet.init7.net)  -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.init7.net&latest) - [Init7 (Schweiz) AG](https://www.init7.net/)
+* [meet.hostpoint.ch](https://meet.hostpoint.ch)  -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.hostpoint.ch&latest) - [Hostpoint AG](https://www.hostpoint.ch/)
 
 ### UK / GB 
 
