@@ -39,7 +39,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 
 ### Belgium
 
-* [jitsi-1.belnet.be](https://) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi-1.belnet.be&latest) -  BELNET -  
+* [jitsi-1.belnet.be](https://jitsi-1.belnet.be) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi-1.belnet.be&latest) -  BELNET -  
 * [praatbox.be](https://praatbox.be) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=praatbox.be&latest) -- 
 
 ### Czech Republic
