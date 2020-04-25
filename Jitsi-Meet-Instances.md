@@ -302,6 +302,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 
 * [meet.guifi.net](https://meet.guifi.net) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.guifi.net&latest) -  Fundacio Privada per a la Xarxa Lliure, Oberta i Neutral, guifi.net  -  
 * [jitsi.komun.org](https://jitsi.komun.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.komun.org&latest) -- 
+* [videoconferencia.valenciatech.com](https://videoconferencia.valenciatech.com) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=videoconferencia.valenciatech.com&latest) -- 
 
 ### Sweden
 
