@@ -163,7 +163,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [jitsi.hamburg.ccc.de](https://jitsi.hamburg.ccc.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hamburg.ccc.de&latest) -- Hetzner Online GmbH
 * [jitsi.hamburg.freifunk.net](https://jitsi.hamburg.freifunk.net) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hamburg.freifunk.net&latest) -- myLoc managed IT AG
 * [jitsi.hbs.ac](https://jitsi.hbs.ac) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.hbs.ac&latest) --  RWTH Aachen University
-* [jitsi.jotbe.reunite.earth](https://jitsi.jotbe.reunite.earth) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.jotbe.reunite.earth&latest)	netcup GmbH
+* [jitsi.jotbe.reunite.earth](https://jitsi.jotbe.reunite.earth) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.jotbe.reunite.earth&latest) -- netcup GmbH
 * [jitsi.komun.org](https://jitsi.komun.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.komun.org&latest) -- Contabo GmbH
 * [jitsi.linux.it](https://jitsi.linux.it) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.linux.it&latest) -- Hetzner Online GmbH
 * [jitsi.mpi-bremen.de](https://jitsi.mpi-bremen.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.mpi-bremen.de&latest) -- DFN
