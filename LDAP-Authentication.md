@@ -101,6 +101,8 @@ sudo service prosody restart; sudo service jicofo restart
 
 This way is used by jitsi-docker as well.
 
+Please setup "secure domain" first, as described here: https://github.com/jitsi/jicofo#secure-domain !
+
 At first, you need to install the following packages:
 
 ```
