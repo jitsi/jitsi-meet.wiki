@@ -10,7 +10,7 @@ Features:
 * Multiple Front-end Jitsi-Meet instances (in our case, one per university)
 * Pool of shared video-bridges (all front end instances share the same pool of videobridges) using the new MUC feature
 * Nginx / Latest nightly version of Nginx
-* Shibboleth Authorisation (but this currently only works with older (August 2019) version of Jitsi/Jicofo)  
+* Shibboleth Authorisation, see good howto for building nginx modules: https://tcg.stanford.edu/?p=131
 
 
 ## Terraform + Ansible Setup for AWS
