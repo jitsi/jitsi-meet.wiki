@@ -105,11 +105,11 @@ Jicofo INFORMATION: [30] org.jitsi.jicofo.bridge.BridgeSelector.log() Added vide
 # Test
 - To simply test the installation, shutdown the videobridge on JMS Server and check if you still can connect to JitsiMeet and do a videomeeting. The Jicofo Service will automatically use a available server.
 ```
-/etc/init.d/jitsi-videobridge2 stop
+systemctl stop jitsi-videobridge2
 ```
 - if you checked all, start the videobridge on JMS:
 ```
-/etc/init.d/jitsi-videobridge2 start
+systemctl start jitsi-videobridge2
 ```
 
 Your'e done.
