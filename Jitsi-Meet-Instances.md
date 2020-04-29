@@ -325,7 +325,6 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [noalyss.free-solutions.org](https://noalyss.free-solutions.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=noalyss.free-solutions.org&latest) -  VTX Services SA -  
 * [meet.infomaniak.com](https://meet.infomaniak.com) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.infomaniak.com&latest) -- 
 * [meet.dssr.ch](https://meet.dssr.ch) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.dssr.ch&latest) -  Init7  -  
-* [jitsi.math.uzh.ch](https://jitsi.math.uzh.ch) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.math.uzh.ch&latest) -  SWITCH -  
 * [jitsi.ff3l.net](https://jitsi.ff3l.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.ff3l.net&latest) -  Init7 -  
 * [talk.youthforclimate.fr](https://talk.youthforclimate.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.youthforclimate.fr&latest) -  Sapinet -  
 * [jitsi.thedark.xyz](https://jitsi.thedark.xyz) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.thedark.xyz&latest) -  Infomaniak Network SA - 
