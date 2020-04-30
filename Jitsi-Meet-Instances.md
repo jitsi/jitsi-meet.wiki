@@ -129,6 +129,8 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 
 ### Germany
 
+
+* [meet.blankenberg.eu](https://meet.blankenberg.eu) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.blankenberg.eu&latest) Netcup GmbH
 * [meet.teamcloud.work](https://meet.teamcloud.work) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.teamcloud.work&latest) Hetzner Online GmbH
 * [befair1.iorestoacasa.work](https://befair1.iorestoacasa.work) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=befair1.iorestoacasa.work&latest) -- Hetzner Online GmbH
 * [befair2.iorestoacasa.work](https://befair2.iorestoacasa.work) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=befair2.iorestoacasa.work&latest) -- Hetzner Online GmbH
