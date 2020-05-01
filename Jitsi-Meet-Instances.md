@@ -251,6 +251,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [jitsi.tu-dresden.de](https://jitsi.tu-dresden.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.tu%2ddresden.de&latest) -- DFN (valid TU Dresden account is required for creating new rooms)
 * [jitsi.zfn.uni-bremen.de](https://jitsi.zfn.uni-bremen.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.zfn.uni-bremen.de&latest) -- DFN (valid Uni Bremen account is required for creating new rooms)
 * [vct.testsrv.gwdg.de](https://vct.testsrv.gwdg.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=vct.testsrv.gwdg.de&latest) -- DFN (valid GWDG account is required for creating new rooms)
+* [meet.b-tu.de](https://meet.b-tu.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.b-tu.de](&latest) -- DFN (valid BTU Cottbus-Senftenberg account is required for creating new rooms)
 
 ### Italy
 
