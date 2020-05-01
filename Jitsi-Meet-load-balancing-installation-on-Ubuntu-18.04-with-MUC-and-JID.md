@@ -91,16 +91,18 @@ Copy those values on your JMS, and apply to `/etc/jitsi/videobridge/config` on J
 org.jitsi.videobridge.DISABLE_TCP_HARVESTER=true
 org.jitsi.videobridge.ENABLE_STATISTICS=true
 org.jitsi.videobridge.STATISTICS_TRANSPORT=muc
-org.jitsi.videobridge.xmpp.user.shard.HOSTNAME=<your jitsi-meet Server as DNS like jitsi.example.tld>
-org.jitsi.videobridge.xmpp.user.shard.DOMAIN=auth.<your jitsi-meet Server as DNS like jitsi.example.tld>
+org.jitsi.videobridge.xmpp.user.shard.HOSTNAME=<your JMS as DNS like jitsi.example.tld>
+org.jitsi.videobridge.xmpp.user.shard.DOMAIN=auth.<your JMS as DNS like jitsi.example.tld>
 org.jitsi.videobridge.xmpp.user.shard.USERNAME=jvb
-org.jitsi.videobridge.xmpp.user.shard.PASSWORD=<secret from JMS - keep it; do not change it>
-org.jitsi.videobridge.xmpp.user.shard.MUC_JIDS=JvbBrewery@internal.auth.<your jitsi-meet Server as DNS like jitsi.example.tld>
-org.jitsi.videobridge.xmpp.user.shard.MUC_NICKNAME=<any unique name here; important: unique value for each videobridge like "jvb2">
+org.jitsi.videobridge.xmpp.user.shard.PASSWORD=<secret from JMS; do not change it>
+org.jitsi.videobridge.xmpp.user.shard.MUC_JIDS=JvbBrewery@internal.auth.<your JMS as DNS like jitsi.example.tld>
+org.jitsi.videobridge.xmpp.user.shard.MUC_NICKNAME=<important: put an unique value for each videobridge such as "jvb2">
 org.jitsi.videobridge.xmpp.user.shard.DISABLE_CERTIFICATE_VERIFICATION=true
 ````
 
-The file on JMS should look nearly the same, only with a other MUC_NICKNAME (keep it from installation, it is fine) and be sure that the line `org.jitsi.videobridge.xmpp.user.shard.DISABLE_CERTIFICATE_VERIFICATION=true` is set.
+The file on JMS should look nearly the same except `MUC_NICKNAME` (keep it from installation, it is fine).
+
+Make sure that the last line `org.jitsi.videobridge.xmpp.user.shard.DISABLE_CERTIFICATE_VERIFICATION=true` is set.
 
 ### 7. Restart the videobridge-service on JVB
 
