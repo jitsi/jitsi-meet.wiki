@@ -6,13 +6,11 @@ If you have many users which will use Jitsi Meet, it is better to add more video
 
 ## How
 
-There is a tutorial video on https://jitsi.org how to implement it in an old version of Jitsi Meet. However, don't use this video for the actual stable version (April 2020) available for Ubuntu 18.04. It is now very simple to add more bridge-servers as it was before (Of course you can look into the Video to understand how load balancing is meant by the jitsi-devs). Before you had to use XMPP; now MUC is all you need and if you use the install packages, nearly all is already preconfigured on Jitsi Meet server.
-
-At the Time writing this documentation, we have version 2.0.4376-1 of `jitsi-meet`. I assume that you have already a running `jitsi-meet` instance.
+There is a tutorial video on https://jitsi.org how to implement it in an old version of Jitsi Meet. However, don't use this video for the actual stable version (`2.0.4376-1` as of writing) available for Ubuntu 18.04. It is now very simple to add more bridge-servers as it was before. Unlike before when you had to use XMPP, MUC is all you need. If you use the install packages, almost everything us already preconfigured on Jitsi Meet server.
 
 **Definitions:**
 - **JMS** - Your Jitsi Meet Server already installed and running (See the quick install guide for instruction).
-- **JVB** - The additional Jitsi Videobridge Server we are going to install now
+- **JVB** - The additional Jitsi Videobridge Server we are going to install now.
 
 ## Steps to get it to work:
 
@@ -125,13 +123,13 @@ Jicofo INFORMATION: [30] org.jitsi.jicofo.bridge.BridgeSelector.log() Added vide
 
 ## Test
 
-To test the installation, shutdown the videobridge on JMS, and check if you still can connect to Jitsi Meet and do a videomeeting. The Jicofo service will automatically use an available server instead.
+In order to test the load balancing installation, shutdown the videobridge on JMS, and check if you still can connect to Jitsi Meet and do a videomeeting. Jicofo service will automatically use an available server instead.
 
 ````
 systemctl stop jitsi-videobridge2
 ````
 
-If you checked all, start the videobridge on JMS:
+If you checked it worked, start again the videobridge on JMS:
 
 ````
 systemctl start jitsi-videobridge2
