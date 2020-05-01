@@ -110,8 +110,8 @@ The file on JMS should look nearly the same, only with a other MUC_NICKNAME (kee
 
 Check logs to see if everything is fine.
 
-On JVB: `/var/log/jitsi/jvb.log`
-On JMS: `/var/log/jitsi/jvb.log` and `/var/log/jitsi/jicofo.log`
+- On JVB: `/var/log/jitsi/jvb.log`
+- On JMS: `/var/log/jitsi/jvb.log` and `/var/log/jitsi/jicofo.log`
 
 On `jicofo.log` you should see the connecting bridges:
 
@@ -123,7 +123,7 @@ Jicofo INFORMATION: [30] org.jitsi.jicofo.bridge.BridgeSelector.log() Added vide
 
 ## Test
 
-To test the installation, shutdown the videobridge on JMS, and check if you still can connect to Jitsi Meet and do a videomeeting. The Jicofo Service will automatically use a available server.
+To test the installation, shutdown the videobridge on JMS, and check if you still can connect to Jitsi Meet and do a videomeeting. The Jicofo service will automatically use an available server instead.
 
 ````
 systemctl stop jitsi-videobridge2
