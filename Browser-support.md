@@ -8,6 +8,10 @@ Production ready? YES
 
 Production ready? YES
 
+# Chromium Browser
+
+Production ready? YES
+
 # Firefox
 
 Production ready? NO
