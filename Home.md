@@ -5,11 +5,11 @@ Welcome to the Jitsi Meet wiki.
 See [How to contribute](https://github.com/jitsi/jitsi-meet/blob/master/CONTRIBUTING.md)
 
 ### For users
+* [Browser support](https://github.com/jitsi/jitsi-meet/wiki/Browser-support)
 * [Public Jitsi Meet Instances](https://github.com/jitsi/jitsi-meet/wiki/Jitsi-Meet-Instances)
 * [Keyboard shortcuts](Keyboard-Shortcuts)
 
 ### For admins
-* [Browser support](https://github.com/jitsi/jitsi-meet/wiki/Browser-support)
 * [How is Jitsi Meet encryption implemented ?](Jitsi-Meet-Encryption)
 * [Adding android SDK](https://github.com/jitsi/jitsi-meet/wiki/Adding-android-sdk-for-3rd-party-fully-native-project)  
 * [Etherpad addition](https://github.com/jitsi/jitsi-meet/wiki/Etherpad-addition-example)  
