@@ -1,28 +1,10 @@
-Assuming latest version of browser. Production ready means 95% of users will have no issues with core Jitsi features.
+Assuming latest version of browser.
 
-# Google Chrome
-
-Production ready? YES
-
-# Microsoft Edge Chromium
-
-Production ready? YES
-
-# Chromium Browser
-
-Production ready? YES
-
-# Firefox
-
-Production ready? NO
-
-Issues:
-- Excessive CPU consumption?
-
-# Safari MacOS
-
-Production ready? NO
-
-# Safari iOS
-
-Production ready? NO
+| Browser                 | 100% supported | Extra details                             |
+|-------------------------|----------------|-------------------------------------------|
+| Google Chrome           | Yes            |                                           |
+| Microsoft Edge Chromium | Yes            |                                           |
+| Chromium Browser        | Yes            |                                           |
+| Firefox                 | No             | No simulcast support, excessive CPU usage |
+| Safari MacOS            | No             |                                           |
+| Safari iOS              | No             |                                           |
