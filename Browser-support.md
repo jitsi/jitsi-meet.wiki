@@ -4,6 +4,6 @@ Assuming latest version of browser.
 |--------------------------------|----------------|-------------------------------------------|
 | Google Chrome                  | Yes            |                                           |
 | Chromium \(\+ Edge Chromium\) | Yes            |                                           |
-| Firefox                        | No             | No simulcast support, excessive CPU usage |
-| Safari MacOS                   | No             |                                           |
-| Safari iOS                     | No             |                                           |
+| Firefox                        | **No**             | No simulcast support, excessive CPU usage |
+| Safari MacOS                   | **No**             |                                           |
+| Safari iOS                     | **No**             |                                           |
