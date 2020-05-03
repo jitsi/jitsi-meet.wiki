@@ -47,7 +47,7 @@ ufw reload
 apt -y install jitsi-videobridge2
 ```
 > enter the DNS Name from your jitsi-meet server (JMS) during installation on the JVB
-- look into the file `/etc/jitsi/videobridge/config` on JVB; it should like:
+- look into the file `/etc/jitsi/videobridge/config` on JVB; it should like (You don't need to edit this):
 ```
 # Jitsi Videobridge settings
 # sets the XMPP domain (default: none)
