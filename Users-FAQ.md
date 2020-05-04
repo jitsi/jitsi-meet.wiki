@@ -15,3 +15,5 @@ When consulting a forum post, consider "Watching" it so you're notified of the l
 # Mobile
 # Desktop
 # Server
+* How can I setup authentication to require user and password for room creation ? 
+ * See [the Jicofo documentation, `Secure Domain` section](https://github.com/jitsi/jicofo#secure-domain) 
