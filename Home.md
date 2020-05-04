@@ -7,6 +7,7 @@ See [How to contribute](https://github.com/jitsi/jitsi-meet/blob/master/CONTRIBU
 ### For users
 
 * [Troubleshooting](Troubleshooting)
+* [User's FAQ](Users_FAQ)
 * [Browser support](https://github.com/jitsi/jitsi-meet/wiki/Browser-support)
 * [Public Jitsi Meet Instances](https://github.com/jitsi/jitsi-meet/wiki/Jitsi-Meet-Instances)
 * [Keyboard shortcuts](Keyboard-Shortcuts)
