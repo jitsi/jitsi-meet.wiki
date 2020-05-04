@@ -5,6 +5,8 @@ Welcome to the Jitsi Meet wiki.
 See [How to contribute](https://github.com/jitsi/jitsi-meet/blob/master/CONTRIBUTING.md)
 
 ### For users
+
+* [Troubleshooting](Troubleshooting)
 * [Browser support](https://github.com/jitsi/jitsi-meet/wiki/Browser-support)
 * [Public Jitsi Meet Instances](https://github.com/jitsi/jitsi-meet/wiki/Jitsi-Meet-Instances)
 * [Keyboard shortcuts](Keyboard-Shortcuts)
