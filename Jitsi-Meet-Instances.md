@@ -392,7 +392,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 
 ### India
 
-* [jitsi-meet.in](https://jitsi-meet.in) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi-meet.in&latest) --
+* [jitsi-meet.in](https://jitsi-meet.in) -- ✅-- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi-meet.in&latest) --
 
 ### Thailand
 
