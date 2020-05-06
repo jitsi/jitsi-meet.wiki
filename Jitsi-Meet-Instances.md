@@ -241,7 +241,6 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [talk.pizzas.ze.cx](https://talk.pizzas.ze.cx) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.pizzas.ze.cx&latest) -- COGENT-174
 * [talk.snopyta.org](https://talk.snopyta.org]) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.snopyta.org&latest) -- Hetzner Online GmbH
 * [vc.autistici.org](https://vc.autistici.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=vc.autistici.org&latest) -- Hetzner Online GmbH
-* [videokonferenz.homeip.net](https://videokonferenz.homeip.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=videokonferenz.homeip.net&latest) -- Liberty Global B.V.
 * [viko.extinctionrebellion.de](https://viko.extinctionrebellion.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=viko.extinctionrebellion.de&latest) -- SysEleven GmbH
 * [visio.colibris-outilslibres.org](https://visio.colibris-outilslibres.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.colibris-outilslibres.org&latest) -- Hetzner Online GmbH
 * [xeon.omata.de](https://xeon.omata.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=xeon.omata.de&latest) -- 
