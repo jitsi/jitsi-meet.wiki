@@ -389,6 +389,11 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 
 ## Asia
 
+
+### India
+
+* [jitsi-meet.in](https://jitsi-meet.in) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi-meet.in&latest) --
+
 ### Thailand
 
 * [vroom.truevirtualworld.com](https://vroom.truevirtualworld.com) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=vroom.truevirtualworld.com&latest) --
