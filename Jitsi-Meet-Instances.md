@@ -32,7 +32,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [fairmeeting.net](https://fairmeeting.net) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=fairmeeting.net&latest) -- fairkom Gesellschaft
 * [meet.bitblaze.io](https://meet.bitblaze.io) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.bitblaze.io&latest) -  Next Layer Telekom- und Beratungs GmbH -- 
 * [meet.graz.social](https://meet.graz.social) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.graz.social&latest)
-* [meet.adsimple.at](https://meet.adsimple.at) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.adsimple.at&latest)
+* [meet.adsimple.at](https://meet.adsimple.at) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.adsimple.at&latest)-- AdSimple GmbH
 
 ### Belarus
 
