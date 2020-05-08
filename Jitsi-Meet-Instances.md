@@ -157,7 +157,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [jitsi.debian.social](https://jitsi.debian.social) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.debian.social&latest) -- Hetzner Online GmbH
 * [jitsi.derhagen.eu](https://jitsi.derhagen.eu) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.derhagen.eu&latest) -- Hetzner Online GmbH
 * [jitsi.dorf-post.de](https://jitsi.dorf-post.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.dorf-post.de&latest)
-* [jitsi.eichstaett.social](https://jitsi.eichstaett.social) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.eichstaett.social&latest) -- Severloft GmbH
+* [jitsi.eichstaett.social](https://jitsi.eichstaett.social) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.eichstaett.social&latest) -- Severloft GmbH/Hetzner Online GmbH
 * [jitsi.fem.tu-ilmenau.de](https://jitsi.fem.tu-ilmenau.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.fem.tu-ilmenau.de&latest) -- DFN
 * [jitsi.flyingcircus.io](https://jitsi.flyingcircus.io) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.flyingcircus.io&latest) -- KAMP Netzwerkdienste GmbH
 * [jitsi.freifunk-duesseldorf.de](https://jitsi.freifunk-duesseldorf.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.freifunk-duesseldorf.de&latest) -- Freifunk Duesseldorf e.V.
