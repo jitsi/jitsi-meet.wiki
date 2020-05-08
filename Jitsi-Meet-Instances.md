@@ -365,6 +365,11 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 
 * [conference.facil.services](https://conference.facil.services) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=conference.facil.services&latest) -  OVH SAS  -  
 
+### Chile
+
+* [jitsi.overland.cl](https://jitsi.overland.cl/) -- ? -- [SSL Report](https://ssllabs.com/ssltest/analyze.html?d=jitsi.overland.cl&latest) -
+* [vc.sanclemente.cl](https://vc.sanclemente.cl/) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=reuniones.desmo.cl&latest) -
+
 ### United States
 
 * [gruveo.com](https://gruveo.com) -- ✅ -- ❌ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=gruveo.com&latest) -  AMAZON-AES  -  
