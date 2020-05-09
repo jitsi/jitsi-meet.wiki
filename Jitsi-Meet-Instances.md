@@ -239,6 +239,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [meet2.adminforge.de](https://meet2.adminforge.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet2.adminforge.de&latest) -- Hetzner Online GmbH
 * [meeting.kabi.tk](https://meeting.kabi.tk) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meeting.kabi.tk&latest) -- Hetzner Online GmbH
 * [meeting.vm.uni-freiburg.de](https://meeting.vm.uni-freiburg.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meeting.vm.uni-freiburg.de&latest) -- Universität Freiburg
+* [talk.linux-whv.de](https://talk.linux-whv.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.linux-whv.de&latest) -- netcup GmbH
 * [talk.pizzas.ze.cx](https://talk.pizzas.ze.cx) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.pizzas.ze.cx&latest) -- COGENT-174
 * [talk.snopyta.org](https://talk.snopyta.org]) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.snopyta.org&latest) -- Hetzner Online GmbH
 * [vc.autistici.org](https://vc.autistici.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=vc.autistici.org&latest) -- Hetzner Online GmbH
