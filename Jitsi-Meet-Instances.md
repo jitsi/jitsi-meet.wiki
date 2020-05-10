@@ -49,10 +49,6 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [meet.vpsfree.cz](https://meet.vpsfree.cz) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.vpsfree.cz&latest) -   Master Internet s.r.o.  -  
 * [mee.nofech.cz](https://mee.nofech.cz) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=mee.nofech.cz&latest) -   PC Praha  -  
 
-### El Salvador
-
-* [meet.nomada.sv](https://meet.nomada.sv) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.nomada.sv&latest)
-
 ### Finland
 
 * [jitsi.riot.im](https://jitsi.riot.im) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.riot.im&latest) -  UpCloud Ltd -  
@@ -182,7 +178,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [konferenz.buehl.digital](https://konferenz.buehl.digital) -- ❌ -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=konferenz.buehl.digital&latest) -- Microsoft Azure, Westeuropa
 * [konferenz.netzbegruenung.de](https://konferenz.netzbegruenung.de) -- ✅ -- 📞 -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=konferenz.netzbegruenung.de&latest) -- Hetzner Online GmbH
 * [kuketz-meet.de](https://kuketz-meet.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=kuketz-meet.de&latest) -- netcup GmbH
-* [meet-13.immerda.ch](https://meet-13.immerda.ch) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet-13.immerda.ch&latest) -   - 
+* [meet-13.immerda.ch](https://meet-13.immerda.ch) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet-13.immerda.ch&latest) - Digitale Partizipation e.V  - 
 * [meet.adminforge.de](https://meet.adminforge.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.adminforge.de&latest) -- Hetzner Online GmbH
 * [meet.alpha.berlin](https://meet.alpha.berlin) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.alpha.berlin&latest) -- manitu GmbH
 * [meet.alps.one](https://meet.alps.one) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.alps.one&latest) -- Hetzner Online GmbH
@@ -232,6 +228,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [meet.schnuud.de](https://meet.schnuud.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.schnuud.de&latest) -- Hetzner Online GmbH
 * [meet.spielmannsolutions.com](https://meet.spielmannsolutions.com) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.spielmannsolutions.com&latest) -- Hetzner Online GmbH
 * [meet.stura.uni-heidelberg.de](https://meet.stura.uni-heidelberg.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.stura.uni-heidelberg.de&latest) -- Universität Heidelberg
+* [meet.stuvus.uni-stuttgart.de](https://meet.stuvus.uni-stuttgart.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.stuvus.uni-stuttgart.de&latest) -- Universität Stuttgart
 * [meet.systemli.org](https://meet.systemli.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.systemli.org&latest) -- Digitale Partizipation e.V.
 * [meet.teckids.org](https://meet.teckids.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.teckids.org&latest) -- SpeedPartner GmbH
 * [meet.ubergeek.cx](https://meet.ubergeek.cx) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.ubergeek.cx&latest) -- Contabo GmbH
@@ -243,7 +240,9 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [talk.pizzas.ze.cx](https://talk.pizzas.ze.cx) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.pizzas.ze.cx&latest) -- COGENT-174
 * [talk.snopyta.org](https://talk.snopyta.org]) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.snopyta.org&latest) -- Hetzner Online GmbH
 * [vc.autistici.org](https://vc.autistici.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=vc.autistici.org&latest) -- Hetzner Online GmbH
+* [videokonferenz.homeip.net](https://videokonferenz.homeip.net) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=videokonferenz.homeip.net&latest) -- 
 * [viko.extinctionrebellion.de](https://viko.extinctionrebellion.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=viko.extinctionrebellion.de&latest) -- SysEleven GmbH
+* [virtual.chaosdorf.space](https://virtual.chaosdorf.space) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=virtual.chaosdorf.space&latest) -- [C3 Düsseldorf]
 * [visio.colibris-outilslibres.org](https://visio.colibris-outilslibres.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.colibris-outilslibres.org&latest) -- Hetzner Online GmbH
 * [xeon.omata.de](https://xeon.omata.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=xeon.omata.de&latest) -- 
 
@@ -332,15 +331,17 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [jitsi.ff3l.net](https://jitsi.ff3l.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.ff3l.net&latest) -  Init7 -  
 * [talk.youthforclimate.fr](https://talk.youthforclimate.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=talk.youthforclimate.fr&latest) -  Sapinet -  
 * [jitsi.thedark.xyz](https://jitsi.thedark.xyz) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.thedark.xyz&latest) -  Infomaniak Network SA - 
+* [jitsi.math.uzh.ch](https://jitsi.math.uzh.ch) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.math.uzh.ch&latest) -  Universitaet Zuerich -
 * [unibe.meet.switch.ch](https://unibe.meet.switch.ch) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=unibe.meet.switch.ch&latest) -  SWITCH - 
 * [unifr.meet.switch.ch](https://unifr.meet.switch.ch) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=unifr.meet.switch.ch&latest) -  SWITCH - 
 * [uzh.meet.switch.ch](https://uzh.meet.switch.ch) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=uzh.meet.switch.ch&latest) -  SWITCH - 
 * [visio.paquerette.eu](https://visio.paquerette.eu) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=visio.paquerette.eu&latest) -  Infomaniak Network SA - 
 * [meet.tellifon.ch](https://meet.tellifon.ch/)  -- ✅ [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.tellifon.ch&latest) - SWITCH ran by amazee.io
-* [meet-7.immerda.ch](https://meet-7.immerda.ch) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet-7.immerda.ch&latest) -   - 
+* [meet-7.immerda.ch](https://meet-7.immerda.ch) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet-7.immerda.ch&latest) -  NTS workspace AG  - 
 * [meet.cyon.tools](https://meet.cyon.tools/)  -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.cyon.tools&latest) - cyon GmbH
-* [meet.init7.net](https://meet.init7.net)  -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.init7.net&latest) - [Init7 (Schweiz) AG](https://www.init7.net/)
-* [meet.hostpoint.ch](https://meet.hostpoint.ch)  -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.hostpoint.ch&latest) - [Hostpoint AG](https://www.hostpoint.ch/)
+* [meet.init7.net](https://meet.init7.net)  -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.init7.net&latest) - Init7 (Switzerland) Ltd.
+* [meet.hostpoint.ch](https://meet.hostpoint.ch)  -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.hostpoint.ch&latest) - Hostpoint AG
+
 
 ### UK / GB 
 
@@ -365,11 +366,16 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 ### Canada
 
 * [conference.facil.services](https://conference.facil.services) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=conference.facil.services&latest) -  OVH SAS  -  
+* [meet-6.immerda.ch](https://meet-6.immerda.ch) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet-6.immerda.ch&latest) - Koumbit, Toronto  - 
 
 ### Chile
 
 * [meet.overland.cl](https://meet.overland.cl/) -- ? -- [SSL Report](https://ssllabs.com/ssltest/analyze.html?d=meet.overland.cl&latest) -
 * [vc.sanclemente.cl](https://vc.sanclemente.cl/) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=reuniones.desmo.cl&latest) -
+
+### El Salvador
+
+* [meet.nomada.sv](https://meet.nomada.sv) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.nomada.sv&latest)
 
 ### United States
 
@@ -412,16 +418,3 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * ???
 
 ---
-
-## International
-
-* [jitsi-wue.ddns.net](https://jitsi-wue.ddns.net) - Issuer:  Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi%2dwue.ddns.net)
-* [cyber.librebits.space](https://cyber.librebits.space)
-* [jitsi.debian.social](https://jitsi.debian.social)
-
-
-## unsorted & other countries (?)
-
-* [talk.pizzas.ze.cx](https://talk.pizzas.ze.cx)
-* [valde.live](https://valde.live)
-* [meet.koutakou.pm](https://meet.koutakou.pm)
