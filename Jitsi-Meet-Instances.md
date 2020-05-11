@@ -385,7 +385,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [team.video](https://team.video)  ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=team.video&latest) -  HURRICANE  -  
 * [us-nyc-1.jitsi.rocks](https://us-nyc-1.jitsi.rocks) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=us-nyc-1.jitsi.rocks&latest) -  DIGITALOCEAN-ASN  -  
 * [meet-13.immerda.ch](https://meet-13.immerda.ch) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet-13.immerda.ch&latest) -   - 
-
+* [ipade - GitPages hosted version using meet.jit.si](https://inspired-futures.github.io/ipade/) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=inspired%2dfutures.github.io&latest)
 ### Uruguay
 
 * [jitsi.amikoop.coop](https://jitsi.amikoop.coop) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.amikoop.coop&latest) -- 
