@@ -65,3 +65,20 @@
 * T - Sprekerstatistieken weergeven
 * 0 - Focus op uw video
 * 1-9 - Focus op de video van een andere persoon
+
+# Français - Raccourcis clavier
+
+* F - Montrer ou cacher les videos miniatures
+* M - Activer ou désactiver votre micro
+* V - Activer ou désactiver votre caméra
+* A - Gérer la qualité de l'appel
+* C - Ouvrir ou fermer la messagerie par écrit (chat)
+* D - Basculer entre la caméra et le partage d'écran
+* R - Lever ou baisser la main
+* S - Activer ou désactiver le mode plein écran
+* W - Alterner la vue en mosaïque
+* ? - Montrer ou cacher les raccourcis clavier
+* SPACE - Appuyer pour parler
+* T - Montrer les statistiques de l'orateur
+* 0 - Mettre le focus sur votre video
+* 1-9 - Mettre le focus sur la video d'un autre participant
