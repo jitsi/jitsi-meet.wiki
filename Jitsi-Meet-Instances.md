@@ -219,7 +219,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [meet.neanderfunk.de](https://meet.neanderfunk.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.neanderfunk.de&latest) -- Hetzner Online GmbH
 * [meet.nerd.re](https://meet.nerd.re) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.nerd.re&latest) -- Contabo GmbH
 * [meet.netzfraktion.org](https://meet.netzfraktion.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.netzfraktion.org&latest) -- Hetzner Online GmbH
-* [meet.no42.org](https://meet.no42.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.no42.org&latest) -- 1&1 Ionos Se
+* [meet.no42.org](https://meet.no42.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.no42.org&latest) -- 1&1 Ionos Se
 * [meet.petermueller.me](https://meet.petermueller.me) -- ❌ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.petermueller.me&latest) -- Google LLC
 * [meet.piraten-witten.de](https://meet.piraten-witten.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.piraten-witten.de&latest) -- netcup GmbH
 * [meet.piratenpartei-sh.de](https://meet.piratenpartei-sh.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.piratenpartei-sh.de&latest) -- ISPpro Internet KG
