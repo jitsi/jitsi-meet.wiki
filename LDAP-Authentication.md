@@ -78,6 +78,20 @@ VirtualHost "guest.jitsi.example.com"
     authentication = "anonymous"
     c2s_require_encryption = false
 ```
+But, if you have turn server installed (coturn service) and Jitsi is running behind NAT, the "turncredentials" module must be enabled
+```
+VirtualHost "guest.jitsi.example.com"
+    authentication = "anonymous"
+    modules_enabled = {
+            "bosh";
+            "pubsub";
+            "ping";
+            "speakerstats";
+            "turncredentials";
+            "conference_duration";
+    }
+    c2s_require_encryption = false
+```
 
 In `/etc/jitsi/meet/jitsi.example.com-config.js` enable and modify the line:
 ```
