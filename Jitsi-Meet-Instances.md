@@ -399,6 +399,10 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 
 ## Africa
 
+### South Africa
+
+* [jitsi.honeyguide.net](https://jitsi.honeyguide.net) -- Honeyguide Group (Pty) Ltd -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.honeyguide.net) --
+
 ### Tunisia
 
 * [conf.tn](https://conf.tn) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=conf.tn) --
