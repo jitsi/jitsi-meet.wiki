@@ -401,7 +401,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 
 ### South Africa
 
-* [jitsi.honeyguide.net](https://jitsi.honeyguide.net) -- Honeyguide Group (Pty) Ltd -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.honeyguide.net) --
+* [jitsi.honeyguide.net](https://jitsi.honeyguide.net) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.honeyguide.net) -- Honeyguide Group (Pty) Ltd
 
 ### Tunisia
 
