@@ -10,7 +10,7 @@ You can't reserve rooms. This is by design, anyone can use any name to start a m
 * **I really need full remote desktop control of participants, where is it ?**<BR>
 Remote desktop control is only possible on systems running the Jitsi Meet desktop application. This works on Windows, macOS and GNU/Linux systems (see below).
 
-* **How can I setup a meeting and invitations in advance ?**<BR>
+* **How can I setup asnd schedule a meeting and invitations in advance ?**<BR>
 To plan for future meetings, simply choose a meeting URL (`https://serveraddress.com/meetingRoomName`) and send it as a calendar event invitation. Replace `serveraddress.com` and `meetingRoomName` accordingly.<BR>You don't even have to open the meeting room in advance. Most servers are configured so the first participant is the moderator so make sure you arrive first.<BR>
 On a self-hosted server you could setup user authentication (see the **Server** section below) which will require the first participant in a meeting to identify themselves, thus preventing anyone without an access from creating a new room and "steal" its name.
 
