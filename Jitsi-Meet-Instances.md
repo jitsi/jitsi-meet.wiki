@@ -234,9 +234,6 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [meet.ubergeek.cx](https://meet.ubergeek.cx) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.ubergeek.cx&latest) -- Contabo GmbH
 
 * [meet.weimarnetz.de](https://meet.weimarnetz.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.weimarnetz.de&latest) -- Foerderverein Freie Netzwerke e.V.
-
-* [meet1.wittma.de](https://meet1.wittma.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet1.wittma.de) -- OVH Deutschland GmbH
-
 * [meet2.adminforge.de](https://meet2.adminforge.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet2.adminforge.de&latest) -- Hetzner Online GmbH
 
 * [meeting.kabi.tk](https://meeting.kabi.tk) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meeting.kabi.tk&latest) -- Hetzner Online GmbH
