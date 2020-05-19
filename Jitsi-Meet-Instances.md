@@ -190,7 +190,6 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [meet.corrently.cloud](https://meet.corrently.cloud) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.corrently.cloud&latest) -- AS-CHOOPA
 * [meet.cyber4edu.org](https://meet.cyber4edu.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.cyber4edu.org&latest) -- Hetzner Online GmbH
 * [meet.cybercyber.digital](https://meet.cybercyber.digital) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.cybercyber.digital&latest) -- Hetzner Online GmbH
-* [meet.cybernauts.science](https://meet.cybernauts.science) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.cybernauts.science&latest) -- DFN
 * [meet.darknebu.la](https://meet.darknebu.la) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.darknebu.la&latest) -- Hetzner Online GmbH
 * [meet.darmstadt.social](https://meet.darmstadt.social) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.darmstadt.social&latest) -- netcup GmbH
 * [meet.drycat.fr](https://meet.drycat.fr) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.drycat.fr&latest) -- Hetzner Online GmbH
