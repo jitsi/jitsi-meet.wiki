@@ -203,7 +203,7 @@ ldap_tls_cacert_file: /etc/ssl/certs/ca-certificates.crt
 ldap_tls_cacert_dir: /etc/ssl/certs
 ```
 
-Adapt to your needs. Maybe you have to add `ldap_tls_ciphers: ` as well.
+Adapt to your needs. Maybe you have to add `ldap_tls_ciphers: `, `ldap_port: `  as well.
 
 ### Use another attribute than samaccoutname
 A few filter examples:
