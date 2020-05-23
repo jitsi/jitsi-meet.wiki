@@ -175,7 +175,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [jitsi.v3g.de](https://jitsi.v3g.de]) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi.v3g.de&latest) -- Liberty Global B.V.
 * [jitsi2.linux.it](https://jitsi2.linux.it) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=jitsi2.linux.it&latest) -- DIGITALOCEAN-ASN
 * [konf.ddns.net](https://konf.ddns.net) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=konf.ddns.net&latest) -- 23media GmbH
-* [konferenz.buehl.digital](https://konferenz.buehl.digital) -- ❌ -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=konferenz.buehl.digital&latest) -- Microsoft Azure, Westeuropa
+* [konferenz.buehl.digital](https://konferenz.buehl.digital) -- ✅ -- 📞 -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=konferenz.buehl.digital&latest) -- Hetzner Online GmbH
 * [konferenz.netzbegruenung.de](https://konferenz.netzbegruenung.de) -- ✅ -- 📞 -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=konferenz.netzbegruenung.de&latest) -- Hetzner Online GmbH
 * [kuketz-meet.de](https://kuketz-meet.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=kuketz-meet.de&latest) -- netcup GmbH
 * [meet-13.immerda.ch](https://meet-13.immerda.ch) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet-13.immerda.ch&latest) - Digitale Partizipation e.V  - 
