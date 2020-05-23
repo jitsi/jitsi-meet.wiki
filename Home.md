@@ -37,3 +37,7 @@ See [How to contribute](https://github.com/jitsi/jitsi-meet/blob/master/CONTRIBU
 #### Server extensions and 3rd party plugins
 
 * [3rd party plugins](https://github.com/jitsi/jitsi-meet/wiki/Plugins)
+
+#### 3rd party offerings based on Jitsi
+
+* [[Jitsi-based solutions for breakout rooms]]
