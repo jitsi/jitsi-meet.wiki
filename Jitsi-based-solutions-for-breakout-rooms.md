@@ -1,4 +1,4 @@
-[Jitsi does not natively support breakout rooms](https://github.com/jitsi/jitsi-meet/issues/5550); however there are various solutions for this functionality built on top of Jitsi:
+Jitsi does not natively support breakout rooms (e.g. see [#4787](https://github.com/jitsi/jitsi-meet/issues/4787) and [#5550](https://github.com/jitsi/jitsi-meet/issues/5550)); however there are various solutions for this functionality built on top of Jitsi:
 
 | Name | License | Cost model | Comments |
 | --- | --- | --- | --- |
