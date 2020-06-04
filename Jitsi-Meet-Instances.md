@@ -372,7 +372,6 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 ### Chile
 
 * [meet.overland.cl](https://meet.overland.cl/) -- ? -- [SSL Report](https://ssllabs.com/ssltest/analyze.html?d=meet.overland.cl&latest) -
-* [telework.cl](https://telework.cl/) -- ? -- [SSL Report](https://ssllabs.com/ssltest/analyze.html?d=telework.cl&latest) -
 * [vc.sanclemente.cl](https://vc.sanclemente.cl/) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=reuniones.desmo.cl&latest) -
 
 ### El Salvador
