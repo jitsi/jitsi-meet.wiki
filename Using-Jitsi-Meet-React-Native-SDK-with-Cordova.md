@@ -22,4 +22,4 @@ jitsiplugin.loadURL('https://meet.jit.si/' + roomId, roomId, false, function (da
 ```
 
 # Is this plugin production ready?
-Yes, this plugin is used in a production app and has been successfully submitted and approved to both Apple and Play stores (in Feb 2020). This fork was created specifically to solve the outstanding issues of other plugins to be able to get that app into the stores.
+Yes, this plugin is used in a production app and has been successfully submitted and approved to both Apple and Play stores (in June 2020). This fork was created specifically to solve the outstanding issues of other plugins to be able to get that app into the stores.
