@@ -19,3 +19,6 @@ Additional to the working nginix configuration, the following allows Etherpad to
 ```
       etherpad_base: 'https://chat.example.net/etherpad/p/',
 ```
+
+
+Note 2020-JUN-06 -> These instructions are incomplete. 
