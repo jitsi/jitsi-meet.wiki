@@ -113,7 +113,7 @@ sudo service prosody restart; sudo service jicofo restart
 
 # LDAP authentication for jitsi-meet via cyrus/saslauthd
 
-This way is used by jitsi-docker as well.
+This way is used by jitsi-docker as well. Please note that this method isn't always working with [prosody 0.11.0](https://prosody.im/doc/release/0.11.0).
 
 **Please setup "secure domain" first, as described here: https://github.com/jitsi/jicofo#secure-domain !**
 
