@@ -216,7 +216,7 @@ You can use [DNS Lookup tool](https://www.ultratools.com/tools/dnsLookupResult) 
 * [meet.moeritz.cc](https://meet.moeritz.cc) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.moeritz.cc&latest) -- Hetzner Online GmbH
 * [meet.neanderfunk.de](https://meet.neanderfunk.de) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.neanderfunk.de&latest) -- Hetzner Online GmbH
 * [meet.nerd.re](https://meet.nerd.re) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.nerd.re&latest) -- Contabo GmbH
-* [meet.netnik.de](https://meet.netnik.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.netnik.de&latest) -- myLoc managed IT AG
+* [meet.netnik.de](https://meet.netnik.de) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.netnik.de&latest) -- Netnik UG (haftungsbeschränkt)
 * [meet.netzfraktion.org](https://meet.netzfraktion.org) -- ? -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.netzfraktion.org&latest) -- Hetzner Online GmbH
 * [meet.no42.org](https://meet.no42.org) -- ✅ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.no42.org&latest) -- 1&1 Ionos Se
 * [meet.petermueller.me](https://meet.petermueller.me) -- ❌ -- [SSL Report](https://www.ssllabs.com/ssltest/analyze.html?d=meet.petermueller.me&latest) -- Google LLC
