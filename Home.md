@@ -1,3 +1,11 @@
+# IMPORTANT: this Wiki is deprecated
+
+This wikis is now deprecated and all content will be moved to the [Handbook](https://github.com/jitsi/handbook). If you would like to help please make a pull-request with any existing content.
+
+Once the content has been fully migrated the wiki will be disabled.
+
+***
+
 Welcome to the Jitsi Meet wiki.
 
 ### For contributors
