@@ -1,9 +1,1 @@
-Assuming latest version of browser.
-
-| Browser                        | 100% supported | Extra details                             |
-|--------------------------------|----------------|-------------------------------------------|
-| Google Chrome                  | Yes            |                                           |
-| Chromium \(\+ Edge Chromium\) | Yes            |                                           |
-| Firefox                        | **No**             | No simulcast support, excessive CPU usage |
-| Safari MacOS                   | **No**             |                                           |
-| Safari iOS                     | **No**             |                                           |
+Moved to https://jitsi.github.io/handbook/docs/user-guide/supported%20browsers
