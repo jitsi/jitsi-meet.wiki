@@ -1,1 +1,1 @@
-Moved to https://jitsi.github.io/handbook/docs/user-guide/supported%20browsers
+Moved to https://jitsi.github.io/handbook/docs/user-guide/supported-browsers
