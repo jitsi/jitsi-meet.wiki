@@ -1,3 +1,3 @@
 # Moved
 
-This document is now here: https://jitsi.github.io/handbook/docs/community-instances
+This document is now here: https://jitsi.github.io/handbook/docs/community/community-instances
